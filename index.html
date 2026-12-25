@@ -1024,6 +1024,28 @@ main{flex:1;padding:4px 16px 12px;overflow-x:clip}
     </div>
   </div>
 
+  <!-- SECTION: point edit sheet -->
+  <div class="sheet-mask" id="pointMask">
+    <div class="sheet">
+      <h2>编辑知识点</h2>
+      <div class="field"><label>知识点内容</label><input id="editPointContent" type="text" placeholder="知识点内容"></div>
+      <div class="field"><label>页码范围（如 35-60，单页写 35）</label><input id="editPointPages" type="text" placeholder="页码范围"></div>
+      <div class="field"><label>重要程度</label>
+        <select id="editPointStars">
+          <option value="0">☆ 零星（1 倍）</option>
+          <option value="1">★ 一星（2 倍）</option>
+          <option value="2">★★ 两星（3 倍）</option>
+          <option value="3">★★★ 三星（4 倍）</option>
+        </select>
+      </div>
+      <div class="sheet-actions">
+        <button class="btn ghost" id="editPointCancel">取消</button>
+        <button class="btn" id="editPointSave">保存</button>
+      </div>
+      <button class="btn ghost block" id="editPointDelete" style="margin-top:10px;background:#f6d5d1;color:#9b4a43">删除这个知识点</button>
+    </div>
+  </div>
+
   <!-- SECTION: reminder bubble -->
   <div class="reminder" id="reminder">
     <span class="bubble-ico">🔔</span>
@@ -1108,7 +1130,7 @@ main{flex:1;padding:4px 16px 12px;overflow-x:clip}
       <div class="card" id="finalExamCard"></div>
       <div class="card">
         <div class="card-title"><h2>按小标题录入</h2><span class="soft-tag" id="finalSummary">0 个小标题</span></div>
-        <p class="rule-text" style="margin:0 0 8px">每个小标题下面可以添加多个知识点。每个知识点填内容、页码范围（如 35-60，单页写 35）和重要程度：★ 1 倍时间、★★ 2 倍、★★★ 3 倍。</p>
+        <p class="rule-text" style="margin:0 0 8px">每个小标题下面可以添加多个知识点。每个知识点填内容、页码范围（如 35-60，单页写 35）和重要程度：☆ 零星（1 倍）、★ 一星（2 倍）、★★ 两星（3 倍）、★★★ 三星（4 倍），默认一星。双击知识点可以修改。</p>
         <div class="final-add-form">
           <input id="newSectionTitle" class="full" type="text" placeholder="新增小标题，如 第3章 国际法主体">
           <button class="btn small" id="addSectionBtn">添加小标题</button>
@@ -3495,7 +3517,7 @@ function normalizeFinalProject(proj){
           const sec={ id:"sec"+Date.now()+"_"+map.size, title, points:[] };
           map.set(title, sec); proj.sections.push(sec);
         }
-        map.get(title).points.push({ id:it.id||("pt"+Date.now()+"_"+idx), content: it.content||it.name||"", pages: it.pages||"", stars: Number(it.stars)||1, done: !!it.done });
+        map.get(title).points.push({ id:it.id||("pt"+Date.now()+"_"+idx), content: it.content||it.name||"", pages: it.pages||"", stars: normalizeStars(it.stars), done: !!it.done });
       });
       delete proj.items;
     }
@@ -3503,7 +3525,7 @@ function normalizeFinalProject(proj){
   if (!Array.isArray(proj.sections)) proj.sections=[];
   proj.sections.forEach(sec=>{
     if (!Array.isArray(sec.points)) sec.points=[];
-    sec.points.forEach(p=>{ if (!p.stars) p.stars=1; });
+    sec.points.forEach(p=>{ p.stars=normalizeStars(p.stars); });
   });
   return proj;
 }
@@ -3521,11 +3543,13 @@ function parsePagesCount(str){
   return 1;
 }
 function pointPages(p){ return parsePagesCount(p.pages); }
-function pointStars(p){ const n=Number(p.stars); return n===2||n===3 ? n : 1; }
+function normalizeStars(v){ const n=Number(v); return (n===0||n===2||n===3) ? n : 1; }
+function pointStars(p){ return normalizeStars(p.stars); }
+function starLabel(n){ return n===0 ? "☆ 零星" : ("★".repeat(n) + "☆".repeat(3-n)); }
 function pointMinutes(p){
   const pg=pointPages(p);
   const base = pg>0 ? pg*4 : Math.max(10, Number(p.minutes)||20);
-  return base * pointStars(p);
+  return base * (pointStars(p) + 1);
 }
 function projectStats(proj){
   let sections=0, points=0, pages=0, donePages=0, minutes=0, doneMinutes=0, donePoints=0;
@@ -3585,6 +3609,40 @@ function openFinalProject(examId){
   renderFinalProject();
   showWordScreen("final");
 }
+let lastPointTap = { id:"", time:0 };
+let editingPointRef = null;
+function openPointEditor(sec, p){
+  editingPointRef = { sec, p };
+  $("#editPointContent").value = p.content || "";
+  $("#editPointPages").value = p.pages || "";
+  $("#editPointStars").value = String(pointStars(p));
+  $("#pointMask").classList.add("open");
+}
+$("#editPointCancel").addEventListener("click", ()=>$("#pointMask").classList.remove("open"));
+$("#pointMask").addEventListener("click", e=>{ if (e.target === $("#pointMask")) $("#pointMask").classList.remove("open"); });
+$("#editPointSave").addEventListener("click", ()=>{
+  if (!editingPointRef) return;
+  const { p } = editingPointRef;
+  const content = $("#editPointContent").value.trim();
+  const pages = $("#editPointPages").value.trim();
+  if (!content && !pages){ toast("知识点内容和页码至少填一项"); return; }
+  p.content = content || "知识点";
+  p.pages = pages;
+  p.stars = normalizeStars($("#editPointStars").value);
+  save();
+  $("#pointMask").classList.remove("open");
+  renderFinalProject(); renderFinalWeek();
+  toast("知识点已修改");
+});
+$("#editPointDelete").addEventListener("click", ()=>{
+  if (!editingPointRef) return;
+  const { sec, p } = editingPointRef;
+  sec.points = (sec.points || []).filter(x=>x.id !== p.id);
+  save();
+  $("#pointMask").classList.remove("open");
+  renderFinalProject(); renderFinalWeek();
+  toast("已删除知识点");
+});
 function renderFinalProject(){
   const exam=getExamById(state.currentExamId);
   if (!exam) return;
@@ -3644,14 +3702,28 @@ function renderFinalProject(){
       });
       const main=document.createElement("div");
       main.className="pt-main";
+      main.style.cursor="pointer";
       const nm=document.createElement("span");
       nm.textContent=p.content || "（未填知识点内容）";
       if (p.done) nm.style.textDecoration="line-through";
       const small=document.createElement("small");
       const pg=pointPages(p);
-      small.textContent=(p.pages ? "P"+p.pages+(pg?("（"+pg+" 页）"):"")+" · " : "") + "★".repeat(pointStars(p)) + "☆".repeat(3-pointStars(p)) + " · 约 "+pointMinutes(p)+" 分钟";
+      small.textContent=(p.pages ? "P"+p.pages+(pg?("（"+pg+" 页）"):"")+" · " : "") + starLabel(pointStars(p)) + " · 约 "+pointMinutes(p)+" 分钟";
       main.appendChild(nm); main.appendChild(small);
       if (p.done) main.style.opacity=".55";
+      main.addEventListener("click", ()=>{
+        const now=Date.now();
+        if (lastPointTap.id === p.id && now - lastPointTap.time < 350){
+          lastPointTap = { id:"", time:0 };
+          openPointEditor(sec, p);
+          return;
+        }
+        lastPointTap = { id:p.id, time:now };
+      });
+      main.addEventListener("dblclick", (e)=>{
+        e.preventDefault();
+        openPointEditor(sec, p);
+      });
       const del=document.createElement("button");
       del.className="del"; del.textContent="×";
       del.addEventListener("click", ()=>{
@@ -3669,7 +3741,7 @@ function renderFinalProject(){
     const pi=document.createElement("input");
     pi.className="pt-pages"; pi.type="text"; pi.placeholder="页码范围 35-60";
     const si=document.createElement("select");
-    [["1","★ 1 倍"],["2","★★ 2 倍"],["3","★★★ 3 倍"]].forEach(([v,t])=>{
+    [["0","☆ 零星（1 倍）"],["1","★ 一星（2 倍）"],["2","★★ 两星（3 倍）"],["3","★★★ 三星（4 倍）"]].forEach(([v,t])=>{
       const o=document.createElement("option"); o.value=v; o.textContent=t; si.appendChild(o);
     });
     si.value="1";
@@ -3679,9 +3751,10 @@ function renderFinalProject(){
       const content=ci.value.trim(); const pages=pi.value.trim();
       if (!content && !pages){ toast("先填知识点内容和页码"); return; }
       sec.points=sec.points||[];
-      sec.points.push({ id:"pt"+Date.now()+"_"+Math.floor(Math.random()*999), content:content||"知识点", pages, stars:Number(si.value)||1, done:false });
+      const stars=normalizeStars(si.value);
+      sec.points.push({ id:"pt"+Date.now()+"_"+Math.floor(Math.random()*999), content:content||"知识点", pages, stars, done:false });
       save(); renderFinalProject(); renderFinalWeek();
-      toast(pages ? ("已添加，约 "+parsePagesCount(pages)+" 页 · "+pointMinutes({pages,stars:Number(si.value)||1})+" 分钟") : "已添加");
+      toast(pages ? ("已添加，约 "+parsePagesCount(pages)+" 页 · "+starLabel(stars)+" · "+pointMinutes({pages,stars})+" 分钟") : "已添加");
     });
     form.appendChild(ci); form.appendChild(pi); form.appendChild(si); form.appendChild(add);
     block.appendChild(form);
