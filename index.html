@@ -1,0 +1,3589 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>研途小站 · 完整预览</title>
+<style>
+/* SECTION: theme */
+:root{
+  --bg:#F2F0E1; --card:#ffffff;
+  --soft:color-mix(in srgb,#DDDCCA 52%,#ffffff);
+  --tag:color-mix(in srgb,#C8CFD7 40%,#ffffff);
+  --accent:#7D7D7F; --accent-ink:#ffffff;
+  --ink:color-mix(in srgb,#3d3532 72%,#7D7D7F);
+  --muted:color-mix(in srgb,#3d3532 36%,#ffffff);
+  --line:color-mix(in srgb,#F2F0E1 74%,#bba9a2);
+  --shadow:0 10px 30px rgba(90,80,75,.12);
+  --radius:26px; --new:#ffffff;
+  --learned:color-mix(in srgb,#DDDCCA 55%,#ffffff); --mastered:#7D7D7F;
+}
+body[data-theme="t1"]{
+  --bg:#F2F0E1; --card:#ffffff;
+  --soft:color-mix(in srgb,#DDDCCA 52%,#ffffff);
+  --tag:color-mix(in srgb,#C8CFD7 40%,#ffffff);
+  --accent:#7D7D7F; --accent-ink:#ffffff;
+  --ink:color-mix(in srgb,#3d3532 72%,#7D7D7F);
+  --muted:color-mix(in srgb,#3d3532 36%,#ffffff);
+  --line:color-mix(in srgb,#F2F0E1 74%,#bba9a2);
+  --shadow:0 10px 30px rgba(90,80,75,.12);
+  --new:#ffffff;
+  --learned:color-mix(in srgb,#DDDCCA 55%,#ffffff);
+  --mastered:#7D7D7F;
+}
+body[data-theme="t2"]{
+  --bg:#FDF9EE; --card:#ffffff;
+  --soft:color-mix(in srgb,#C8C7C2 52%,#ffffff);
+  --tag:color-mix(in srgb,#9C918D 40%,#ffffff);
+  --accent:#5C5C5A; --accent-ink:#ffffff;
+  --ink:color-mix(in srgb,#3d3532 72%,#5C5C5A);
+  --muted:color-mix(in srgb,#3d3532 36%,#ffffff);
+  --line:color-mix(in srgb,#FDF9EE 74%,#bba9a2);
+  --shadow:0 10px 30px rgba(90,80,75,.12);
+  --new:#ffffff;
+  --learned:color-mix(in srgb,#C8C7C2 55%,#ffffff);
+  --mastered:#5C5C5A;
+}
+body[data-theme="t3"]{
+  --bg:#E0DDEF; --card:#ffffff;
+  --soft:color-mix(in srgb,#B8CFE6 52%,#ffffff);
+  --tag:color-mix(in srgb,#7BABCF 40%,#ffffff);
+  --accent:#415371; --accent-ink:#ffffff;
+  --ink:color-mix(in srgb,#3d3532 72%,#415371);
+  --muted:color-mix(in srgb,#3d3532 36%,#ffffff);
+  --line:color-mix(in srgb,#E0DDEF 74%,#bba9a2);
+  --shadow:0 10px 30px rgba(90,80,75,.12);
+  --new:#ffffff;
+  --learned:color-mix(in srgb,#B8CFE6 55%,#ffffff);
+  --mastered:#415371;
+}
+body[data-theme="t4"]{
+  --bg:#D4C7B9; --card:#ffffff;
+  --soft:color-mix(in srgb,#80A1A0 52%,#ffffff);
+  --tag:color-mix(in srgb,#75584E 40%,#ffffff);
+  --accent:#3A303D; --accent-ink:#ffffff;
+  --ink:color-mix(in srgb,#3d3532 72%,#3A303D);
+  --muted:color-mix(in srgb,#3d3532 36%,#ffffff);
+  --line:color-mix(in srgb,#D4C7B9 74%,#bba9a2);
+  --shadow:0 10px 30px rgba(90,80,75,.12);
+  --new:#ffffff;
+  --learned:color-mix(in srgb,#80A1A0 55%,#ffffff);
+  --mastered:#3A303D;
+}
+body[data-theme="t5"]{
+  --bg:#FCFFE0; --card:#ffffff;
+  --soft:color-mix(in srgb,#F5DAD1 52%,#ffffff);
+  --tag:color-mix(in srgb,#BACF94 40%,#ffffff);
+  --accent:#6D8762; --accent-ink:#ffffff;
+  --ink:color-mix(in srgb,#3d3532 72%,#6D8762);
+  --muted:color-mix(in srgb,#3d3532 36%,#ffffff);
+  --line:color-mix(in srgb,#FCFFE0 74%,#bba9a2);
+  --shadow:0 10px 30px rgba(90,80,75,.12);
+  --new:#ffffff;
+  --learned:color-mix(in srgb,#F5DAD1 55%,#ffffff);
+  --mastered:#6D8762;
+}
+body[data-theme="t6"]{
+  --bg:#E0DAC8; --card:#ffffff;
+  --soft:color-mix(in srgb,#A7C7D6 52%,#ffffff);
+  --tag:color-mix(in srgb,#AB7B9A 40%,#ffffff);
+  --accent:#4F273B; --accent-ink:#ffffff;
+  --ink:color-mix(in srgb,#3d3532 72%,#4F273B);
+  --muted:color-mix(in srgb,#3d3532 36%,#ffffff);
+  --line:color-mix(in srgb,#E0DAC8 74%,#bba9a2);
+  --shadow:0 10px 30px rgba(90,80,75,.12);
+  --new:#ffffff;
+  --learned:color-mix(in srgb,#A7C7D6 55%,#ffffff);
+  --mastered:#4F273B;
+}
+body[data-theme="t7"]{
+  --bg:#F0FAB6; --card:#ffffff;
+  --soft:color-mix(in srgb,#A2DBCE 52%,#ffffff);
+  --tag:color-mix(in srgb,#90C292 40%,#ffffff);
+  --accent:#37826E; --accent-ink:#ffffff;
+  --ink:color-mix(in srgb,#3d3532 72%,#37826E);
+  --muted:color-mix(in srgb,#3d3532 36%,#ffffff);
+  --line:color-mix(in srgb,#F0FAB6 74%,#bba9a2);
+  --shadow:0 10px 30px rgba(90,80,75,.12);
+  --new:#ffffff;
+  --learned:color-mix(in srgb,#A2DBCE 55%,#ffffff);
+  --mastered:#37826E;
+}
+body[data-theme="t8"]{
+  --bg:#E6E1D4; --card:#ffffff;
+  --soft:color-mix(in srgb,#FA98A5 52%,#ffffff);
+  --tag:color-mix(in srgb,#877058 40%,#ffffff);
+  --accent:#4E594C; --accent-ink:#ffffff;
+  --ink:color-mix(in srgb,#3d3532 72%,#4E594C);
+  --muted:color-mix(in srgb,#3d3532 36%,#ffffff);
+  --line:color-mix(in srgb,#E6E1D4 74%,#bba9a2);
+  --shadow:0 10px 30px rgba(90,80,75,.12);
+  --new:#ffffff;
+  --learned:color-mix(in srgb,#FA98A5 55%,#ffffff);
+  --mastered:#4E594C;
+}
+body[data-theme="t9"]{
+  --bg:#FAE6DB; --card:#ffffff;
+  --soft:color-mix(in srgb,#DBE1DD 52%,#ffffff);
+  --tag:color-mix(in srgb,#F8CED2 40%,#ffffff);
+  --accent:#E8AFB5; --accent-ink:#4a3b37;
+  --ink:color-mix(in srgb,#3d3532 72%,#E8AFB5);
+  --muted:color-mix(in srgb,#3d3532 36%,#ffffff);
+  --line:color-mix(in srgb,#FAE6DB 74%,#bba9a2);
+  --shadow:0 10px 30px rgba(90,80,75,.12);
+  --new:#ffffff;
+  --learned:color-mix(in srgb,#DBE1DD 55%,#ffffff);
+  --mastered:#E8AFB5;
+}
+body[data-theme="t10"]{
+  --bg:#FCF2E6; --card:#ffffff;
+  --soft:color-mix(in srgb,#D7DCE2 52%,#ffffff);
+  --tag:color-mix(in srgb,#D4CDC3 40%,#ffffff);
+  --accent:#5A5A5C; --accent-ink:#ffffff;
+  --ink:color-mix(in srgb,#3d3532 72%,#5A5A5C);
+  --muted:color-mix(in srgb,#3d3532 36%,#ffffff);
+  --line:color-mix(in srgb,#FCF2E6 74%,#bba9a2);
+  --shadow:0 10px 30px rgba(90,80,75,.12);
+  --new:#ffffff;
+  --learned:color-mix(in srgb,#D7DCE2 55%,#ffffff);
+  --mastered:#5A5A5C;
+}
+body[data-theme="t11"]{
+  --bg:#FAF3EE; --card:#ffffff;
+  --soft:color-mix(in srgb,#F2CBD0 52%,#ffffff);
+  --tag:color-mix(in srgb,#52A7BF 40%,#ffffff);
+  --accent:#374A5C; --accent-ink:#ffffff;
+  --ink:color-mix(in srgb,#3d3532 72%,#374A5C);
+  --muted:color-mix(in srgb,#3d3532 36%,#ffffff);
+  --line:color-mix(in srgb,#FAF3EE 74%,#bba9a2);
+  --shadow:0 10px 30px rgba(90,80,75,.12);
+  --new:#ffffff;
+  --learned:color-mix(in srgb,#F2CBD0 55%,#ffffff);
+  --mastered:#374A5C;
+}
+body[data-theme="t12"]{
+  --bg:#F2F0E1; --card:#ffffff;
+  --soft:color-mix(in srgb,#DDDCCA 52%,#ffffff);
+  --tag:color-mix(in srgb,#C8CFD7 40%,#ffffff);
+  --accent:#70707F; --accent-ink:#ffffff;
+  --ink:color-mix(in srgb,#3d3532 72%,#70707F);
+  --muted:color-mix(in srgb,#3d3532 36%,#ffffff);
+  --line:color-mix(in srgb,#F2F0E1 74%,#bba9a2);
+  --shadow:0 10px 30px rgba(90,80,75,.12);
+  --new:#ffffff;
+  --learned:color-mix(in srgb,#DDDCCA 55%,#ffffff);
+  --mastered:#70707F;
+}
+body[data-theme="t13"]{
+  --bg:#F4F7E7; --card:#ffffff;
+  --soft:color-mix(in srgb,#D7DFE2 52%,#ffffff);
+  --tag:color-mix(in srgb,#D6CABA 40%,#ffffff);
+  --accent:#5E504A; --accent-ink:#ffffff;
+  --ink:color-mix(in srgb,#3d3532 72%,#5E504A);
+  --muted:color-mix(in srgb,#3d3532 36%,#ffffff);
+  --line:color-mix(in srgb,#F4F7E7 74%,#bba9a2);
+  --shadow:0 10px 30px rgba(90,80,75,.12);
+  --new:#ffffff;
+  --learned:color-mix(in srgb,#D7DFE2 55%,#ffffff);
+  --mastered:#5E504A;
+}
+body[data-theme="t14"]{
+  --bg:#FAEEEE; --card:#ffffff;
+  --soft:color-mix(in srgb,#D5C3DE 52%,#ffffff);
+  --tag:color-mix(in srgb,#7D726E 40%,#ffffff);
+  --accent:#504657; --accent-ink:#ffffff;
+  --ink:color-mix(in srgb,#3d3532 72%,#504657);
+  --muted:color-mix(in srgb,#3d3532 36%,#ffffff);
+  --line:color-mix(in srgb,#FAEEEE 74%,#bba9a2);
+  --shadow:0 10px 30px rgba(90,80,75,.12);
+  --new:#ffffff;
+  --learned:color-mix(in srgb,#D5C3DE 55%,#ffffff);
+  --mastered:#504657;
+}
+body[data-theme="t15"]{
+  --bg:#FDFDEE; --card:#ffffff;
+  --soft:color-mix(in srgb,#C3C8C7 52%,#ffffff);
+  --tag:color-mix(in srgb,#9C988D 40%,#ffffff);
+  --accent:#4F5957; --accent-ink:#ffffff;
+  --ink:color-mix(in srgb,#3d3532 72%,#4F5957);
+  --muted:color-mix(in srgb,#3d3532 36%,#ffffff);
+  --line:color-mix(in srgb,#FDFDEE 74%,#bba9a2);
+  --shadow:0 10px 30px rgba(90,80,75,.12);
+  --new:#ffffff;
+  --learned:color-mix(in srgb,#C3C8C7 55%,#ffffff);
+  --mastered:#4F5957;
+}
+body[data-theme="t16"]{
+  --bg:#FFF6E3; --card:#ffffff;
+  --soft:color-mix(in srgb,#CCD1C6 52%,#ffffff);
+  --tag:color-mix(in srgb,#7C6C83 40%,#ffffff);
+  --accent:#615050; --accent-ink:#ffffff;
+  --ink:color-mix(in srgb,#3d3532 72%,#615050);
+  --muted:color-mix(in srgb,#3d3532 36%,#ffffff);
+  --line:color-mix(in srgb,#FFF6E3 74%,#bba9a2);
+  --shadow:0 10px 30px rgba(90,80,75,.12);
+  --new:#ffffff;
+  --learned:color-mix(in srgb,#CCD1C6 55%,#ffffff);
+  --mastered:#615050;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  background:linear-gradient(160deg,color-mix(in srgb,var(--bg) 55%,#ffffff),color-mix(in srgb,var(--bg) 85%,#eef2ee));
+  color:var(--ink); min-height:100vh; display:flex; justify-content:center;
+}
+
+/* SECTION: layout */
+.app{
+  width:100%; max-width:430px; min-height:100vh; position:relative;
+  background:var(--bg); display:flex; flex-direction:column;
+  box-shadow:0 0 60px rgba(120,100,95,.18);
+  padding-bottom:calc(78px + env(safe-area-inset-bottom));
+}
+.topbar{
+  position:sticky;top:0;z-index:20;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:calc(14px + env(safe-area-inset-top)) 18px 10px;
+  background:linear-gradient(180deg,var(--bg) 75%,transparent);
+}
+.brand{display:flex;align-items:center;gap:8px;font-weight:800;font-size:18px;letter-spacing:.5px}
+.brand .dot{width:26px;height:26px;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font-size:14px;font-weight:900}
+.icon-btn{border:none;background:var(--card);width:42px;height:42px;border-radius:50%;display:grid;place-items:center;cursor:pointer;box-shadow:var(--shadow);color:var(--ink)}
+.icon-btn svg{width:22px;height:22px}
+main{flex:1;padding:4px 16px 12px;overflow-x:clip}
+.page{display:none;animation:fadeUp .28s ease}
+.page.active{display:block}
+@keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* SECTION: common cards */
+.card{background:var(--card);border-radius:var(--radius);padding:18px;margin-bottom:14px;box-shadow:var(--shadow)}
+.card-title{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;gap:8px}
+.card-title h2{margin:0;font-size:16px;font-weight:800}
+.card-title .more{font-size:13px;color:var(--ink);background:var(--soft);border:none;border-radius:999px;padding:6px 12px;cursor:pointer;min-height:32px}
+.soft-tag{display:inline-flex;align-items:center;gap:4px;background:var(--tag);color:var(--ink);font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;white-space:nowrap}
+.muted{color:var(--muted)}
+.btn{border:none;border-radius:999px;padding:12px 20px;font-size:15px;font-weight:700;background:var(--accent);color:var(--accent-ink);cursor:pointer;min-height:46px;transition:transform .15s;font-family:inherit}
+.btn:active{transform:scale(.97)}
+.btn.ghost{background:var(--soft);color:var(--ink)}
+.btn.block{width:100%}
+.btn.small{padding:8px 14px;font-size:13px;min-height:38px}
+.btn:disabled{opacity:.5;cursor:default}
+.progress{height:12px;border-radius:999px;background:var(--soft);overflow:hidden}
+.progress>i{display:block;height:100%;border-radius:999px;background:var(--accent);transition:width .4s}
+.checklist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.check-item{display:flex;align-items:flex-start;gap:10px;padding:12px 14px;border-radius:18px;background:var(--soft);cursor:pointer;border:1.5px solid transparent;transition:.2s}
+.check-item.done{opacity:.55;background:transparent;border-color:var(--line)}
+.check-item.done .check-text strong{text-decoration:line-through}
+.check-box{flex:0 0 22px;width:22px;height:22px;border-radius:50%;border:2px solid var(--accent);display:grid;place-items:center;margin-top:1px;background:var(--card);transition:.2s}
+.check-item.done .check-box{background:var(--accent)}
+.check-box svg{width:14px;height:14px;opacity:0;color:var(--accent-ink)}
+.check-item.done .check-box svg{opacity:1}
+.check-text{font-size:14px;line-height:1.45;min-width:0}
+.check-text strong{font-weight:700;display:block;font-size:14px}
+.check-text span{font-size:12px;color:var(--muted)}
+
+/* SECTION: home */
+.hero{position:relative;overflow:hidden;display:flex;justify-content:space-between;align-items:center;gap:12px;background:linear-gradient(135deg,var(--card) 20%,var(--soft))}
+.hero .date-big{font-size:30px;font-weight:900;letter-spacing:1px;line-height:1.1}
+.hero .weekday{font-size:13px;color:var(--muted);margin-top:4px}
+.hero-sticker{position:absolute;right:14px;top:12px;width:64px;height:64px;border-radius:50%;background:var(--tag);display:grid;place-items:center;font-size:28px;transform:rotate(8deg);box-shadow:0 6px 16px rgba(0,0,0,.06)}
+.hero-right{position:relative;z-index:1;text-align:right;padding-top:34px}
+.round-badge{display:inline-block;background:var(--accent);color:var(--accent-ink);font-weight:800;font-size:13px;padding:6px 14px;border-radius:999px}
+.countdown{font-size:12px;color:var(--muted);margin-top:8px}
+.big-num{font-size:26px;font-weight:900}
+.word-row{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.mini-label{font-size:12px;color:var(--muted)}
+.quick-note{display:flex;align-items:center;gap:10px;width:100%;text-align:left;border:none;background:var(--card);border-radius:999px;padding:14px 18px;font-size:14px;color:var(--muted);box-shadow:var(--shadow);cursor:pointer;min-height:50px;font-family:inherit}
+.quick-note .plus{width:28px;height:28px;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font-weight:900;flex:0 0 28px}
+
+/* SECTION: notes */
+.search-bar{display:flex;align-items:center;gap:8px;background:var(--card);border-radius:999px;padding:0 16px;box-shadow:var(--shadow);margin-bottom:12px;min-height:46px}
+.search-bar input{border:none;background:transparent;outline:none;flex:1;font-size:16px;color:var(--ink);padding:12px 0;min-width:0}
+.search-bar svg{width:18px;height:18px;color:var(--muted);flex:0 0 18px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:8px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{border:none;background:var(--card);color:var(--muted);border-radius:999px;padding:8px 14px;font-size:13px;white-space:nowrap;cursor:pointer;font-weight:600;min-height:36px;font-family:inherit}
+.chip.active{background:var(--accent);color:var(--accent-ink)}
+.chip.add{border:1.5px dashed var(--muted);background:transparent;color:var(--muted);font-weight:800;padding:8px 12px}
+.note-item{display:flex;gap:10px;align-items:flex-start;background:var(--card);border-radius:22px;padding:14px 16px;margin-bottom:10px;box-shadow:var(--shadow);cursor:pointer;border:1.5px solid transparent}
+.note-item.pinned{border-color:var(--accent)}
+.note-item h3{margin:0 0 4px;font-size:15px;font-weight:800;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.note-item p{margin:0;font-size:13px;color:var(--muted);line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.note-meta{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}
+.pin-flag{font-size:11px;background:var(--tag);padding:2px 8px;border-radius:999px}
+.due-flag{font-size:11px;background:var(--soft);padding:2px 8px;border-radius:999px;color:var(--ink)}
+.empty{text-align:center;padding:36px 10px;color:var(--muted);font-size:14px}
+
+/* SECTION: schedule */
+.cal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.cal-head h2{margin:0;font-size:17px}
+.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-bottom:6px}
+.cal-grid .wd{text-align:center;font-size:12px;color:var(--muted);padding:6px 0}
+.cal-day{position:relative;aspect-ratio:1/1;border:none;background:transparent;border-radius:50%;font-size:14px;color:var(--ink);cursor:pointer;display:grid;place-items:center;font-weight:600;min-height:36px}
+.cal-day.other{visibility:hidden}
+.cal-day.today{background:var(--soft);font-weight:900}
+.cal-day.selected{background:var(--accent);color:var(--accent-ink)}
+.cal-day .dot{position:absolute;bottom:15%;width:5px;height:5px;border-radius:50%;background:var(--accent)}
+.cal-day.selected .dot{background:var(--accent-ink)}
+
+/* SECTION: words tab */
+.book-btn{display:flex;align-items:center;gap:14px;width:100%;text-align:left;border:none;cursor:pointer;background:var(--card);border-radius:22px;padding:12px 14px;box-shadow:var(--shadow);margin-bottom:12px;min-height:76px;font-family:inherit;color:var(--ink)}
+.book-cover{position:relative;flex:0 0 46px;height:58px;border-radius:8px 12px 12px 8px;background:linear-gradient(135deg,var(--accent),#f7d0cd);box-shadow:inset 3px 0 0 rgba(255,255,255,.55),0 4px 10px rgba(160,120,115,.25);display:grid;place-items:center;overflow:hidden}
+.book-cover .book-title{font-size:10px;font-weight:900;color:var(--accent-ink);line-height:1.15;text-align:center}
+.book-cover .book-ribbon{position:absolute;right:7px;top:-2px;width:7px;height:16px;background:var(--tag);clip-path:polygon(0 0,100% 0,100% 100%,50% 78%,0 100%)}
+.book-info{min-width:0;flex:1}
+.book-info b{display:block;font-size:15px;font-weight:800;margin-bottom:3px}
+.book-info span{font-size:12px;color:var(--muted)}
+.progress-card{padding-top:14px}
+.progress-row{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px}
+.progress-row b{font-size:14px;font-weight:800}
+.progress-row span{font-size:12px;color:var(--muted)}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.stat{background:var(--soft);border-radius:16px;padding:10px 8px;text-align:center}
+.stat b{display:block;font-size:19px;font-weight:900}
+.stat span{font-size:11px;color:var(--muted)}
+.legend-row{display:flex;gap:12px;font-size:12px;color:var(--muted);margin-top:12px;flex-wrap:wrap}
+.legend-row i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px;border:1.5px solid rgba(0,0,0,.08)}
+.review-mode-row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}
+.review-mode-row span{font-size:13px;font-weight:700}
+.rule-text{font-size:12px;color:var(--muted);line-height:1.65;margin:10px 0 0}
+.seg{display:inline-flex;background:var(--soft);border-radius:999px;padding:4px;gap:4px}
+.seg button{border:none;background:transparent;border-radius:999px;padding:8px 14px;font-size:13px;font-weight:700;color:var(--muted);cursor:pointer;min-height:36px;font-family:inherit}
+.seg button.active{background:var(--card);color:var(--ink);box-shadow:0 2px 8px rgba(0,0,0,.08)}
+
+/* SECTION: study */
+.subject-tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:12px;scrollbar-width:none}
+.subject-tabs::-webkit-scrollbar{display:none}
+.subject-tab{flex:0 0 auto;border:none;background:var(--card);border-radius:999px;padding:9px 16px;font-size:13px;font-weight:700;color:var(--muted);cursor:pointer;min-height:38px;font-family:inherit}
+.subject-tab.active{background:var(--accent);color:var(--accent-ink)}
+.bar-row{margin-bottom:12px}
+.bar-row .labels{display:flex;justify-content:space-between;font-size:13px;margin-bottom:6px}
+.bar-row .labels b{font-weight:800}
+
+/* SECTION: tabbar */
+.tabbar{position:fixed;left:50%;transform:translateX(-50%);bottom:0;z-index:30;width:100%;max-width:430px;display:flex;justify-content:space-around;align-items:center;background:var(--card);padding:8px 6px calc(8px + env(safe-area-inset-bottom));border-radius:26px 26px 0 0;box-shadow:0 -6px 24px rgba(120,100,95,.12)}
+.tab{flex:1;border:none;background:transparent;display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 2px;font-size:11px;color:var(--muted);cursor:pointer;font-weight:700;min-width:0;border-radius:16px;min-height:52px;justify-content:center;font-family:inherit}
+.tab svg{width:24px;height:24px;stroke-width:1.9;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+.tab.active{color:var(--ink)}
+.tab-bg{width:52px;height:28px;border-radius:999px;display:grid;place-items:center;transition:.2s}
+.tab.active .tab-bg{background:var(--soft)}
+
+/* SECTION: sheets */
+.sheet-mask{position:fixed;inset:0;background:rgba(60,45,40,.35);z-index:50;display:none;align-items:flex-end;justify-content:center;backdrop-filter:blur(2px)}
+.sheet-mask.open{display:flex}
+.sheet{width:100%;max-width:430px;background:var(--bg);border-radius:28px 28px 0 0;padding:18px 18px calc(20px + env(safe-area-inset-bottom));max-height:86vh;overflow-y:auto;animation:sheetUp .28s ease}
+@media(min-width:520px){.sheet{border-radius:28px;margin-bottom:24px;max-width:400px}}
+@keyframes sheetUp{from{transform:translateY(30px);opacity:0}to{transform:none;opacity:1}}
+.sheet h2{margin:2px 0 14px;font-size:17px;text-align:center}
+.field{margin-bottom:12px}
+.field label{display:block;font-size:12px;color:var(--muted);margin-bottom:6px;font-weight:700}
+.field input,.field textarea,.field select{width:100%;border:1.5px solid var(--line);border-radius:16px;padding:12px 14px;font-size:16px;font-family:inherit;background:var(--card);color:var(--ink);outline:none}
+.field textarea{min-height:84px;resize:vertical}
+.field select{appearance:none}
+.sheet-actions{display:flex;gap:10px;margin-top:6px}
+.sheet-actions .btn{flex:1}
+.theme-list{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.theme-card{border:2px solid transparent;background:var(--card);border-radius:18px;padding:12px;cursor:pointer;text-align:left;box-shadow:var(--shadow);font-family:inherit;color:var(--ink)}
+.theme-card.active{border-color:var(--accent)}
+.theme-card .name{font-size:13px;font-weight:800;margin-bottom:8px}
+.swatches{display:flex;gap:4px}
+.swatches i{width:20px;height:20px;border-radius:50%;display:block;border:1px solid rgba(0,0,0,.05)}
+
+/* SECTION: final week */
+#studyModeSeg{display:flex;margin-bottom:12px}
+#studyModeSeg button{flex:1}
+.final-cap-row{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:6px}
+.final-cap-row label{font-size:12px;font-weight:700;display:flex;align-items:center;gap:6px;color:var(--muted)}
+.final-cap-row input{width:78px;border:1.5px solid var(--line);border-radius:12px;padding:8px;font-size:16px;background:var(--card);color:var(--ink);font-family:inherit;outline:none}
+.final-project{display:flex;gap:10px;align-items:center;background:var(--card);border-radius:22px;padding:14px 16px;margin-bottom:10px;box-shadow:var(--shadow);cursor:pointer}
+.final-project .fp-main{flex:1;min-width:0}
+.final-project b{font-size:15px;display:block;margin-bottom:3px}
+.final-project span{font-size:12px;color:var(--muted);display:block;line-height:1.5}
+.final-project .fp-go{font-size:12px;color:var(--muted);white-space:nowrap}
+.final-item-row{display:flex;align-items:flex-start;gap:10px;padding:10px 12px;border-radius:14px;background:var(--soft);margin-bottom:8px}
+.final-item-row .check-box{flex:0 0 22px}
+.final-item-row .fi-main{flex:1;min-width:0;font-size:14px;font-weight:700}
+.final-item-row .fi-main small{display:block;font-size:12px;color:var(--muted);font-weight:600}
+.final-item-row .del{border:none;background:var(--card);width:30px;height:30px;border-radius:50%;color:var(--muted);cursor:pointer;flex:0 0 30px;font-family:inherit}
+.final-add-form{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.final-add-form input{flex:1;min-width:0;border:1.5px solid var(--line);border-radius:14px;padding:10px 12px;font-size:16px;background:var(--bg);color:var(--ink);font-family:inherit;outline:none}
+.final-add-form input.small{flex:0 0 88px}
+.final-add-form .btn{padding:10px 14px;min-height:44px}
+.exam-info-line{display:flex;justify-content:space-between;gap:10px;font-size:13px;padding:7px 0;border-bottom:1px dashed var(--line)}
+.exam-info-line span{color:var(--muted);flex:0 0 auto}
+.exam-info-line b{font-weight:700;text-align:right}
+.exam-info-line:last-child{border-bottom:none}
+#examKeyPoints{width:100%;min-height:110px;border:1.5px solid var(--line);border-radius:16px;padding:12px 14px;font-size:16px;font-family:inherit;background:var(--bg);color:var(--ink);outline:none;resize:vertical}
+.tt-exam-item{cursor:pointer}
+
+/* SECTION: timetable */
+#page-timetable{margin:-4px -16px 0; padding:6px 16px 22px; background-size:cover; background-position:center; border-radius:0 0 26px 26px; --glass-blur:14px}
+#page-timetable.has-bg{box-shadow:inset 0 0 0 1000px rgba(255,255,255,.06)}
+.tt-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;gap:8px}
+.tt-top .tt-title{font-size:12px;color:var(--muted);font-weight:700}
+.tt-actions{display:flex;gap:6px}
+.tt-pill{border:none;background:rgba(255,255,255,.7);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:var(--ink);border-radius:999px;padding:7px 11px;font-size:12px;font-weight:700;cursor:pointer;min-height:34px;font-family:inherit;box-shadow:var(--shadow)}
+.tt-glass{background:rgba(255,255,255,.55);backdrop-filter:blur(var(--glass-blur,14px)) saturate(1.15);-webkit-backdrop-filter:blur(var(--glass-blur,14px)) saturate(1.15);border:1px solid rgba(255,255,255,.65);box-shadow:0 6px 20px rgba(120,100,95,.08)}
+.tt-sem-row{display:flex;gap:8px;margin-bottom:10px}
+.tt-sem-row select{flex:1;min-width:0;border:none;border-radius:999px;padding:10px 14px;font-size:14px;font-family:inherit;font-weight:700;appearance:none;color:var(--ink);background:rgba(255,255,255,.75);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.tt-sem-row button{border:none;border-radius:999px;padding:0 14px;font-size:12px;font-weight:800;background:var(--accent);color:var(--accent-ink);cursor:pointer;font-family:inherit;min-height:40px}
+.tt-seg{display:flex;background:rgba(255,255,255,.5);backdrop-filter:blur(var(--glass-blur,14px));-webkit-backdrop-filter:blur(var(--glass-blur,14px));border-radius:999px;padding:4px;margin-bottom:10px;border:1px solid rgba(255,255,255,.6)}
+.tt-seg button{flex:1;border:none;background:transparent;padding:9px;border-radius:999px;font-weight:800;color:var(--muted);font-family:inherit;font-size:13px;cursor:pointer}
+.tt-seg button.active{background:var(--card);color:var(--ink);box-shadow:0 2px 8px rgba(0,0,0,.07)}
+.tt-weekbar{display:flex;align-items:center;justify-content:space-between;padding:8px 12px;border-radius:18px;margin-bottom:8px}
+.tt-weekbar b{font-size:13px}
+.tt-weekbar small{font-size:11px;color:var(--muted);display:block;font-weight:600}
+.tt-weekbar button{border:none;background:var(--card);width:32px;height:32px;border-radius:50%;font-size:18px;cursor:pointer;color:var(--ink);flex:0 0 32px}
+.tt-days{display:grid;grid-template-columns:44px repeat(7,minmax(0,1fr));border-radius:18px 18px 0 0;padding:6px 0 2px}
+.tt-day{text-align:center;padding:4px 0;border-radius:12px}
+.tt-day .w{font-size:11px;color:var(--muted);display:block}
+.tt-day .n{font-size:14px;font-weight:800}
+.tt-day.today{background:var(--accent);color:var(--accent-ink)}
+.tt-day.today .w{color:inherit;opacity:.8}
+.tt-grid-wrap{border-radius:0 0 20px 20px;padding:4px 6px 10px;overflow-x:auto}
+.tt-grid{display:grid;grid-template-columns:44px repeat(7,minmax(0,1fr));grid-auto-rows:64px;position:relative}
+.tt-time{display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:10px;color:var(--muted);line-height:1.2}
+.tt-time b{font-size:12px;color:var(--ink)}
+.tt-cell{border-top:1px solid rgba(120,100,95,.12);border-left:1px solid rgba(120,100,95,.07)}
+.tt-course{z-index:2;margin:2px;border-radius:14px;padding:5px;overflow:hidden;color:#fff;display:flex;flex-direction:column;gap:1px;font-size:10px;line-height:1.25;cursor:pointer;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 4px 10px rgba(80,60,55,.16)}
+.tt-course b{font-size:11.5px;font-weight:800;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tt-course span{opacity:.94;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tt-empty{grid-column:2 / -1;grid-row:1 / -1;display:grid;place-items:center;color:var(--muted);font-size:13px;z-index:3;background:rgba(255,255,255,.25);border-radius:16px}
+.tt-exam-item{display:flex;gap:12px;border-radius:18px;padding:12px 14px;margin-bottom:10px;align-items:center}
+.tt-exam-date{flex:0 0 56px;text-align:center;background:var(--soft);border-radius:14px;padding:8px 4px}
+.tt-exam-date b{display:block;font-size:20px;font-weight:900;line-height:1.1}
+.tt-exam-date span{font-size:11px;color:var(--muted)}
+.tt-exam-info{flex:1;min-width:0}
+.tt-exam-info b{display:block;font-size:14px;margin-bottom:3px}
+.tt-exam-info span{display:block;font-size:12px;color:var(--muted);line-height:1.5}
+.tt-count{font-size:11px;font-weight:800;background:var(--tag);padding:4px 9px;border-radius:999px;white-space:nowrap;align-self:flex-start}
+.bg-preview{height:120px;border-radius:18px;background:var(--soft) center/cover no-repeat;margin-bottom:12px}
+#ttExamView{padding-bottom:10px}
+
+/* SECTION: settings */
+.key-row{display:flex;gap:8px;align-items:center}
+.key-row input{flex:1;min-width:0}
+.key-row .btn{flex:0 0 auto;min-height:44px}
+
+/* SECTION: word full screens */
+.wscreen{position:fixed;inset:0;z-index:60;background:var(--bg);display:none;overflow-y:auto}
+.wscreen.active{display:block}
+.wscreen-inner{max-width:430px;margin:0 auto;min-height:100vh;display:flex;flex-direction:column;padding-bottom:calc(24px + env(safe-area-inset-bottom))}
+.screen-head{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:calc(14px + env(safe-area-inset-top)) 16px 10px;background:linear-gradient(180deg,var(--bg) 78%,transparent)}
+.screen-head h1{margin:0;font-size:17px;font-weight:800;flex:1;text-align:center}
+.head-side{width:70px;display:flex;align-items:center}
+.head-side.right{justify-content:flex-end}
+.back-btn{border:none;background:var(--card);width:40px;height:40px;border-radius:50%;display:grid;place-items:center;cursor:pointer;box-shadow:var(--shadow);color:var(--ink)}
+.back-btn svg{width:20px;height:20px}
+.wcontent{flex:1;padding:4px 16px 12px}
+.legend-card{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.legend-item{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:600;background:var(--card);padding:7px 10px;border-radius:999px;box-shadow:var(--shadow)}
+.legend-item i{width:12px;height:12px;border-radius:50%;display:block;border:1.5px solid rgba(0,0,0,.08)}
+.group-block{margin-bottom:14px}
+.group-title{display:flex;align-items:center;gap:8px;margin:0 4px 8px;font-size:13px;font-weight:800}
+.group-title span{font-weight:600;color:var(--muted);font-size:12px}
+.word-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.word-item{border:none;border-radius:16px;padding:12px;text-align:left;cursor:pointer;font-family:inherit;display:flex;flex-direction:column;gap:2px;min-height:56px;color:var(--ink);border:1.5px dashed rgba(0,0,0,.12);background:var(--new)}
+.word-item.learned{background:var(--learned);border:1.5px solid transparent}
+.word-item.mastered{background:var(--mastered);border:1.5px solid transparent}
+.word-item b{font-size:14px;font-weight:800}
+.word-item span{font-size:11px;color:var(--muted)}
+
+/* SECTION: detail blocks */
+.detail-word{font-size:36px;font-weight:900;letter-spacing:.5px;line-height:1.15}
+.phonetic{font-size:14px;color:var(--muted)}
+.phonetic-row{display:flex;align-items:center;gap:8px;margin:6px 0 12px}
+.pron-row{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 14px}
+.pron-btn{border:none;background:var(--card);color:var(--ink);border-radius:16px;padding:6px 12px 6px 6px;display:inline-flex;align-items:center;gap:6px;cursor:pointer;min-height:40px;font-family:inherit;transition:transform .15s;box-shadow:0 2px 8px rgba(150,110,100,.08)}
+.pron-btn:active{transform:scale(.96)}
+.pron-btn .pron-tag{width:24px;height:24px;border-radius:50%;background:var(--tag);display:grid;place-items:center;font-size:11px;font-weight:900;color:var(--ink)}
+.pron-btn .phonetic{font-size:13px;color:var(--ink)}
+.pron-btn .pron-ico{display:grid;place-items:center;color:var(--muted)}
+.pron-btn .pron-ico svg{width:15px;height:15px}
+.pron-btn.playing{background:var(--accent)}
+.pron-btn.playing .pron-ico{color:var(--accent-ink)}
+.soft-card{background:var(--soft)}
+.meaning-big{font-size:19px;font-weight:800;margin-bottom:14px}
+.detail-block{background:var(--soft);border-radius:22px;padding:16px;margin-bottom:12px;box-shadow:var(--shadow)}
+.detail-block .label{font-size:11px;font-weight:800;color:var(--muted);letter-spacing:.5px;margin-bottom:5px}
+.detail-block .val{font-size:14px;line-height:1.6}
+.affix-chips{display:flex;flex-wrap:wrap;gap:6px}
+.affix-chip{background:var(--card);border-radius:999px;padding:5px 10px;font-size:12.5px;font-weight:700}
+.example-en{font-size:14px;line-height:1.55;font-weight:600}
+.example-cn{font-size:12.5px;color:var(--muted);line-height:1.5;margin-top:4px}
+.status-line{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.status-pill{font-size:12px;font-weight:700;padding:5px 12px;border-radius:999px;background:var(--card)}
+
+/* SECTION: entry page */
+.entry-section{background:var(--card);border-radius:22px;padding:16px;margin-bottom:12px;box-shadow:var(--shadow)}
+.entry-section h3{margin:0 0 10px;font-size:14px;font-weight:800;display:flex;align-items:center;gap:6px}
+.entry-section h3 .soft-tag{font-size:11px;padding:3px 8px}
+.entry-form{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.entry-form input{flex:1;min-width:0;border:1.5px solid var(--line);border-radius:14px;padding:10px 12px;font-size:16px;font-family:inherit;background:var(--bg);color:var(--ink);outline:none}
+.entry-form input.small{flex:0 0 104px}
+.entry-form .btn{flex:0 0 auto;padding:10px 16px;min-height:44px}
+.entry-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.entry-item{display:flex;align-items:center;gap:8px;background:var(--soft);border-radius:14px;padding:10px 12px}
+.entry-item .info{flex:1;min-width:0}
+.entry-item b{display:block;font-size:14px;word-break:break-word}
+.entry-item span{font-size:12px;color:var(--muted)}
+.entry-del{border:none;background:var(--card);color:var(--muted);width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:16px;flex:0 0 32px;font-family:inherit}
+.entry-empty{font-size:12px;color:var(--muted);padding:2px}
+
+/* SECTION: learn flow */
+.learn-head{display:flex;align-items:center;justify-content:space-between;padding:calc(14px + env(safe-area-inset-top)) 16px 8px;gap:10px}
+.learn-progress{flex:1;min-width:0}
+.learn-progress .labels{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);margin-bottom:4px}
+.master-btn{border:none;background:var(--card);color:var(--accent-ink);font-weight:900;font-size:15px;width:52px;height:44px;border-radius:999px;box-shadow:var(--shadow);cursor:pointer;flex:0 0 52px;border:2px solid var(--accent)}
+.master-btn:active{background:var(--accent)}
+.group-intro-root{font-size:44px;font-weight:900;text-align:center;margin:6px 0 2px}
+.group-intro-sub{text-align:center;font-size:14px;color:var(--muted);margin-bottom:16px}
+.word-card{padding:20px}
+.word-card .counter{font-size:12px;color:var(--muted);font-weight:700;margin-bottom:10px}
+.summary-line{display:flex;justify-content:space-around;text-align:center;margin:18px 0}
+.summary-line b{display:block;font-size:26px;font-weight:900}
+.summary-line span{font-size:12px;color:var(--muted)}
+
+/* SECTION: review flow */
+.quiz-timer{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.timer-track{flex:1;height:8px;border-radius:999px;background:var(--soft);overflow:hidden}
+.timer-track i{display:block;height:100%;width:100%;background:var(--accent);transition:width .05s linear}
+.timer-num{font-size:13px;font-weight:900;font-variant-numeric:tabular-nums;min-width:38px;text-align:right}
+.quiz-options{display:flex;flex-direction:column;gap:8px}
+.quiz-option{border:none;background:var(--soft);border-radius:16px;padding:14px 16px;font-size:15px;font-weight:700;text-align:left;cursor:pointer;color:var(--ink);min-height:50px;font-family:inherit}
+.quiz-option.right{background:var(--accent);color:var(--accent-ink)}
+.quiz-option.wrong{background:#f6d5d1;color:#9b4a43}
+.quiz-option:disabled{cursor:default}
+.spell-zone input{width:100%;border:2px solid var(--line);border-radius:18px;padding:14px 16px;font-size:18px;font-weight:700;letter-spacing:1px;outline:none;background:var(--card);color:var(--ink);font-family:inherit}
+.spell-zone input:focus{border-color:var(--accent)}
+.hint-box{background:var(--soft);border-radius:14px;padding:10px 14px;font-size:13px;font-weight:700;margin-bottom:10px;display:none}
+.hint-box.show{display:block}
+.spell-actions{display:flex;gap:8px;margin-top:10px}
+.spell-actions .btn{flex:1}
+.result-banner{border-radius:18px;padding:12px 14px;font-size:13px;font-weight:700;line-height:1.55;margin-bottom:12px}
+.result-banner.ok{background:var(--soft);color:var(--ink)}
+.result-banner.bad{background:#f6d5d1;color:#9b4a43}
+.schedule-note{background:var(--soft);border-radius:16px;padding:12px 14px;font-size:12.5px;line-height:1.6;margin-top:12px}
+
+/* SECTION: toast & reminder */
+.toast{position:fixed;left:50%;top:80px;transform:translate(-50%,-12px);z-index:90;background:var(--card);color:var(--ink);padding:12px 18px;border-radius:999px;font-size:14px;font-weight:600;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;max-width:calc(100vw - 40px);text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.reminder{position:fixed;left:50%;bottom:96px;transform:translate(-50%,20px);z-index:55;width:calc(100% - 36px);max-width:390px;background:var(--card);border-radius:22px;padding:14px 16px;box-shadow:0 14px 36px rgba(110,90,84,.22);display:flex;gap:12px;align-items:flex-start;opacity:0;pointer-events:none;transition:.3s;border:2px solid var(--accent)}
+.reminder.show{opacity:1;pointer-events:auto;transform:translate(-50%,0)}
+.reminder .bubble-ico{flex:0 0 36px;width:36px;height:36px;border-radius:50%;background:var(--soft);display:grid;place-items:center;font-size:18px}
+.reminder h4{margin:0 0 2px;font-size:14px}
+.reminder p{margin:0;font-size:12.5px;color:var(--muted);line-height:1.45}
+.reminder button{border:none;background:var(--soft);border-radius:999px;padding:6px 12px;font-size:12px;font-weight:700;color:var(--ink);cursor:pointer;margin-top:8px;min-height:32px}
+</style>
+</head>
+<body data-theme="t1">
+<div class="app">
+  <!-- SECTION: topbar -->
+  <header class="topbar">
+    <div class="brand"><span class="dot">研</span><span>研途小站</span></div>
+    <button class="icon-btn" id="settingsBtn" aria-label="打开设置">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h9M18 7h2M4 17h2M11 17h9"/><circle cx="15.5" cy="7" r="2.2"/><circle cx="8.5" cy="17" r="2.2"/></svg>
+    </button>
+  </header>
+
+  <main>
+    <!-- SECTION: page-home -->
+    <section class="page active" id="page-home">
+      <div class="card hero">
+        <div>
+          <div class="date-big">12月25日</div>
+          <div class="weekday">星期五</div>
+        </div>
+        <div class="hero-sticker">🐻</div>
+        <div class="hero-right">
+          <span class="round-badge">第 1 轮</span>
+          <div class="countdown">距本轮截止还有 12 天</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">
+          <h2>今日任务</h2>
+          <span class="soft-tag" id="homeTaskSummary">0 / 4 已完成</span>
+        </div>
+        <ul class="checklist" id="homeChecklist"></ul>
+      </div>
+
+      <div class="card">
+        <div class="card-title">
+          <h2>今日背单词</h2>
+          <span class="soft-tag">第 1 遍</span>
+        </div>
+        <div class="word-row">
+          <div><div class="big-num" id="homeWordNew">6</div><div class="mini-label">今日新学</div></div>
+          <div><div class="big-num" id="homeWordReview">7</div><div class="mini-label">复习到期</div></div>
+          <div><div class="big-num" id="homeWordPct">37.5%</div><div class="mini-label">已背进度</div></div>
+        </div>
+        <div class="progress" style="margin:12px 0 14px"><i id="homeWordBar" style="width:37.5%"></i></div>
+        <button class="btn block" id="goWords">去背单词</button>
+      </div>
+
+      <div class="card">
+        <div class="card-title">
+          <h2>今日学习内容</h2>
+          <button class="more" id="goStudy">全部科目</button>
+        </div>
+        <ul class="checklist" id="homeStudyList"></ul>
+        <p class="rule-text">这里的任务和「今日任务」「日程」是同一份，在哪儿勾选都一样。</p>
+      </div>
+
+      <button class="quick-note" id="quickNote">
+        <span class="plus">+</span>
+        <span>记一笔… 想法、待办、错题都能记</span>
+      </button>
+    </section>
+
+    <!-- SECTION: page-notes -->
+    <section class="page" id="page-notes">
+      <div class="search-bar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input id="noteSearch" type="search" placeholder="搜索标题、正文或标签">
+      </div>
+      <div class="chips" id="noteChips"></div>
+      <div id="noteList"></div>
+      <button class="quick-note" id="addNoteBtn"><span class="plus">+</span><span>新建记事</span></button>
+    </section>
+
+    <!-- SECTION: page-schedule -->
+    <section class="page" id="page-schedule">
+      <div class="card">
+        <div class="cal-head">
+          <button class="more" id="calPrev" aria-label="上个月">‹</button>
+          <h2 id="calTitle">2026 年 12 月</h2>
+          <div style="display:flex;gap:6px">
+            <button class="more" id="calNext" aria-label="下个月">›</button>
+            <button class="more" id="refreshBtn">刷新</button>
+          </div>
+        </div>
+        <div class="cal-grid" id="calGrid"></div>
+        <div class="muted" style="font-size:12px;text-align:center;margin-top:6px">小圆点表示当天有任务、课程或考试，点选日期查看安排</div>
+      </div>
+      <div class="card">
+        <div class="card-title">
+          <h2 id="dayTitle">12月25日 · 今天</h2>
+          <button class="more" id="addTaskBtn">+ 加任务</button>
+        </div>
+        <ul class="checklist" id="dayTasks"></ul>
+      </div>
+    </section>
+
+    <!-- SECTION: page-words -->
+    <section class="page" id="page-words">
+      <button class="book-btn" id="bookBtn">
+        <span class="book-cover">
+          <span class="book-title">考研<br>5500</span>
+          <span class="book-ribbon"></span>
+        </span>
+        <span class="book-info">
+          <b>我的单词书</b>
+          <span>点开可以看到全部单词</span>
+        </span>
+        <span class="book-info" style="flex:0 0 auto;text-align:right"><span class="arrow" style="font-size:12px;color:var(--muted)">查看 ›</span></span>
+      </button>
+
+      <div class="card progress-card">
+        <div class="progress-row">
+          <b>已背 <span id="wLearned">9</span> / <span id="wTotal">24</span> 词</b>
+          <span id="wPercent">37.5%</span>
+        </div>
+        <div class="progress"><i id="wBar" style="width:37.5%"></i></div>
+        <div class="legend-row">
+          <span><i style="background:var(--new)"></i>未学</span>
+          <span><i style="background:var(--learned)"></i>学过待复习</span>
+          <span><i style="background:var(--mastered)"></i>熟词</span>
+        </div>
+        <div class="stat-row">
+          <div class="stat"><b id="wStatNew">6</b><span>今日新学</span></div>
+          <div class="stat"><b id="wStatReview">7</b><span>今日复习</span></div>
+          <div class="stat"><b id="wStatMastered">2</b><span>熟词</span></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">
+          <h2 id="wLearnTitle">今日新学 · dict 词根</h2>
+          <span class="soft-tag" id="wLearnCount">6 词</span>
+        </div>
+        <p class="muted" style="margin:0 0 14px;font-size:13px;line-height:1.6">先看词根讲义，再一个一个学单词。每个单词给出词意、音标、词根词缀、背法和例句。</p>
+        <button class="btn block" id="wStartLearn">开始学习</button>
+      </div>
+
+      <div class="card">
+        <div class="card-title">
+          <h2>今日复习</h2>
+          <span class="soft-tag" id="wReviewCount">7 词</span>
+        </div>
+        <div class="review-mode-row">
+          <span>复习方式</span>
+          <div class="seg" id="wReviewModeSeg">
+            <button class="active" data-mode="meaning">词意</button>
+            <button data-mode="spell">拼写</button>
+          </div>
+        </div>
+        <button class="btn block" id="wStartReview">开始复习</button>
+        <p class="rule-text">词意模式 5 秒内作答，超时算错；拼写模式可用「提示」看一个词根。答错的词 +2 遍复习，用了提示的词 +1 遍复习。</p>
+      </div>
+    </section>
+
+    <!-- SECTION: page-timetable -->
+    <section class="page" id="page-timetable">
+      <div class="tt-top">
+        <div class="tt-title" id="ttTodayInfo">今天 12月25日 周五</div>
+        <div class="tt-actions">
+          <button class="tt-pill" id="ttBgBtn">背景</button>
+          <button class="tt-pill" id="ttImportBtn">导入课表</button>
+          <button class="tt-pill" id="ttExamImportBtn">导入考试</button>
+        </div>
+      </div>
+      <div class="tt-sem-row">
+        <select id="ttSemesterSelect"></select>
+        <button id="ttAddSemesterBtn">＋学期</button>
+      </div>
+      <div class="tt-seg" id="ttViewSeg">
+        <button data-view="week" class="active">课表</button>
+        <button data-view="exams">考试</button>
+      </div>
+      <div id="ttWeekView">
+        <div class="tt-weekbar tt-glass">
+          <button id="ttPrevWeek" aria-label="上一周">‹</button>
+          <div style="text-align:center">
+            <b id="ttWeekLabel">第 1 周</b>
+            <small id="ttWeekRange"></small>
+          </div>
+          <button id="ttNextWeek" aria-label="下一周">›</button>
+        </div>
+        <div class="tt-days tt-glass" id="ttDays"></div>
+        <div class="tt-grid-wrap tt-glass">
+          <div class="tt-grid" id="ttGrid"></div>
+        </div>
+      </div>
+      <div id="ttExamView" style="display:none">
+        <div class="muted" style="font-size:12px;margin:0 4px 8px">点考试可以查看详情、记老师的重点、生成复习计划</div>
+        <div id="ttExamList"></div>
+      </div>
+      <input type="file" id="ttPdfFile" accept=".pdf,application/pdf" hidden>
+      <input type="file" id="ttExamFile" accept=".xlsx,.xls" hidden>
+    </section>
+
+    <!-- SECTION: page-study -->
+    <section class="page" id="page-study">
+      <div class="seg" id="studyModeSeg">
+        <button class="active" data-mode="kaoyan">考研学习</button>
+        <button data-mode="final">期末周</button>
+      </div>
+      <div id="studyMainView">
+      <div class="card">
+        <div class="card-title">
+          <h2>当前轮次</h2>
+          <span class="soft-tag">第 1 轮</span>
+        </div>
+        <div class="word-row">
+          <div><div class="big-num">12 天</div><div class="mini-label">距截止（2027-01-03）</div></div>
+          <div><div class="big-num">34%</div><div class="mini-label">本轮总进度</div></div>
+        </div>
+        <div class="progress" style="margin-top:12px"><i style="width:34%"></i></div>
+      </div>
+
+      <div class="subject-tabs" id="subjectTabs">
+        <button class="subject-tab active" data-subject="民法">民法</button>
+        <button class="subject-tab" data-subject="政治">政治</button>
+        <button class="subject-tab" data-subject="英语">英语</button>
+        <button class="subject-tab" data-subject="刑法">刑法</button>
+        <button class="subject-tab" data-subject="法理学">法理学</button>
+        <button class="subject-tab" data-subject="宪法学">宪法学</button>
+        <button class="subject-tab" data-subject="法律史">法律史</button>
+      </div>
+
+      <div class="card">
+        <div class="card-title">
+          <h2 id="subjectTitle">民法 · 总进度</h2>
+          <span class="soft-tag" id="subjectPercent">55%</span>
+        </div>
+        <div class="bar-row">
+          <div class="labels"><span>网课</span><b>60%</b></div>
+          <div class="progress"><i style="width:60%"></i></div>
+        </div>
+        <div class="bar-row">
+          <div class="labels"><span>教材（背书）</span><b>48%</b></div>
+          <div class="progress"><i style="width:48%"></i></div>
+        </div>
+        <div class="bar-row" style="margin-bottom:0">
+          <div class="labels"><span>题目</span><b>50%</b></div>
+          <div class="progress"><i style="width:50%"></i></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title"><h2>今日任务</h2><span class="soft-tag">与今日页同步</span></div>
+        <ul class="checklist" id="studyTodayList"></ul>
+      </div>
+
+      <button class="btn block" id="genPlanBtn" style="margin-bottom:14px">生成 / 重排学习计划</button>
+      <div class="card">
+        <div class="card-title"><h2>本轮录入</h2><button class="more" id="addItemBtn">+ 添加条目</button></div>
+        <p style="margin:0 0 12px;font-size:13px;color:var(--muted);line-height:1.6">网课、教材目录、习题册按科目录入，填完点「生成」才会调用 AI 排计划。计划会把听课、背书、做题结合着排进每天。</p>
+        <button class="btn ghost block" id="openEntryBtn">进入录入 →</button>
+      </div>
+      </div>
+      <div id="finalWeekView" style="display:none">
+        <div class="card">
+          <div class="card-title"><h2>期末周</h2><span class="soft-tag">按考试科目</span></div>
+          <p class="rule-text" style="margin:0 0 10px">项目来自已导入的考试安排，每个科目手动录入需要复习的内容。系统按距离考试剩余的天数和每天可用时间排进日程。</p>
+          <div class="final-cap-row">
+            <label>工作日 <input id="capWeekday" type="number" min="0" step="10"> 分钟</label>
+            <label>周末 <input id="capWeekend" type="number" min="0" step="10"> 分钟</label>
+          </div>
+          <p class="rule-text">每天只排约 80% 的时间，剩下留作巩固和缓冲。</p>
+        </div>
+        <div id="finalProjects"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SECTION: tabbar -->
+  <nav class="tabbar">
+    <button class="tab active" data-page="home">
+      <span class="tab-bg"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v9h14v-9"/><path d="M10 19v-5h4v5"/></svg></span>
+      <span>今日</span>
+    </button>
+    <button class="tab" data-page="notes">
+      <span class="tab-bg"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span>
+      <span>记事</span>
+    </button>
+    <button class="tab" data-page="schedule">
+      <span class="tab-bg"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg></span>
+      <span>日程</span>
+    </button>
+    <button class="tab" data-page="words">
+      <span class="tab-bg"><svg viewBox="0 0 24 24"><path d="M4 5h7v15H4z"/><path d="M13 5h7v15h-7z"/><path d="M7 9h1M16 9h1M7 13h1M16 13h1"/></svg></span>
+      <span>背单词</span>
+    </button>
+    <button class="tab" data-page="timetable">
+      <span class="tab-bg"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M3 9h18M8 2v4M16 2v4M8 13h2M12 13h2M16 13h2M8 17h2M12 17h2"/></svg></span>
+      <span>课表</span>
+    </button>
+    <button class="tab" data-page="study">
+      <span class="tab-bg"><svg viewBox="0 0 24 24"><path d="M3 6l9-3 9 3-9 3z"/><path d="M7 8v6c0 1.5 2.2 3 5 3s5-1.5 5-3V8"/></svg></span>
+      <span>学习</span>
+    </button>
+  </nav>
+
+  <!-- SECTION: theme sheet -->
+    <!-- SECTION: note editor sheet -->
+  <div class="sheet-mask" id="noteMask">
+    <div class="sheet">
+      <h2 id="noteSheetTitle">新建记事</h2>
+      <div class="field"><label>标题</label><input id="noteTitle" type="text" placeholder="这件小事是…"></div>
+      <div class="field"><label>正文</label><textarea id="noteBody" placeholder="写点细节…"></textarea></div>
+      <div class="field"><label>标签</label><select id="noteTag"></select></div>
+      <div class="field"><label>截止日期（可选）</label><input id="noteDue" type="date"></div>
+      <div class="field" style="display:flex;align-items:center;gap:8px">
+        <input id="notePinned" type="checkbox" style="width:20px;height:20px">
+        <label for="notePinned" style="margin:0;font-size:14px;color:var(--ink)">置顶这条记事</label>
+      </div>
+      <div class="sheet-actions">
+        <button class="btn ghost" id="noteCancel">取消</button>
+        <button class="btn" id="noteSave">保存</button>
+      </div>
+      <button class="btn ghost block" id="noteDelete" style="margin-top:10px;display:none;background:#f6d5d1;color:#9b4a43">删除这条记事</button>
+    </div>
+  </div>
+
+  <!-- SECTION: task sheet -->
+  <div class="sheet-mask" id="taskMask">
+    <div class="sheet">
+      <h2>添加日程任务</h2>
+      <div class="field"><label>任务名称</label><input id="taskTitle" type="text" placeholder="比如：整理刑法笔记"></div>
+      <div class="field"><label>时间段（可选）</label><input id="taskTime" type="time"></div>
+      <div class="sheet-actions">
+        <button class="btn ghost" id="taskCancel">取消</button>
+        <button class="btn" id="taskSave">添加</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION: tag sheet -->
+  <div class="sheet-mask" id="tagMask">
+    <div class="sheet">
+      <h2>新增标签</h2>
+      <div class="field"><label>标签名称</label><input id="tagName" type="text" placeholder="比如：英语阅读、错题整理"></div>
+      <div class="sheet-actions">
+        <button class="btn ghost" id="tagCancel">取消</button>
+        <button class="btn" id="tagSave">添加</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION: bg sheet -->
+  <div class="sheet-mask" id="bgMask">
+    <div class="sheet">
+      <h2>课表背景</h2>
+      <div class="bg-preview" id="bgPreview"></div>
+      <button class="btn block" id="bgPickBtn">从相册选一张图</button>
+      <input type="file" id="bgFile" accept="image/*" hidden>
+      <div class="field" style="margin-top:14px">
+        <label>磨砂玻璃强度 <span id="bgBlurVal">14</span></label>
+        <input id="bgBlurRange" type="range" min="0" max="30" value="14" style="padding:0;border:none;background:transparent">
+      </div>
+      <button class="btn ghost block" id="bgRemoveBtn" style="margin-top:6px">移除背景图</button>
+      <button class="btn block" id="bgCloseBtn" style="margin-top:10px">完成</button>
+    </div>
+  </div>
+
+  <!-- SECTION: semester sheet -->
+  <div class="sheet-mask" id="semMask">
+    <div class="sheet">
+      <h2>新建学期</h2>
+      <div class="field"><label>学期名称</label><input id="semName" type="text" placeholder="比如：2027-2028 学年第 1 学期"></div>
+      <div class="field"><label>第一周的周一日期</label><input id="semStart" type="date" value="2027-02-22"></div>
+      <div class="sheet-actions">
+        <button class="btn ghost" id="semCancel">取消</button>
+        <button class="btn" id="semSave">创建</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION: course detail sheet -->
+  <div class="sheet-mask" id="courseMask">
+    <div class="sheet">
+      <h2 id="courseMaskTitle">课程详情</h2>
+      <div class="detail-block"><div class="label">上课时间</div><div class="val" id="cmTime"></div></div>
+      <div class="detail-block"><div class="label">地点</div><div class="val" id="cmPlace"></div></div>
+      <div class="detail-block"><div class="label">教师</div><div class="val" id="cmTeacher"></div></div>
+      <div class="detail-block"><div class="label">周数</div><div class="val" id="cmWeeks"></div></div>
+      <button class="btn block" id="courseClose">关闭</button>
+    </div>
+  </div>
+
+  <!-- SECTION: reminder bubble -->
+  <div class="reminder" id="reminder">
+    <span class="bubble-ico">🔔</span>
+    <div>
+      <h4>21:00 小提醒</h4>
+      <p>今天的背单词还没完成哦；另有 1 条记事明天到期，记得处理～</p>
+      <button id="reminderClose">知道啦</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+</div>
+
+<!-- SECTION: settings screen -->
+<div class="wscreen" id="ws-settings">
+  <div class="wscreen-inner">
+    <div class="screen-head">
+      <div class="head-side"><button class="back-btn" id="settingsBackBtn" aria-label="返回">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>
+      </button></div>
+      <h1>设置</h1>
+      <div class="head-side right"></div>
+    </div>
+    <div class="wcontent">
+      <div class="card">
+        <div class="card-title"><h2>AI 模型</h2><span class="soft-tag" id="aiStatusTag">未配置</span></div>
+        <div class="field"><label>DeepSeek API Key</label>
+          <div class="key-row">
+            <input id="apiKeyInput" type="password" placeholder="sk-..." autocomplete="off" spellcheck="false">
+            <button class="btn ghost small" id="toggleKeyBtn">显示</button>
+          </div>
+        </div>
+        <div class="field"><label>接口地址</label><input id="apiBaseInput" type="text" value="https://api.deepseek.com" spellcheck="false"></div>
+        <div class="field"><label>模型</label>
+          <select id="apiModelInput">
+            <option value="deepseek-flash">deepseek-flash（快，日常）</option>
+            <option value="deepseek-v4-pro">deepseek-v4-pro（强，复杂任务）</option>
+          </select>
+        </div>
+        <div class="sheet-actions">
+          <button class="btn ghost" id="testAiBtn">测试连接</button>
+          <button class="btn" id="saveAiBtn">保存</button>
+        </div>
+        <p class="rule-text">密钥只保存在当前浏览器本地，不会上传到别处。浏览器直连若被跨域拦截，把「接口地址」改成自己的代理地址即可。建议只在个人设备上填写。</p>
+      </div>
+      <div class="card">
+        <div class="card-title"><h2>主题配色</h2><span class="soft-tag">16 套</span></div>
+        <div class="theme-list" id="themeList">
+<button class="theme-card active" data-theme="t1"><div class="name">云顶青山（默认）</div><div class="swatches"><i style="background:#7D7D7F"></i><i style="background:#C8CFD7"></i><i style="background:#F2F0E1"></i><i style="background:#DDDCCA"></i></div></button>
+        <button class="theme-card" data-theme="t2"><div class="name">莲蓉汤圆</div><div class="swatches"><i style="background:#5C5C5A"></i><i style="background:#9C918D"></i><i style="background:#C8C7C2"></i><i style="background:#FDF9EE"></i></div></button>
+        <button class="theme-card" data-theme="t3"><div class="name">冷若冰霜</div><div class="swatches"><i style="background:#415371"></i><i style="background:#7BABCF"></i><i style="background:#B8CFE6"></i><i style="background:#E0DDEF"></i></div></button>
+        <button class="theme-card" data-theme="t4"><div class="name">奶咖飘香</div><div class="swatches"><i style="background:#75584E"></i><i style="background:#3A303D"></i><i style="background:#80A1A0"></i><i style="background:#D4C7B9"></i></div></button>
+        <button class="theme-card" data-theme="t5"><div class="name">半熟奶昔</div><div class="swatches"><i style="background:#6D8762"></i><i style="background:#BACF94"></i><i style="background:#F5DAD1"></i><i style="background:#FCFFE0"></i></div></button>
+        <button class="theme-card" data-theme="t6"><div class="name">乌梅浆果</div><div class="swatches"><i style="background:#4F273B"></i><i style="background:#AB7B9A"></i><i style="background:#E0DAC8"></i><i style="background:#A7C7D6"></i></div></button>
+        <button class="theme-card" data-theme="t7"><div class="name">绿野仙踪</div><div class="swatches"><i style="background:#37826E"></i><i style="background:#90C292"></i><i style="background:#A2DBCE"></i><i style="background:#F0FAB6"></i></div></button>
+        <button class="theme-card" data-theme="t8"><div class="name">蜜汁西点</div><div class="swatches"><i style="background:#4E594C"></i><i style="background:#877058"></i><i style="background:#FA98A5"></i><i style="background:#E6E1D4"></i></div></button>
+        <button class="theme-card" data-theme="t9"><div class="name">白桃气泡</div><div class="swatches"><i style="background:#E8AFB5"></i><i style="background:#F8CED2"></i><i style="background:#FAE6DB"></i><i style="background:#DBE1DD"></i></div></button>
+        <button class="theme-card" data-theme="t10"><div class="name">芝士布丁</div><div class="swatches"><i style="background:#5A5A5C"></i><i style="background:#D4CDC3"></i><i style="background:#D7DCE2"></i><i style="background:#FCF2E6"></i></div></button>
+        <button class="theme-card" data-theme="t11"><div class="name">冰沙西梅</div><div class="swatches"><i style="background:#374A5C"></i><i style="background:#52A7BF"></i><i style="background:#F2CBD0"></i><i style="background:#FAF3EE"></i></div></button>
+        <button class="theme-card" data-theme="t12"><div class="name">极寒之地</div><div class="swatches"><i style="background:#70707F"></i><i style="background:#C8CFD7"></i><i style="background:#F2F0E1"></i><i style="background:#DDDCCA"></i></div></button>
+        <button class="theme-card" data-theme="t13"><div class="name">焦糖布丁</div><div class="swatches"><i style="background:#5E504A"></i><i style="background:#D6CABA"></i><i style="background:#D7DFE2"></i><i style="background:#F4F7E7"></i></div></button>
+        <button class="theme-card" data-theme="t14"><div class="name">普罗旺斯</div><div class="swatches"><i style="background:#504657"></i><i style="background:#7D726E"></i><i style="background:#D5C3DE"></i><i style="background:#FAEEEE"></i></div></button>
+        <button class="theme-card" data-theme="t15"><div class="name">卡布奇诺</div><div class="swatches"><i style="background:#4F5957"></i><i style="background:#9C988D"></i><i style="background:#C3C8C7"></i><i style="background:#FDFDEE"></i></div></button>
+        <button class="theme-card" data-theme="t16"><div class="name">乱世佳人</div><div class="swatches"><i style="background:#615050"></i><i style="background:#7C6C83"></i><i style="background:#CCD1C6"></i><i style="background:#FFF6E3"></i></div></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SECTION: final project screen -->
+<div class="wscreen" id="ws-final">
+  <div class="wscreen-inner">
+    <div class="screen-head">
+      <div class="head-side"><button class="back-btn" id="finalBackBtn" aria-label="返回">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>
+      </button></div>
+      <h1 id="finalTitle">复习内容</h1>
+      <div class="head-side right"></div>
+    </div>
+    <div class="wcontent">
+      <div class="card" id="finalExamCard"></div>
+      <div class="card">
+        <div class="card-title"><h2>手动录入复习内容</h2><span class="soft-tag" id="finalSummary">0 项</span></div>
+        <div class="final-add-form">
+          <input id="finalItemName" type="text" placeholder="内容名称，如 第3章 国际法主体">
+          <input id="finalItemMin" class="small" type="number" min="5" step="5" placeholder="分钟">
+          <button class="btn small" id="finalItemAdd">添加</button>
+        </div>
+        <div id="finalItems"></div>
+        <div class="progress" style="margin-top:8px"><i id="finalBar" style="width:0%"></i></div>
+        <p class="rule-text" id="finalProgressText"></p>
+      </div>
+      <button class="btn block" id="finalGenPlan">生成 / 重排复习计划（排进日程）</button>
+      <p class="rule-text" style="text-align:center">按距离考试的天数和每天可用时间排，排不下的往后顺延。</p>
+    </div>
+  </div>
+</div>
+
+<!-- SECTION: exam detail screen -->
+<div class="wscreen" id="ws-exam">
+  <div class="wscreen-inner">
+    <div class="screen-head">
+      <div class="head-side"><button class="back-btn" id="examBackBtn" aria-label="返回考试列表">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>
+      </button></div>
+      <h1>考试详情</h1>
+      <div class="head-side right"></div>
+    </div>
+    <div class="wcontent">
+      <div class="card">
+        <div class="card-title"><h2 id="examDetailName">考试</h2><span class="soft-tag" id="examDetailCount"></span></div>
+        <div class="exam-info-line"><span>考试时间</span><b id="examDetailTime"></b></div>
+        <div class="exam-info-line"><span>地点</span><b id="examDetailPlace"></b></div>
+        <div class="exam-info-line"><span>校区</span><b id="examDetailCampus"></b></div>
+        <div class="exam-info-line"><span>考试名称</span><b id="examDetailExamName"></b></div>
+      </div>
+      <div class="card">
+        <div class="card-title"><h2>老师说的重点</h2><span class="soft-tag">仅记录</span></div>
+        <textarea id="examKeyPoints" placeholder="记下老师划的重点、提醒的题型…"></textarea>
+        <button class="btn small" id="saveKeyPoints" style="width:100%;margin-top:8px">保存重点</button>
+        <p class="rule-text">只作为自己的备忘，不参与复习计划生成。</p>
+      </div>
+      <div class="card">
+        <div class="card-title"><h2>复习内容</h2></div>
+        <p id="examProjSummary" style="margin:0 0 12px;font-size:13px;color:var(--muted);line-height:1.6"></p>
+        <div style="display:flex;gap:8px">
+          <button class="btn ghost" id="examGoProject" style="flex:1">去录入 / 查看</button>
+          <button class="btn" id="examGenPlan" style="flex:1">生成计划</button>
+        </div>
+      </div>
+      <button class="btn ghost block" id="examCloseBtn">返回考试列表</button>
+    </div>
+  </div>
+</div>
+
+<!-- SECTION: word book screen -->
+<div class="wscreen" id="ws-book">
+  <div class="wscreen-inner">
+    <div class="screen-head">
+      <div class="head-side"><button class="back-btn" id="bookBackBtn" aria-label="返回">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>
+      </button></div>
+      <h1>我的单词书</h1>
+      <div class="head-side right"></div>
+    </div>
+    <div class="wcontent">
+      <div class="legend-card">
+        <span class="legend-item"><i style="background:var(--new);border-style:dashed"></i>未学</span>
+        <span class="legend-item"><i style="background:var(--learned)"></i>学过待复习</span>
+        <span class="legend-item"><i style="background:var(--mastered)"></i>熟词</span>
+      </div>
+      <div id="bookGroups"></div>
+    </div>
+  </div>
+</div>
+
+<!-- SECTION: word detail screen -->
+<div class="wscreen" id="ws-detail">
+  <div class="wscreen-inner">
+    <div class="screen-head">
+      <div class="head-side"><button class="back-btn" id="detailBackBtn" aria-label="返回单词书">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>
+      </button></div>
+      <h1>单词详情</h1>
+      <div class="head-side right"></div>
+    </div>
+    <div class="wcontent" id="detailBody"></div>
+  </div>
+</div>
+
+<!-- SECTION: entry screen -->
+<div class="wscreen" id="ws-entry">
+  <div class="wscreen-inner">
+    <div class="screen-head">
+      <div class="head-side"><button class="back-btn" id="entryBackBtn" aria-label="返回">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>
+      </button></div>
+      <h1>本轮录入</h1>
+      <div class="head-side right"></div>
+    </div>
+    <div class="wcontent">
+      <div class="subject-tabs" id="entrySubjectTabs"></div>
+      <div id="entryContent"></div>
+      <button class="btn block" id="entryGenBtn" style="margin-top:4px">生成 / 重排学习计划</button>
+      <p class="rule-text" style="text-align:center">填完记得点「生成」，计划会把内容排进每天的今日任务里。</p>
+    </div>
+  </div>
+</div>
+
+<!-- SECTION: learn intro screen -->
+<div class="wscreen" id="ws-learn-intro">
+  <div class="wscreen-inner">
+    <div class="screen-head">
+      <div class="head-side"><button class="back-btn" id="introBackBtn" aria-label="返回">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>
+      </button></div>
+      <h1>词根讲义</h1>
+      <div class="head-side right"></div>
+    </div>
+    <div class="wcontent">
+      <div class="card" style="text-align:center">
+        <div class="group-intro-root" id="introRoot">dict</div>
+        <div class="group-intro-sub" id="introMeaning">= 说</div>
+        <span class="soft-tag">AI 生成，仅供参考</span>
+      </div>
+      <div class="detail-block"><div class="label">词根本义</div><div class="val" id="introOrigin"></div></div>
+      <div class="detail-block"><div class="label">记忆助记</div><div class="val" id="introTip"></div></div>
+      <div class="detail-block">
+        <div class="label">本组单词 · <span id="introWordCount"></span></div>
+        <div class="affix-chips" id="introWords" style="margin-top:6px"></div>
+      </div>
+      <button class="btn block" id="beginGroupBtn">开始学这组单词</button>
+    </div>
+  </div>
+</div>
+
+<!-- SECTION: learn word screen -->
+<div class="wscreen" id="ws-learn-word">
+  <div class="wscreen-inner">
+    <div class="learn-head">
+      <button class="back-btn" id="learnExitBtn" aria-label="退出学习">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <div class="learn-progress">
+        <div class="labels"><span id="learnCounter">第 1 / 6 个</span><span id="learnProgressText">已背 9 / 24</span></div>
+        <div class="progress" style="height:8px"><i id="learnBar" style="width:37.5%"></i></div>
+      </div>
+      <button class="master-btn" id="masterBtn">熟</button>
+    </div>
+    <div class="wcontent" id="learnWordBody"></div>
+  </div>
+</div>
+
+<!-- SECTION: learn summary screen -->
+<div class="wscreen" id="ws-learn-summary">
+  <div class="wscreen-inner">
+    <div class="screen-head">
+      <div class="head-side"></div><h1>本组学完啦</h1><div class="head-side right"></div>
+    </div>
+    <div class="wcontent">
+      <div class="card" style="text-align:center">
+        <div style="font-size:42px;margin-top:6px">🎉</div>
+        <p style="margin:10px 0 0;font-size:14px;color:var(--muted)" id="summaryGroupName"></p>
+        <div class="summary-line">
+          <div><b id="summaryTime">00:00</b><span>用时</span></div>
+          <div><b id="summaryCount">6</b><span>学习词数</span></div>
+          <div><b id="summaryMastered">0</b><span>标为熟词</span></div>
+        </div>
+        <p class="muted" style="margin:0;font-size:12px;line-height:1.6">这组单词已进入今日复习队列，记得今天完成一次复习；今日页的背单词任务也已同步勾选。</p>
+      </div>
+      <button class="btn block" id="continueNextBtn" style="margin-bottom:10px">继续学习下一组</button>
+      <button class="btn ghost block" id="learnSummaryExit">退出，回到背单词</button>
+    </div>
+  </div>
+</div>
+
+<!-- SECTION: review quiz screen -->
+<div class="wscreen" id="ws-review-quiz">
+  <div class="wscreen-inner">
+    <div class="screen-head">
+      <div class="head-side"><button class="back-btn" id="reviewExitBtn" aria-label="退出复习">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button></div>
+      <h1 id="reviewHeadTitle">复习 · 词意模式</h1>
+      <div class="head-side right" style="font-size:12px;color:var(--muted);justify-content:flex-end" id="reviewCounter">1 / 7</div>
+    </div>
+    <div class="wcontent" id="reviewQuizBody"></div>
+  </div>
+</div>
+
+<!-- SECTION: review detail screen -->
+<div class="wscreen" id="ws-review-detail">
+  <div class="wscreen-inner">
+    <div class="screen-head">
+      <div class="head-side"></div><h1>再看一遍这个词</h1><div class="head-side right"></div>
+    </div>
+    <div class="wcontent" id="reviewDetailBody"></div>
+  </div>
+</div>
+
+<!-- SECTION: review summary screen -->
+<div class="wscreen" id="ws-review-summary">
+  <div class="wscreen-inner">
+    <div class="screen-head">
+      <div class="head-side"></div><h1>复习完成</h1><div class="head-side right"></div>
+    </div>
+    <div class="wcontent">
+      <div class="card" style="text-align:center">
+        <div style="font-size:40px;margin-top:6px">✨</div>
+        <div class="summary-line">
+          <div><b id="rsCount">7</b><span>复习词数</span></div>
+          <div><b id="rsRight">5</b><span>回答正确</span></div>
+          <div><b id="rsWrong">2</b><span>回答错误</span></div>
+        </div>
+        <p class="muted" style="margin:0;font-size:12.5px;line-height:1.65" id="rsNote"></p>
+      </div>
+      <div class="card">
+        <div class="card-title"><h2>后续安排</h2></div>
+        <p class="rule-text" style="margin:0">· 首次复习正确 → 10 天后进行第二次复习<br>· 答错的词 → 增加 2 遍复习，由 AI 安排后续复习节奏<br>· 用了提示的词 → 增加 1 遍复习<br>· 标记为「熟」的词 → 不再需要复习</p>
+      </div>
+      <button class="btn block" id="reviewSummaryExit">回到背单词</button>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script>
+/* SECTION: data */
+const GROUPS = [
+  { id:"dict", root:"dict", meaning:"说", origin:"dict 来自拉丁语 dicere（说）。凡是带 dict 的单词，基本都和「说」有关。", tip:"看到 dict 先想到「说」：提前说 → 预测，说定 → 裁决，反着说 → 反驳。", words:["w1","w2","w3","w4","w5","w6"] },
+  { id:"spect", root:"spect", meaning:"看", origin:"spect 来自拉丁语 specere（看）。带 spect 的词，核心动作都是「看」。", tip:"加前缀换方向：in 向内看 → 检查，ex 向外看 → 期待，pro 向前看 → 前景。", words:["w7","w8","w9","w10","w11","w12"] },
+  { id:"port", root:"port", meaning:"拿；运", origin:"port 来自拉丁语 portare（拿、运）。带 port 的词多与搬运、携带有关。", tip:"记住「拿在手里、运往某处」，再记方向前缀：im 进、ex 出、trans 跨。", words:["w13","w14","w15","w16","w17","w18"] },
+  { id:"mit", root:"mit / miss", meaning:"送；派", origin:"mit 和 miss 都来自拉丁语 mittere（送、派出）。一个送出去、一个派出去。", tip:"把「送」想成寄快递：sub 往下送 → 提交，dis 分开送走 → 解散，trans 送过去 → 传输。", words:["w19","w20","w21","w22","w23","w24"] }
+];
+
+const WORDS = [
+  { id:"w1", group:"dict", word:"predict", phonetic:"/prɪˈdɪkt/", phoneticUs:"/prɪˈdɪkt/", meaning:"v. 预测；预言", short:"预测；预言", affix:["pre- 提前","dict 说"], memory:"提前（pre）说出来（dict），就是预测。", example:"Experts predict that prices will rise next year.", exampleCn:"专家预测明年价格会上涨。", status:"new" },
+  { id:"w2", group:"dict", word:"dictate", phonetic:"/dɪkˈteɪt/", phoneticUs:"/ˈdɪkteɪt/", meaning:"v. 口述；命令；支配", short:"口述；命令", affix:["dict 说","-ate 动词后缀"], memory:"一直说说说，让别人照着写 → 口述；命令。", example:"The teacher dictated a passage to the class.", exampleCn:"老师向全班口述了一段文字。", status:"new" },
+  { id:"w3", group:"dict", word:"verdict", phonetic:"/ˈvɜːdɪkt/", phoneticUs:"/ˈvɜːrdɪkt/", meaning:"n. 裁决；判决；结论", short:"裁决；判决", affix:["ver- 真","dict 说"], memory:"把真相（ver）说出来（dict）→ 正式裁决。", example:"The jury reached a verdict after two hours.", exampleCn:"陪审团两小时后作出了裁决。", status:"new" },
+  { id:"w4", group:"dict", word:"contradict", phonetic:"/ˌkɒntrəˈdɪkt/", phoneticUs:"/ˌkɑːntrəˈdɪkt/", meaning:"v. 反驳；与…相矛盾", short:"反驳；相矛盾", affix:["contra- 相反","dict 说"], memory:"说（dict）相反（contra）的话 → 反驳。", example:"His actions contradict what he said.", exampleCn:"他的行为与他说的话相矛盾。", status:"new" },
+  { id:"w5", group:"dict", word:"indicate", phonetic:"/ˈɪndɪkeɪt/", phoneticUs:"/ˈɪndɪkeɪt/", meaning:"v. 表明；指示；暗示", short:"表明；指示", affix:["in- 向内","dic 说","-ate 动词后缀"], memory:"指向里面说出来 → 指示、表明。", example:"The sign indicates the way to the station.", exampleCn:"这个标志指示去车站的路。", status:"new" },
+  { id:"w6", group:"dict", word:"dictionary", phonetic:"/ˈdɪkʃənri/", phoneticUs:"/ˈdɪkʃəneri/", meaning:"n. 词典；字典", short:"词典；字典", affix:["dict 说","-ion 名词后缀","-ary 名词后缀"], memory:"专门「说」清楚每个词怎么读、怎么用的书 → 词典。", example:"Look up the new word in the dictionary.", exampleCn:"在词典里查一下这个新单词。", status:"new" },
+  { id:"w7", group:"spect", word:"inspect", phonetic:"/ɪnˈspekt/", phoneticUs:"/ɪnˈspekt/", meaning:"v. 检查；视察", short:"检查；视察", affix:["in- 向内","spect 看"], memory:"往里面仔细看 → 检查。", example:"Officials will inspect the building tomorrow.", exampleCn:"官员们明天会视察这栋楼。", status:"learned" },
+  { id:"w8", group:"spect", word:"expect", phonetic:"/ɪkˈspekt/", phoneticUs:"/ɪkˈspekt/", meaning:"v. 期待；预期；预料", short:"期待；预期", affix:["ex- 向外","spect 看"], memory:"向外看、望眼欲穿 → 期待。", example:"We expect to finish the project by Friday.", exampleCn:"我们预计周五前完成项目。", status:"mastered" },
+  { id:"w9", group:"spect", word:"respect", phonetic:"/rɪˈspekt/", phoneticUs:"/rɪˈspekt/", meaning:"v./n. 尊重；尊敬", short:"尊重；尊敬", affix:["re- 一再","spect 看"], memory:"值得一再地看 → 敬重。", example:"Students should respect their teachers.", exampleCn:"学生应该尊敬老师。", status:"mastered" },
+  { id:"w10", group:"spect", word:"prospect", phonetic:"/ˈprɒspekt/", phoneticUs:"/ˈprɑːspekt/", meaning:"n. 前景；展望；可能性", short:"前景；展望", affix:["pro- 向前","spect 看"], memory:"向前看 → 前景。", example:"The job offers good career prospects.", exampleCn:"这份工作有很好的职业前景。", status:"learned" },
+  { id:"w11", group:"spect", word:"perspective", phonetic:"/pəˈspektɪv/", phoneticUs:"/pərˈspektɪv/", meaning:"n. 视角；观点；透视", short:"视角；观点", affix:["per- 透过","spect 看","-ive 名词后缀"], memory:"透过一个角度看过去 → 视角。", example:"Try to see it from her perspective.", exampleCn:"试着从她的视角看这件事。", status:"learned" },
+  { id:"w12", group:"spect", word:"spectator", phonetic:"/spekˈteɪtə/", phoneticUs:"/ˈspekteɪtər/", meaning:"n. 观众；旁观者", short:"观众；旁观者", affix:["spect 看","-ator 人"], memory:"看的人 → 观众。", example:"The spectators cheered for the team.", exampleCn:"观众为球队欢呼。", status:"learned" },
+  { id:"w13", group:"port", word:"import", phonetic:"/ˈɪmpɔːt/", phoneticUs:"/ˈɪmpɔːrt/", meaning:"v./n. 进口；输入", short:"进口；输入", affix:["im- 向内","port 运"], memory:"从外面运进来 → 进口。", example:"China imports soybeans from Brazil.", exampleCn:"中国从巴西进口大豆。", status:"learned" },
+  { id:"w14", group:"port", word:"export", phonetic:"/ˈekspɔːt/", phoneticUs:"/ˈekspɔːrt/", meaning:"v./n. 出口；输出", short:"出口；输出", affix:["ex- 向外","port 运"], memory:"运出去 → 出口。", example:"The country exports tea to Europe.", exampleCn:"这个国家向欧洲出口茶叶。", status:"learned" },
+  { id:"w15", group:"port", word:"portable", phonetic:"/ˈpɔːtəbl/", phoneticUs:"/ˈpɔːrtəbl/", meaning:"adj. 便携的；手提的", short:"便携的", affix:["port 拿","-able 可…的"], memory:"可以拿走的 → 便携的。", example:"This is a portable speaker.", exampleCn:"这是一个便携音箱。", status:"learned" },
+  { id:"w16", group:"port", word:"transport", phonetic:"/trænˈspɔːt/", phoneticUs:"/ˈtrænspɔːrt/", meaning:"v./n. 运输；交通", short:"运输；交通", affix:["trans- 跨越","port 运"], memory:"跨地区运过去 → 运输。", example:"The city needs better public transport.", exampleCn:"这座城市需要更好的公共交通。", status:"new" },
+  { id:"w17", group:"port", word:"support", phonetic:"/səˈpɔːt/", phoneticUs:"/səˈpɔːrt/", meaning:"v./n. 支持；支撑", short:"支持；支撑", affix:["sup- 在下","port 拿"], memory:"从下面托住 → 支撑、支持。", example:"Thank you for supporting my plan.", exampleCn:"谢谢你支持我的计划。", status:"new" },
+  { id:"w18", group:"port", word:"report", phonetic:"/rɪˈpɔːt/", phoneticUs:"/rɪˈpɔːrt/", meaning:"v./n. 报告；报道", short:"报告；报道", affix:["re- 回","port 带"], memory:"把消息带回来 → 报告。", example:"She reported the news to the manager.", exampleCn:"她向经理报告了这个消息。", status:"new" },
+  { id:"w19", group:"mit", word:"permit", phonetic:"/pəˈmɪt/", phoneticUs:"/pərˈmɪt/", meaning:"v. 允许；许可 n. 许可证", short:"允许；许可", affix:["per- 通过","mit 送"], memory:"让事情通过放行 → 允许。", example:"Smoking is not permitted here.", exampleCn:"这里不允许吸烟。", status:"new" },
+  { id:"w20", group:"mit", word:"submit", phonetic:"/səbˈmɪt/", phoneticUs:"/səbˈmɪt/", meaning:"v. 提交；服从；屈服", short:"提交；屈服", affix:["sub- 向下","mit 送"], memory:"把东西往上交，把姿态放低 → 提交、屈服。", example:"Please submit your essay before Friday.", exampleCn:"请在周五前提交你的论文。", status:"new" },
+  { id:"w21", group:"mit", word:"admit", phonetic:"/ədˈmɪt/", phoneticUs:"/ədˈmɪt/", meaning:"v. 承认；准许进入", short:"承认；准许进入", affix:["ad- 向","mit 送"], memory:"把人或事实放进来 → 准许进入、承认。", example:"He admitted making a mistake.", exampleCn:"他承认自己犯了错。", status:"new" },
+  { id:"w22", group:"mit", word:"dismiss", phonetic:"/dɪsˈmɪs/", phoneticUs:"/dɪsˈmɪs/", meaning:"v. 解雇；解散；驳回", short:"解雇；驳回", affix:["dis- 分开","miss 送"], memory:"把人送走 → 解散、解雇。", example:"The company dismissed two employees.", exampleCn:"公司解雇了两名员工。", status:"new" },
+  { id:"w23", group:"mit", word:"mission", phonetic:"/ˈmɪʃn/", phoneticUs:"/ˈmɪʃn/", meaning:"n. 任务；使命", short:"任务；使命", affix:["miss 送","-ion 名词后缀"], memory:"被派出去做的事 → 任务、使命。", example:"Their mission is to protect the forest.", exampleCn:"他们的使命是保护森林。", status:"new" },
+  { id:"w24", group:"mit", word:"transmit", phonetic:"/trænzˈmɪt/", phoneticUs:"/trænsˈmɪt/", meaning:"v. 传输；传播；发射", short:"传输；传播", affix:["trans- 跨越","mit 送"], memory:"跨越空间送过去 → 传输。", example:"The tower transmits signals across the city.", exampleCn:"这座塔向全城传输信号。", status:"new" }
+];
+const STATUS_LABEL = { new:"未学", learned:"学过 · 待复习", mastered:"熟词" };
+
+const defaultTasks = {
+  "2026-12-25":[
+    { id:"t1", type:"word", title:"背单词 · 新学 dict 词根", sub:"第 1 遍 · 约 25 分钟", done:false },
+    { id:"t2", type:"study", subject:"民法", title:"民法 · 合同编 第 3 讲", sub:"学习内容 · 网课 · 约 90 分钟", done:false },
+    { id:"t3", type:"study", subject:"宪法学", title:"宪法学 · 国家机构 第 2 节", sub:"巩固内容 · 教材 P45-60 · 约 35 分钟", done:false },
+    { id:"t4", type:"schedule", title:"整理宪法学笔记", sub:"日程 · 预留 40 分钟", done:false }
+  ],
+  "2026-12-23":[
+    { id:"d1", type:"word", title:"背单词 · 复习 + 继续下一组", sub:"约 25 分钟", done:false },
+    { id:"d2", type:"study", subject:"刑法", title:"刑法 · 犯罪构成 第 1 讲", sub:"学习内容 · 网课 · 约 80 分钟", done:false }
+  ],
+  "2026-12-24":[
+    { id:"d3", type:"study", subject:"宪法学", title:"宪法学 · 教材 P61-75", sub:"巩固内容 · 约 30 分钟", done:false }
+  ],
+  "2026-12-26":[
+    { id:"d4", type:"study", subject:"法理学", title:"法理学 · 法的渊源 第 1 讲", sub:"学习内容 · 网课 · 约 70 分钟", done:false }
+  ]
+};
+const defaultNotes = [
+  { id:"n1", title:"物权变动要件", body:"动产交付、不动产登记；注意区分合同效力与物权效力。", tag:"民法", due:"2026-12-23", pinned:true, done:false },
+  { id:"n2", title:"英语作文模板整理", body:"开头段、论证段、结尾段各准备 2 个句式，周末默写一遍。", tag:"英语", due:"", pinned:false, done:false },
+  { id:"n3", title:"马原错题回顾", body:"生产力与生产关系、经济基础与上层建筑两道题再刷一遍。", tag:"政治", due:"", pinned:false, done:true }
+];
+const defaultTags = ["政治","英语","民法","刑法"];
+const defaultEntries = {
+  "民法": {
+    video:[{ id:"e1", name:"合同编 第 1-3 讲", detail:"约 4.5 小时" }],
+    book:[{ id:"e2", name:"民法总则", detail:"P1-45" }],
+    scatter:[{ id:"e3", name:"配套习题", detail:"P12-18" }],
+    paper:[]
+  },
+  "政治": { video:[], book:[], scatter:[], paper:[] },
+  "英语": { video:[], book:[], scatter:[], paper:[] },
+  "刑法": { video:[], book:[], scatter:[], paper:[] },
+  "法理学": { video:[], book:[], scatter:[], paper:[] },
+  "宪法学": { video:[], book:[], scatter:[], paper:[] },
+  "法律史": { video:[], book:[], scatter:[], paper:[] }
+};
+const subjectData = {
+  "民法": { percent:55, video:60, book:48, quiz:50 },
+  "政治": { percent:42, video:35, book:50, quiz:20 },
+  "英语": { percent:30, video:40, book:20, quiz:30 },
+  "刑法": { percent:12, video:15, book:8, quiz:10 },
+  "法理学": { percent:0, video:0, book:0, quiz:0 },
+  "宪法学": { percent:20, video:25, book:15, quiz:20 },
+  "法律史": { percent:8, video:10, book:5, quiz:8 }
+};
+const defaultSemesters = [
+  {
+    id:"s1", name:"2026-2027 学年第 1 学期", startDate:"2026-09-07",
+    courses:[],
+    exams:[
+      { id:"e1", name:"国际法学", date:"2027-01-05", start:"09:00", end:"12:00", venue:"4108N", campus:"两江校区", examName:"2026-2027学年第一学期期末考试", college:"国际法学院" },
+      { id:"e2", name:"经济法学（二）（金融法、财税法）", date:"2027-01-06", start:"14:00", end:"17:00", venue:"4120S", campus:"两江校区", examName:"2026-2027学年第一学期期末考试", college:"经济法学院（生态法学院）" },
+      { id:"e3", name:"知识产权法学", date:"2027-01-08", start:"09:00", end:"12:00", venue:"4205N", campus:"两江校区", examName:"2026-2027学年第一学期期末考试", college:"民商法学院（知识产权学院）" },
+      { id:"e4", name:"劳动与社会保障法学", date:"2027-01-11", start:"09:00", end:"11:00", venue:"4512N", campus:"两江校区", examName:"2026-2027学年第一学期期末考试", college:"经济法学院（生态法学院）" },
+      { id:"e5", name:"法律职业技能", date:"2027-01-12", start:"14:00", end:"16:00", venue:"4104N", campus:"两江校区", examName:"2026-2027学年第一学期期末考试", college:"人工智能法学院（应用法学院、中国仲裁学院）" }
+    ]
+  },
+  {
+    id:"s2", name:"2026-2027 学年第 2 学期", startDate:"2027-02-22",
+    courses:[
+      { id:"c1", name:"法理学（二）", day:1, start:3, end:4, weeks:"1-16", venue:"3405", teacher:"蔡乐钊", campus:"两江校区" },
+      { id:"c2", name:"形势与政策（含安全教育）（6）", day:1, start:6, end:7, weeks:"6-9", venue:"4606N", teacher:"孟峰", campus:"两江校区" },
+      { id:"c3", name:"国际经济法学", day:1, start:8, end:10, weeks:"1-16", venue:"4618S", teacher:"陈喆", campus:"两江校区" },
+      { id:"c4", name:"职业生涯规划与就业指导（下）", day:3, start:3, end:4, weeks:"1-8", venue:"3501", teacher:"潘小平", campus:"两江校区" },
+      { id:"c5", name:"国际私法学", day:4, start:1, end:2, weeks:"1-16", venue:"3115", teacher:"宋继瑛", campus:"两江校区" },
+      { id:"c6", name:"环境资源法学", day:4, start:3, end:4, weeks:"1-16", venue:"3119", teacher:"金圣姬", campus:"两江校区" }
+    ],
+    exams:[]
+  }
+];
+const defaultFinalProjects = {
+  e1: { items:[
+    { id:"fi1", name:"国际法导论", minutes:40, done:false },
+    { id:"fi2", name:"国际法主体", minutes:50, done:false },
+    { id:"fi3", name:"国际法上的个人", minutes:45, done:false },
+    { id:"fi4", name:"国际条约与国际组织", minutes:40, done:false },
+    { id:"fi5", name:"历年真题回顾", minutes:60, done:false }
+  ] }
+};
+const STORE_KEY = "studySitePreviewV4";
+const themes = ["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8", "t9", "t10", "t11", "t12", "t13", "t14", "t15", "t16"];
+
+/* SECTION: state */
+let state = {
+  theme:"t1", notes:null, tags:null, tasks:null,
+  selectedDate:"2026-12-25", activeTag:"全部", search:"",
+  editingNoteId:null, reviewMode:"meaning", entrySubject:"民法", entries:null,
+  ai:{ key:"", baseUrl:"https://api.deepseek.com", model:"deepseek-flash" },
+  semesters:null, ttSemesterId:"s2", ttWeek:1, ttTab:"week",
+  calY:2026, calM:11, autoDone:{}, bgBlur:14,
+  finalProjects:null, reviewCapacity:{ weekday:120, weekend:240 }, currentExamId:null,
+  learn:null, review:null, detailWordId:null
+};
+(function load(){
+  try {
+    const saved = JSON.parse(localStorage.getItem(STORE_KEY) || "null");
+    if (saved){
+      if (saved.theme && themes.includes(saved.theme)) state.theme = saved.theme;
+      if (saved.notes) state.notes = saved.notes;
+      if (saved.tags) state.tags = saved.tags;
+      if (saved.tasks) state.tasks = saved.tasks;
+      if (saved.reviewMode) state.reviewMode = saved.reviewMode;
+      if (saved.entries) state.entries = saved.entries;
+      if (saved.ai) state.ai = Object.assign({ key:"", baseUrl:"https://api.deepseek.com", model:"deepseek-flash" }, saved.ai);
+      if (saved.semesters) state.semesters = saved.semesters;
+      if (saved.ttSemesterId) state.ttSemesterId = saved.ttSemesterId;
+      if (typeof saved.ttWeek === "number") state.ttWeek = saved.ttWeek;
+      if (saved.ttTab) state.ttTab = saved.ttTab;
+      if (typeof saved.calY === "number") state.calY = saved.calY;
+      if (typeof saved.calM === "number") state.calM = saved.calM;
+      if (saved.autoDone) state.autoDone = saved.autoDone;
+      if (typeof saved.bgBlur === "number") state.bgBlur = saved.bgBlur;
+      if (saved.finalProjects) state.finalProjects = saved.finalProjects;
+      if (saved.reviewCapacity) state.reviewCapacity = Object.assign({ weekday:120, weekend:240 }, saved.reviewCapacity);
+      if (saved.statuses){
+        WORDS.forEach(w=>{ if (saved.statuses[w.id]) w.status = saved.statuses[w.id]; });
+      }
+    }
+  } catch(e) {}
+})();
+if (!state.notes) state.notes = JSON.parse(JSON.stringify(defaultNotes));
+if (!state.tags) state.tags = defaultTags.slice();
+if (!state.tasks) state.tasks = JSON.parse(JSON.stringify(defaultTasks));
+if (!state.entries) state.entries = JSON.parse(JSON.stringify(defaultEntries));
+if (!state.semesters) state.semesters = JSON.parse(JSON.stringify(defaultSemesters));
+if (!state.autoDone) state.autoDone = {};
+if (!state.finalProjects) state.finalProjects = JSON.parse(JSON.stringify(defaultFinalProjects));
+
+function save(){
+  try {
+    const statuses = {};
+    WORDS.forEach(w=>{ statuses[w.id] = w.status; });
+    localStorage.setItem(STORE_KEY, JSON.stringify({
+      theme:state.theme, notes:state.notes, tags:state.tags,
+      tasks:state.tasks, reviewMode:state.reviewMode, entries:state.entries, ai:state.ai,
+      semesters:state.semesters, ttSemesterId:state.ttSemesterId, ttWeek:state.ttWeek, ttTab:state.ttTab,
+      calY:state.calY, calM:state.calM, autoDone:state.autoDone, bgBlur:state.bgBlur,
+      finalProjects:state.finalProjects, reviewCapacity:state.reviewCapacity, statuses
+    }));
+  } catch(e) {}
+}
+
+/* SECTION: helpers */
+const $ = (sel, root) => (root||document).querySelector(sel);
+const $$ = (sel, root) => Array.from((root||document).querySelectorAll(sel));
+function wordById(id){ return WORDS.find(w=>w.id===id); }
+function groupById(id){ return GROUPS.find(g=>g.id===id); }
+function learnedCount(){ return WORDS.filter(w=>w.status!=="new").length; }
+function reviewPool(){ return WORDS.filter(w=>w.status==="learned"); }
+function newWordsOf(g){ return g.words.map(wordById).filter(w=>w.status==="new"); }
+function shuffle(arr){
+  const a = arr.slice();
+  for (let i=a.length-1;i>0;i--){ const j = Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; }
+  return a;
+}
+function fmtTime(ms){
+  const s = Math.max(0, Math.round(ms/1000));
+  return String(Math.floor(s/60)).padStart(2,"0") + ":" + String(s%60).padStart(2,"0");
+}
+function addDays(n){
+  const d = new Date();
+  d.setDate(d.getDate() + n);
+  return (d.getMonth()+1) + "月" + d.getDate() + "日";
+}
+function todayStr(){ return "2026-12-25"; }
+function getDayTasks(date){ return state.tasks[date] || []; }
+function toast(msg){
+  const t = $("#toast");
+  t.textContent = msg;
+  t.classList.add("show");
+  clearTimeout(toast._timer);
+  toast._timer = setTimeout(()=>t.classList.remove("show"), 1900);
+}
+
+/* SECTION: tabs */
+function switchPage(name){
+  $$(".tab").forEach(b=>b.classList.toggle("active", b.dataset.page===name));
+  $$(".page").forEach(p=>p.classList.toggle("active", p.id === "page-" + name));
+  window.scrollTo({ top:0 });
+}
+$$(".tab").forEach(btn=>{
+  btn.addEventListener("click", ()=>switchPage(btn.dataset.page));
+});
+$("#goWords").addEventListener("click", ()=>switchPage("words"));
+$("#goStudy").addEventListener("click", ()=>switchPage("study"));
+
+/* SECTION: theme */
+function applyTheme(theme){
+  if (!themes.includes(theme)) theme = "t1";
+  state.theme = theme;
+  document.body.dataset.theme = theme;
+  $$(".theme-card").forEach(c=>c.classList.toggle("active", c.dataset.theme===theme));
+  save();
+}
+/* SECTION: settings */
+function openSettings(){
+  $("#apiKeyInput").value = state.ai.key || "";
+  $("#apiBaseInput").value = state.ai.baseUrl || "https://api.deepseek.com";
+  $("#apiModelInput").value = state.ai.model || "deepseek-flash";
+  $("#apiKeyInput").type = "password";
+  $("#toggleKeyBtn").textContent = "显示";
+  updateAiStatus();
+  $$(".wscreen").forEach(x=>x.classList.remove("active"));
+  $("#ws-settings").classList.add("active");
+  window.scrollTo({ top:0 });
+  document.querySelector("#ws-settings").scrollTop = 0;
+}
+function updateAiStatus(){
+  const tag = $("#aiStatusTag");
+  if (state.ai && state.ai.key){ tag.textContent = "已配置"; }
+  else { tag.textContent = "未配置"; }
+}
+function closeSettings(){
+  $$(".wscreen").forEach(x=>x.classList.remove("active"));
+  renderWordHome();
+  renderAllTaskViews();
+}
+$("#settingsBtn").addEventListener("click", openSettings);
+$("#settingsBackBtn").addEventListener("click", closeSettings);
+$("#toggleKeyBtn").addEventListener("click", ()=>{
+  const inp = $("#apiKeyInput");
+  if (inp.type === "password"){ inp.type = "text"; $("#toggleKeyBtn").textContent = "隐藏"; }
+  else { inp.type = "password"; $("#toggleKeyBtn").textContent = "显示"; }
+});
+$("#saveAiBtn").addEventListener("click", ()=>{
+  state.ai = {
+    key: $("#apiKeyInput").value.trim(),
+    baseUrl: ($("#apiBaseInput").value.trim() || "https://api.deepseek.com").replace(/\/+$/,""),
+    model: $("#apiModelInput").value
+  };
+  save();
+  updateAiStatus();
+  toast(state.ai.key ? "已保存，AI 功能可以使用了" : "已清空 API Key");
+});
+async function callAI(messages){
+  const ai = state.ai || {};
+  if (!ai.key) { const e = new Error("NO_KEY"); e.code = "NO_KEY"; throw e; }
+  const base = (ai.baseUrl || "https://api.deepseek.com").replace(/\/+$/,"");
+  const res = await fetch(base + "/chat/completions", {
+    method: "POST",
+    headers: { "Content-Type": "application/json", "Authorization": "Bearer " + ai.key },
+    body: JSON.stringify({ model: ai.model || "deepseek-flash", messages, temperature: 0.5, stream: false })
+  });
+  if (!res.ok){
+    const text = await res.text();
+    throw new Error("HTTP " + res.status + " " + text.slice(0, 160));
+  }
+  const data = await res.json();
+  return data && data.choices && data.choices[0] ? data.choices[0].message.content : "";
+}
+function aiErrorMessage(err){
+  if (err && err.code === "NO_KEY"){ openSettings(); return "请先在设置里填写 API Key"; }
+  const msg = String(err && err.message || err);
+  if (/Failed to fetch|NetworkError|Load failed/i.test(msg)) return "请求失败：可能是跨域被拦截或网络不通";
+  return "调用失败：" + msg;
+}
+$("#testAiBtn").addEventListener("click", async ()=>{
+  state.ai = {
+    key: $("#apiKeyInput").value.trim(),
+    baseUrl: ($("#apiBaseInput").value.trim() || "https://api.deepseek.com").replace(/\/+$/,""),
+    model: $("#apiModelInput").value
+  };
+  if (!state.ai.key){ toast("先填上 API Key 再测试"); return; }
+  save(); updateAiStatus();
+  toast("正在测试连接…");
+  try {
+    const reply = await callAI([{ role:"user", content:"请只回复：连接成功" }]);
+    toast("连接成功：" + reply.slice(0, 20));
+  } catch(err){
+    toast(aiErrorMessage(err));
+  }
+});
+$$(".theme-card").forEach(card=>{
+  card.addEventListener("click", ()=>{
+    applyTheme(card.dataset.theme);
+    toast("已切换到「" + card.querySelector(".name").textContent.replace("（默认）","") + "」");
+  });
+});
+
+/* SECTION: unified tasks */
+function createTaskEl(t, dateStr){
+  const li = document.createElement("li");
+  li.className = "check-item" + (t.done ? " done" : "");
+  li.dataset.task = t.id;
+  const box = document.createElement("span");
+  box.className = "check-box";
+  box.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>';
+  const txt = document.createElement("span");
+  txt.className = "check-text";
+  const strong = document.createElement("strong");
+  strong.textContent = t.title;
+  const span = document.createElement("span");
+  span.textContent = t.sub || "";
+  txt.appendChild(strong); txt.appendChild(span);
+  li.appendChild(box); li.appendChild(txt);
+  li.addEventListener("click", ()=>toggleTask(t, dateStr));
+  return li;
+}
+function toggleTask(t, dateStr){
+  t.done = !t.done;
+  if (t.noteId){
+    const note = state.notes.find(n=>n.id === t.noteId);
+    if (note) note.done = t.done;
+  }
+  save();
+  renderAllTaskViews();
+  if (t.done) toast("完成一项任务");
+}
+/* SECTION: auto schedule items */
+function getSemester(id){ return (state.semesters||[]).find(s=>s.id===id); }
+function currentSemester(){ return getSemester(state.ttSemesterId) || (state.semesters||[])[0]; }
+function weekdayMon(dateStr){ const d=new Date(dateStr+"T00:00:00"); return (d.getDay()+6)%7+1; }
+function fmtDateStr(d){ return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); }
+function weekMatch(weeksStr, week){
+  const str=String(weeksStr||"");
+  const m=str.match(/(\d+)\s*[-~—]\s*(\d+)/);
+  const odd=str.includes("单"), even=str.includes("双");
+  if(m){ if(week<Number(m[1]) || week>Number(m[2])) return false; }
+  else { const n=parseInt(str,10); if(!isNaN(n) && n!==week) return false; }
+  if(odd && week%2===0) return false;
+  if(even && week%2!==0) return false;
+  return true;
+}
+function weekOfSemester(sem, dateStr){
+  if(!sem || !sem.startDate) return null;
+  const start=new Date(sem.startDate+"T00:00:00");
+  const d=new Date(dateStr+"T00:00:00");
+  if(isNaN(start)||isNaN(d)||d<start) return null;
+  const days=Math.round((d-start)/86400000);
+  return Math.floor(days/7)+1;
+}
+function autoItemsOn(dateStr){
+  const out=[];
+  (state.semesters||[]).forEach(sem=>{
+    const wk=weekOfSemester(sem,dateStr);
+    if (wk){
+      const day=weekdayMon(dateStr);
+      (sem.courses||[]).forEach(c=>{
+        if (Number(c.day)===day && weekMatch(c.weeks,wk)){
+          out.push({ key:"course:"+sem.id+":"+c.id+":"+dateStr, kind:"课程", title:c.name,
+            sub:"第 "+c.start+"-"+c.end+" 节 · "+(c.venue||"")+" · "+(c.teacher||""),
+            sort:Number(c.start)*60, ref:c });
+        }
+      });
+    }
+    (sem.exams||[]).forEach(e=>{
+      if (e.date===dateStr){
+        const hm=String(e.start||"00:00").split(":");
+        out.push({ key:"exam:"+sem.id+":"+e.id, kind:"考试", title:e.name,
+          sub:(e.start||"")+"-"+(e.end||"")+" · "+(e.venue||"")+" · "+(e.campus||""),
+          sort:Number(hm[0])*60+Number(hm[1]||0), ref:e });
+      }
+    });
+  });
+  out.sort((a,b)=>a.sort-b.sort);
+  return out;
+}
+function getDayItems(dateStr){
+  const arr=getDayTasks(dateStr).map(t=>({kind:"task", data:t}));
+  autoItemsOn(dateStr).forEach(a=>arr.push({kind:"auto", data:a}));
+  return arr;
+}
+function itemDone(it){ return it.kind==="task" ? it.data.done : !!state.autoDone[it.data.key]; }
+function createAutoEl(item){
+  const li=document.createElement("li");
+  const done=!!state.autoDone[item.key];
+  li.className="check-item"+(done?" done":"");
+  const box=document.createElement("span");
+  box.className="check-box";
+  box.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>';
+  const txt=document.createElement("span");
+  txt.className="check-text";
+  const strong=document.createElement("strong");
+  const tag=document.createElement("span");
+  tag.className="soft-tag";
+  tag.style.fontSize="11px";
+  tag.style.padding="2px 7px";
+  tag.style.marginRight="6px";
+  tag.textContent=item.kind;
+  strong.appendChild(tag);
+  strong.appendChild(document.createTextNode(item.title));
+  const sp=document.createElement("span");
+  sp.textContent=item.sub || "";
+  txt.appendChild(strong); txt.appendChild(sp);
+  li.appendChild(box); li.appendChild(txt);
+  li.addEventListener("click", ()=>{
+    state.autoDone[item.key]=!state.autoDone[item.key];
+    save(); renderAllTaskViews();
+  });
+  return li;
+}
+function renderHomeTasks(){
+  const list = $("#homeChecklist");
+  list.innerHTML = "";
+  const items = getDayItems(todayStr());
+  const done = items.filter(itemDone).length;
+  $("#homeTaskSummary").textContent = done + " / " + items.length + " 已完成";
+  if (!items.length){
+    const empty = document.createElement("div");
+    empty.className = "empty";
+    empty.textContent = "今天没有安排，去日程加一条吧";
+    list.appendChild(empty);
+  } else {
+    items.forEach(it=>list.appendChild(it.kind === "task" ? createTaskEl(it.data, todayStr()) : createAutoEl(it.data)));
+  }
+  // 今日学习内容（只看 study 类型，同一份数据）
+  const sList = $("#homeStudyList");
+  sList.innerHTML = "";
+  const study = getDayTasks(todayStr()).filter(t=>t.type === "study");
+  if (!study.length){
+    const empty = document.createElement("div");
+    empty.className = "empty";
+    empty.textContent = "今天没有学习内容任务";
+    sList.appendChild(empty);
+  } else {
+    study.forEach(t=>sList.appendChild(createTaskEl(t, todayStr())));
+  }
+}
+function renderDayTasks(){
+  const list = $("#dayTasks");
+  list.innerHTML = "";
+  const dateStr = state.selectedDate;
+  const items = getDayItems(dateStr);
+  const d = new Date(dateStr + "T00:00:00");
+  const weekday = ["日","一","二","三","四","五","六"][d.getDay()];
+  $("#dayTitle").textContent = (d.getMonth()+1) + "月" + d.getDate() + "日 · 周" + weekday + (dateStr === todayStr() ? " · 今天" : "");
+  if (!items.length){
+    const empty = document.createElement("div");
+    empty.className = "empty";
+    empty.textContent = "这天还没有安排，点「+ 加任务」加一条";
+    list.appendChild(empty);
+    return;
+  }
+  items.forEach(it=>list.appendChild(it.kind === "task" ? createTaskEl(it.data, dateStr) : createAutoEl(it.data)));
+}
+function renderStudyToday(){
+  const list = $("#studyTodayList");
+  list.innerHTML = "";
+  const items = getDayItems(todayStr());
+  if (!items.length){
+    const empty = document.createElement("div");
+    empty.className = "empty";
+    empty.textContent = "今天没有任务";
+    list.appendChild(empty);
+    return;
+  }
+  items.forEach(it=>list.appendChild(it.kind === "task" ? createTaskEl(it.data, todayStr()) : createAutoEl(it.data)));
+}
+function renderAllTaskViews(){
+  renderHomeTasks();
+  renderDayTasks();
+  renderStudyToday();
+}
+
+/* SECTION: notes */
+function renderNoteChips(){
+  const wrap = $("#noteChips");
+  wrap.innerHTML = "";
+  const allBtn = document.createElement("button");
+  allBtn.className = "chip" + (state.activeTag === "全部" ? " active" : "");
+  allBtn.dataset.tag = "全部";
+  allBtn.textContent = "全部";
+  allBtn.addEventListener("click", ()=>selectTag("全部"));
+  wrap.appendChild(allBtn);
+  state.tags.forEach(tag=>{
+    const btn = document.createElement("button");
+    btn.className = "chip" + (state.activeTag === tag ? " active" : "");
+    btn.dataset.tag = tag;
+    btn.textContent = tag;
+    btn.addEventListener("click", ()=>selectTag(tag));
+    wrap.appendChild(btn);
+  });
+  const add = document.createElement("button");
+  add.className = "chip add";
+  add.textContent = "+ 加标签";
+  add.addEventListener("click", ()=>{
+    $("#tagName").value = "";
+    $("#tagMask").classList.add("open");
+  });
+  wrap.appendChild(add);
+}
+function selectTag(tag){
+  state.activeTag = tag;
+  renderNoteChips();
+  renderNotes();
+}
+$("#tagCancel").addEventListener("click", ()=>$("#tagMask").classList.remove("open"));
+$("#tagMask").addEventListener("click", e=>{ if (e.target === $("#tagMask")) $("#tagMask").classList.remove("open"); });
+$("#tagSave").addEventListener("click", ()=>{
+  const name = $("#tagName").value.trim();
+  if (!name){ toast("先给标签起个名字"); return; }
+  if (name === "全部"){ toast("「全部」不能作为标签"); return; }
+  if (!state.tags.includes(name)) state.tags.push(name);
+  save();
+  $("#tagMask").classList.remove("open");
+  state.activeTag = name;
+  renderNoteChips();
+  renderNotes();
+  toast("标签已添加");
+});
+function renderNotes(){
+  const list = $("#noteList");
+  list.innerHTML = "";
+  const q = state.search.trim().toLowerCase();
+  let items = state.notes.slice().sort((a,b)=>{
+    if (a.pinned !== b.pinned) return a.pinned ? -1 : 1;
+    return (a.done?1:0) - (b.done?1:0);
+  });
+  items = items.filter(n=>{
+    if (state.activeTag !== "全部" && n.tag !== state.activeTag) return false;
+    if (!q) return true;
+    return (n.title + " " + n.body + " " + n.tag).toLowerCase().includes(q);
+  });
+  if (!items.length){
+    const empty = document.createElement("div");
+    empty.className = "empty";
+    empty.textContent = "还没有记事，点下面「新建记事」记一笔吧";
+    list.appendChild(empty);
+    return;
+  }
+  items.forEach(n=>{
+    const el = document.createElement("div");
+    el.className = "note-item" + (n.pinned ? " pinned" : "");
+    const check = document.createElement("span");
+    check.className = "check-box";
+    check.style.flex = "0 0 22px";
+    check.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>';
+    if (n.done){ check.style.background = "var(--accent)"; check.style.color = "var(--accent-ink)"; }
+    check.addEventListener("click", e=>{
+      e.stopPropagation();
+      n.done = !n.done;
+      // 同步到关联的日程任务
+      Object.keys(state.tasks).forEach(date=>{
+        state.tasks[date].forEach(t=>{ if (t.noteId === n.id) t.done = n.done; });
+      });
+      save(); renderNotes(); renderAllTaskViews(); renderCalendar();
+      if (n.done) toast("已标记完成");
+    });
+    const body = document.createElement("div");
+    body.style.minWidth = "0"; body.style.flex = "1";
+    const h3 = document.createElement("h3");
+    const titleSpan = document.createElement("span");
+    titleSpan.textContent = n.title;
+    if (n.done){ titleSpan.style.textDecoration = "line-through"; titleSpan.style.opacity = ".6"; }
+    h3.appendChild(titleSpan);
+    if (n.pinned){
+      const pin = document.createElement("span");
+      pin.className = "pin-flag"; pin.textContent = "置顶";
+      h3.appendChild(pin);
+    }
+    const p = document.createElement("p");
+    p.textContent = n.body || "（没有正文）";
+    const meta = document.createElement("div");
+    meta.className = "note-meta";
+    const tag = document.createElement("span");
+    tag.className = "soft-tag"; tag.textContent = n.tag;
+    meta.appendChild(tag);
+    if (n.due){
+      const due = document.createElement("span");
+      due.className = "due-flag"; due.textContent = "截止 " + n.due;
+      meta.appendChild(due);
+    }
+    body.appendChild(h3); body.appendChild(p); body.appendChild(meta);
+    el.appendChild(check); el.appendChild(body);
+    el.addEventListener("click", ()=>openNoteEditor(n.id));
+    list.appendChild(el);
+  });
+}
+$("#noteSearch").addEventListener("input", e=>{ state.search = e.target.value; renderNotes(); });
+
+function fillTagSelect(selected){
+  const sel = $("#noteTag");
+  sel.innerHTML = "";
+  const tags = state.tags.slice();
+  if (selected && !tags.includes(selected)) tags.unshift(selected);
+  tags.forEach(t=>{
+    const opt = document.createElement("option");
+    opt.value = t; opt.textContent = t;
+    sel.appendChild(opt);
+  });
+  if (selected) sel.value = selected;
+}
+function openNoteEditor(id){
+  state.editingNoteId = id || null;
+  const mask = $("#noteMask");
+  if (id){
+    const n = state.notes.find(x=>x.id===id);
+    $("#noteSheetTitle").textContent = "编辑记事";
+    $("#noteTitle").value = n.title;
+    $("#noteBody").value = n.body;
+    fillTagSelect(n.tag);
+    $("#noteDue").value = n.due || "";
+    $("#notePinned").checked = !!n.pinned;
+    $("#noteDelete").style.display = "block";
+  } else {
+    $("#noteSheetTitle").textContent = "新建记事";
+    $("#noteTitle").value = "";
+    $("#noteBody").value = "";
+    fillTagSelect(state.tags[0] || "");
+    $("#noteDue").value = "";
+    $("#notePinned").checked = false;
+    $("#noteDelete").style.display = "none";
+  }
+  mask.classList.add("open");
+}
+$("#addNoteBtn").addEventListener("click", ()=>openNoteEditor(null));
+$("#quickNote").addEventListener("click", ()=>openNoteEditor(null));
+$("#noteCancel").addEventListener("click", ()=>$("#noteMask").classList.remove("open"));
+$("#noteMask").addEventListener("click", e=>{ if (e.target === $("#noteMask")) $("#noteMask").classList.remove("open"); });
+$("#noteSave").addEventListener("click", ()=>{
+  const title = $("#noteTitle").value.trim();
+  if (!title){ toast("先给这条记事起个标题吧"); return; }
+  const payload = {
+    title,
+    body: $("#noteBody").value.trim(),
+    tag: $("#noteTag").value || (state.tags[0] || "其他"),
+    due: $("#noteDue").value,
+    pinned: $("#notePinned").checked
+  };
+  if (state.editingNoteId){
+    const n = state.notes.find(x=>x.id===state.editingNoteId);
+    Object.assign(n, payload);
+    toast("记事已更新");
+  } else {
+    const note = Object.assign({ id:"n" + Date.now(), done:false }, payload);
+    state.notes.unshift(note);
+    toast("记好了");
+    if (payload.due) syncNoteToSchedule(note);
+  }
+  save(); renderNotes(); renderAllTaskViews(); renderCalendar();
+  $("#noteMask").classList.remove("open");
+});
+$("#noteDelete").addEventListener("click", ()=>{
+  if (!state.editingNoteId) return;
+  const removedId = state.editingNoteId;
+  state.notes = state.notes.filter(n=>n.id !== removedId);
+  // 删除关联的日程任务
+  Object.keys(state.tasks).forEach(date=>{
+    state.tasks[date] = state.tasks[date].filter(t=>t.noteId !== removedId);
+  });
+  save(); renderNotes(); renderAllTaskViews(); renderCalendar();
+  $("#noteMask").classList.remove("open");
+  toast("已删除");
+});
+function syncNoteToSchedule(note){
+  if (!state.tasks[note.due]) state.tasks[note.due] = [];
+  state.tasks[note.due].push({
+    id:"task-" + note.id, type:"note", noteId:note.id,
+    title:note.title, sub:"记事截止 · " + note.tag, done:!!note.done
+  });
+}
+
+/* SECTION: schedule */
+function renderCalendar(){
+  const grid = $("#calGrid");
+  grid.innerHTML = "";
+  ["一","二","三","四","五","六","日"].forEach(w=>{
+    const d = document.createElement("div");
+    d.className = "wd"; d.textContent = w;
+    grid.appendChild(d);
+  });
+  const y = state.calY, m = state.calM;
+  $("#calTitle").textContent = y + " 年 " + (m+1) + " 月";
+  const first = new Date(y, m, 1);
+  const offset = (first.getDay() + 6) % 7;
+  for (let i=0;i<offset;i++){
+    const blank = document.createElement("button");
+    blank.className = "cal-day other"; blank.disabled = true;
+    grid.appendChild(blank);
+  }
+  const lastDay = new Date(y, m+1, 0).getDate();
+  for (let day=1; day<=lastDay; day++){
+    const dateStr = y + "-" + String(m+1).padStart(2,"0") + "-" + String(day).padStart(2,"0");
+    const btn = document.createElement("button");
+    btn.className = "cal-day";
+    if (dateStr === todayStr()) btn.classList.add("today");
+    if (dateStr === state.selectedDate) btn.classList.add("selected");
+    btn.textContent = String(day);
+    if (getDayTasks(dateStr).length || autoItemsOn(dateStr).length){
+      const dot = document.createElement("span");
+      dot.className = "dot";
+      btn.appendChild(dot);
+    }
+    btn.addEventListener("click", ()=>{
+      state.selectedDate = dateStr;
+      renderCalendar(); renderDayTasks();
+    });
+    grid.appendChild(btn);
+  }
+}
+function shiftMonth(delta){
+  let m = state.calM + delta, y = state.calY;
+  if (m < 0){ m = 11; y--; }
+  if (m > 11){ m = 0; y++; }
+  state.calY = y; state.calM = m;
+  const t = new Date(todayStr() + "T00:00:00");
+  state.selectedDate = (y === t.getFullYear() && m === t.getMonth())
+    ? todayStr()
+    : (y + "-" + String(m+1).padStart(2,"0") + "-01");
+  save(); renderCalendar(); renderDayTasks();
+}
+$("#calPrev").addEventListener("click", ()=>shiftMonth(-1));
+$("#calNext").addEventListener("click", ()=>shiftMonth(1));
+$("#refreshBtn").addEventListener("click", ()=>{
+  toast("已按之后每天的可用时间重新排好任务");
+});
+$("#addTaskBtn").addEventListener("click", ()=>{
+  $("#taskTitle").value = ""; $("#taskTime").value = "";
+  $("#taskMask").classList.add("open");
+});
+$("#taskCancel").addEventListener("click", ()=>$("#taskMask").classList.remove("open"));
+$("#taskMask").addEventListener("click", e=>{ if (e.target === $("#taskMask")) $("#taskMask").classList.remove("open"); });
+$("#taskSave").addEventListener("click", ()=>{
+  const title = $("#taskTitle").value.trim();
+  if (!title){ toast("先写一下任务名称"); return; }
+  const time = $("#taskTime").value;
+  if (!state.tasks[state.selectedDate]) state.tasks[state.selectedDate] = [];
+  state.tasks[state.selectedDate].push({
+    id:"task-" + Date.now(), type:"schedule", title,
+    sub: time ? "时间段 " + time : "手动添加", done:false
+  });
+  save(); renderAllTaskViews(); renderCalendar();
+  $("#taskMask").classList.remove("open");
+  toast("任务已添加");
+});
+
+/* SECTION: study */
+function renderSubject(subject){
+  const data = subjectData[subject];
+  if (!data) return;
+  $("#subjectTitle").textContent = subject + " · 总进度";
+  $("#subjectPercent").textContent = data.percent + "%";
+  $$(".bar-row").forEach((row, i)=>{
+    const labels = row.querySelector(".labels");
+    const b = labels.querySelector("b");
+    const fill = row.querySelector(".progress i");
+    const val = [data.video, data.book, data.quiz][i];
+    b.textContent = val + "%";
+    fill.style.width = val + "%";
+    labels.querySelector("span").textContent = ["网课","教材（背书）","题目"][i];
+  });
+  $$(".subject-tab").forEach(t=>t.classList.toggle("active", t.dataset.subject === subject));
+}
+$$(".subject-tab").forEach(tab=>{
+  tab.addEventListener("click", ()=>renderSubject(tab.dataset.subject));
+});
+function collectEntries(){
+  const lines = [];
+  Object.keys(state.entries || {}).forEach(sub=>{
+    const e = state.entries[sub];
+    ["video","book","scatter","paper"].forEach(k=>{
+      const label = { video:"网课", book:"教材", scatter:"散题", paper:"套卷" }[k];
+      (e[k] || []).forEach(it=>lines.push(sub + "·" + label + "：" + it.name + (it.detail ? "（" + it.detail + "）" : "")));
+    });
+  });
+  return lines;
+}
+function parsePlanJSON(text){
+  let t = String(text).trim().replace(/^```(?:json)?/i,"").replace(/```$/,"").trim();
+  const a = t.indexOf("["); const b = t.lastIndexOf("]");
+  if (a >= 0 && b > a) t = t.slice(a, b+1);
+  const arr = JSON.parse(t);
+  return Array.isArray(arr) ? arr : [];
+}
+async function generatePlanWithAI(){
+  const lines = collectEntries();
+  if (!lines.length){ toast("先到「本轮录入」里填点内容吧"); return; }
+  toast("AI 正在生成计划…");
+  const messages = [
+    { role:"system", content:"你是考研学习规划助手。根据用户录入的网课、教材、题目和截止日期，生成今天的学习任务。只输出 JSON 数组，每项包含 subject（科目）、title（任务名）、minutes（预计分钟）。不要输出解释。" },
+    { role:"user", content:"今天是 2026-12-25，距本轮截止还有 12 天。录入内容：\n" + lines.join("\n") }
+  ];
+  try {
+    const reply = await callAI(messages);
+    const items = parsePlanJSON(reply).slice(0, 8);
+    if (!items.length) throw new Error("返回内容不是任务数组");
+    if (!state.tasks[todayStr()]) state.tasks[todayStr()] = [];
+    items.forEach(it=>{
+      state.tasks[todayStr()].push({
+        id:"ai-" + Date.now() + "-" + Math.floor(Math.random()*9999),
+        type:"study", subject:it.subject || "学习",
+        title:String(it.title || "学习任务").slice(0, 40),
+        sub:"AI 计划 · 约 " + (Number(it.minutes) || 30) + " 分钟",
+        done:false
+      });
+    });
+    save(); renderAllTaskViews(); renderCalendar();
+    toast("已生成 " + items.length + " 条今日学习任务");
+  } catch(err){
+    toast(aiErrorMessage(err));
+  }
+}
+$("#genPlanBtn").addEventListener("click", generatePlanWithAI);
+/* SECTION: entry page */
+const ENTRY_SECTIONS = [
+  { key:"video", title:"网课", tag:"名称 + 大概时长", fields:[{ id:"name", ph:"网课名称，如 合同编 第 1-3 讲", cls:"" },{ id:"detail", ph:"时长（小时）", cls:"small" }] },
+  { key:"book", title:"教材（背书）", tag:"目录 + 页码", fields:[{ id:"name", ph:"教材目录 / 章节", cls:"" },{ id:"detail", ph:"页码，如 P1-45", cls:"small" }] },
+  { key:"scatter", title:"题目 · 散题", tag:"目录 + 页码", fields:[{ id:"name", ph:"习题册 / 目录", cls:"" },{ id:"detail", ph:"页码，如 P12-18", cls:"small" }] },
+  { key:"paper", title:"题目 · 套卷", tag:"试卷名称", fields:[{ id:"name", ph:"试卷名称，如 2020 英语一", cls:"" }] }
+];
+function renderEntryTabs(){
+  const wrap = $("#entrySubjectTabs");
+  wrap.innerHTML = "";
+  Object.keys(state.entries).forEach(sub=>{
+    const btn = document.createElement("button");
+    btn.className = "subject-tab" + (sub === state.entrySubject ? " active" : "");
+    btn.textContent = sub;
+    btn.addEventListener("click", ()=>{
+      state.entrySubject = sub;
+      renderEntryTabs();
+      renderEntrySections();
+    });
+    wrap.appendChild(btn);
+  });
+}
+function renderEntrySections(){
+  const wrap = $("#entryContent");
+  wrap.innerHTML = "";
+  const subj = state.entrySubject;
+  if (!state.entries[subj]) state.entries[subj] = { video:[], book:[], scatter:[], paper:[] };
+  ENTRY_SECTIONS.forEach(sec=>{
+    const card = document.createElement("div");
+    card.className = "entry-section";
+    const h3 = document.createElement("h3");
+    const t = document.createElement("span");
+    t.textContent = subj + " · " + sec.title;
+    const tag = document.createElement("span");
+    tag.className = "soft-tag"; tag.textContent = sec.tag;
+    h3.appendChild(t); h3.appendChild(tag);
+    card.appendChild(h3);
+
+    const form = document.createElement("div");
+    form.className = "entry-form";
+    const inputs = {};
+    sec.fields.forEach(f=>{
+      const inp = document.createElement("input");
+      inp.type = "text";
+      inp.placeholder = f.ph;
+      if (f.cls) inp.className = f.cls;
+      inputs[f.id] = inp;
+      form.appendChild(inp);
+    });
+    const addBtn = document.createElement("button");
+    addBtn.className = "btn small";
+    addBtn.textContent = "添加";
+    addBtn.addEventListener("click", ()=>{
+      const name = (inputs.name.value || "").trim();
+      if (!name){ toast("先把名称写上吧"); return; }
+      const detail = inputs.detail ? inputs.detail.value.trim() : "";
+      state.entries[subj][sec.key].push({ id:"e" + Date.now(), name, detail });
+      save();
+      renderEntrySections();
+      toast("已添加到" + subj + " · " + sec.title);
+    });
+    form.appendChild(addBtn);
+    card.appendChild(form);
+
+    const list = document.createElement("ul");
+    list.className = "entry-list";
+    const items = state.entries[subj][sec.key];
+    if (!items.length){
+      const empty = document.createElement("li");
+      empty.className = "entry-empty";
+      empty.textContent = "还没有条目，可以在上面输入添加";
+      list.appendChild(empty);
+    } else {
+      items.forEach(item=>{
+        const li = document.createElement("li");
+        li.className = "entry-item";
+        const info = document.createElement("div");
+        info.className = "info";
+        const b = document.createElement("b");
+        b.textContent = item.name;
+        info.appendChild(b);
+        if (item.detail){
+          const sp = document.createElement("span");
+          sp.textContent = item.detail;
+          info.appendChild(sp);
+        }
+        const del = document.createElement("button");
+        del.className = "entry-del";
+        del.textContent = "×";
+        del.setAttribute("aria-label", "删除");
+        del.addEventListener("click", ()=>{
+          state.entries[subj][sec.key] = state.entries[subj][sec.key].filter(x=>x.id !== item.id);
+          save();
+          renderEntrySections();
+          toast("已删除");
+        });
+        li.appendChild(info); li.appendChild(del);
+        list.appendChild(li);
+      });
+    }
+    card.appendChild(list);
+    wrap.appendChild(card);
+  });
+}
+function openEntryScreen(){
+  state.entrySubject = state.entrySubject || "民法";
+  renderEntryTabs();
+  renderEntrySections();
+  showWordScreen("entry");
+}
+function closeEntryScreen(){
+  $$(".wscreen").forEach(s=>s.classList.remove("active"));
+  renderAllTaskViews();
+  switchPage("study");
+}
+$("#addItemBtn").addEventListener("click", openEntryScreen);
+$("#openEntryBtn").addEventListener("click", openEntryScreen);
+$("#entryBackBtn").addEventListener("click", closeEntryScreen);
+$("#entryGenBtn").addEventListener("click", ()=>{
+  generatePlanWithAI();
+});
+
+/* SECTION: word home rendering */
+function renderWordHome(){
+  const learned = learnedCount();
+  const total = WORDS.length;
+  const pct = Math.round(learned / total * 1000) / 10;
+  const mastered = WORDS.filter(w=>w.status === "mastered").length;
+  const review = reviewPool().length;
+  const nextGroup = GROUPS.find(g=>newWordsOf(g).length > 0);
+  const newCount = nextGroup ? newWordsOf(nextGroup).length : 0;
+
+  $("#wLearned").textContent = learned;
+  $("#wTotal").textContent = total;
+  $("#wPercent").textContent = pct + "%";
+  $("#wBar").style.width = pct + "%";
+  $("#wStatNew").textContent = newCount;
+  $("#wStatReview").textContent = review;
+  $("#wStatMastered").textContent = mastered;
+
+  if (nextGroup){
+    $("#wLearnTitle").textContent = "今日新学 · " + nextGroup.root + " 词根";
+    $("#wLearnCount").textContent = newCount + " 词";
+    $("#wStartLearn").disabled = false;
+    $("#wStartLearn").textContent = "开始学习";
+  } else {
+    $("#wLearnTitle").textContent = "今日新学 · 已全部学完";
+    $("#wLearnCount").textContent = "0 词";
+    $("#wStartLearn").disabled = true;
+    $("#wStartLearn").textContent = "没有新词啦";
+  }
+  $("#wReviewCount").textContent = review + " 词";
+  $("#wStartReview").disabled = review === 0;
+
+  // 今日页背单词卡片
+  $("#homeWordNew").textContent = newCount;
+  $("#homeWordReview").textContent = review;
+  $("#homeWordPct").textContent = pct + "%";
+  $("#homeWordBar").style.width = pct + "%";
+}
+
+/* SECTION: word screens navigation */
+function showWordScreen(id){
+  $$(".wscreen").forEach(s=>s.classList.toggle("active", s.id === "ws-" + id));
+  document.documentElement.scrollTop = 0;
+  document.body.scrollTop = 0;
+}
+function closeWordScreen(){
+  $$(".wscreen").forEach(s=>s.classList.remove("active"));
+  renderWordHome();
+  renderAllTaskViews();
+  switchPage("words");
+}
+
+/* SECTION: pronunciation */
+function buildPronRow(w){
+  const row = document.createElement("div");
+  row.className = "pron-row";
+  const list = [
+    { key:"uk", tag:"英", ph:w.phonetic },
+    { key:"us", tag:"美", ph:w.phoneticUs || w.phonetic }
+  ];
+  list.forEach(item=>{
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "pron-btn";
+    const tag = document.createElement("span");
+    tag.className = "pron-tag"; tag.textContent = item.tag;
+    const ph = document.createElement("span");
+    ph.className = "phonetic"; ph.textContent = item.ph;
+    const ico = document.createElement("span");
+    ico.className = "pron-ico";
+    ico.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 9a4 4 0 010 6"/></svg>';
+    btn.appendChild(tag); btn.appendChild(ph); btn.appendChild(ico);
+    btn.addEventListener("click", ()=>playWord(w.word, item.key, btn));
+    row.appendChild(btn);
+  });
+  return row;
+}
+function playWord(word, accent, btn){
+  if (btn){
+    btn.classList.add("playing");
+    setTimeout(()=>btn.classList.remove("playing"), 900);
+  }
+  const url = "https://dict.youdao.com/dictvoice?audio=" + encodeURIComponent(word) + "&type=" + (accent === "uk" ? "1" : "2");
+  let started = false;
+  try {
+    const audio = new Audio(url);
+    audio.onerror = ()=>{ if (!started){ started = true; speakFallback(word, accent); } };
+    audio.play().then(()=>{ started = true; }).catch(()=>{ if (!started){ started = true; speakFallback(word, accent); } });
+  } catch(e){
+    speakFallback(word, accent);
+  }
+}
+function speakFallback(word, accent){
+  if (!("speechSynthesis" in window)){ toast("当前浏览器不支持发音，请换一个浏览器试试"); return; }
+  try {
+    window.speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(word);
+    u.lang = accent === "uk" ? "en-GB" : "en-US";
+    u.rate = 0.95;
+    const voices = window.speechSynthesis.getVoices();
+    const target = accent === "uk" ? "en-gb" : "en-us";
+    const match = voices.find(v=>v.lang && v.lang.toLowerCase().startsWith(target));
+    if (match) u.voice = match;
+    window.speechSynthesis.speak(u);
+  } catch(e){
+    toast("发音播放失败，请检查网络或浏览器设置");
+  }
+}
+
+/* SECTION: word detail */
+function buildDetailCards(w){
+  const frag = document.createDocumentFragment();
+  const top = document.createElement("div");
+  top.className = "card word-card soft-card";
+  const st = document.createElement("div");
+  st.className = "status-line";
+  const pill = document.createElement("span");
+  pill.className = "status-pill";
+  pill.textContent = STATUS_LABEL[w.status];
+  st.appendChild(pill);
+  const groupPill = document.createElement("span");
+  groupPill.className = "status-pill";
+  const g = groupById(w.group);
+  groupPill.textContent = "词根 " + g.root + "（" + g.meaning + "）";
+  st.appendChild(groupPill);
+  top.appendChild(st);
+
+  const word = document.createElement("div");
+  word.className = "detail-word";
+  word.textContent = w.word;
+  top.appendChild(word);
+  top.appendChild(buildPronRow(w));
+
+  const meaning = document.createElement("div");
+  meaning.className = "meaning-big";
+  meaning.textContent = w.meaning;
+  top.appendChild(meaning);
+  frag.appendChild(top);
+
+  const blocks = [
+    { label:"词根词缀", type:"affix", items:w.affix },
+    { label:"背法", type:"text", text:w.memory },
+    { label:"例句", type:"example", en:w.example, cn:w.exampleCn }
+  ];
+  blocks.forEach(b=>{
+    const block = document.createElement("div");
+    block.className = "detail-block";
+    const lab = document.createElement("div");
+    lab.className = "label"; lab.textContent = b.label;
+    block.appendChild(lab);
+    if (b.type === "affix"){
+      const chips = document.createElement("div");
+      chips.className = "affix-chips";
+      b.items.forEach(t=>{
+        const c = document.createElement("span");
+        c.className = "affix-chip"; c.textContent = t;
+        chips.appendChild(c);
+      });
+      block.appendChild(chips);
+    } else if (b.type === "text"){
+      const val = document.createElement("div");
+      val.className = "val"; val.textContent = b.text;
+      block.appendChild(val);
+    } else {
+      const en = document.createElement("div");
+      en.className = "example-en"; en.textContent = b.en;
+      const cn = document.createElement("div");
+      cn.className = "example-cn"; cn.textContent = b.cn;
+      block.appendChild(en); block.appendChild(cn);
+    }
+    frag.appendChild(block);
+  });
+  return frag;
+}
+function renderDetail(id){
+  const w = wordById(id);
+  const body = $("#detailBody");
+  body.innerHTML = "";
+  body.appendChild(buildDetailCards(w));
+}
+function renderBook(){
+  const wrap = $("#bookGroups");
+  wrap.innerHTML = "";
+  GROUPS.forEach(g=>{
+    const block = document.createElement("div");
+    block.className = "group-block";
+    const title = document.createElement("div");
+    title.className = "group-title";
+    title.textContent = g.root + " · " + g.meaning;
+    const sub = document.createElement("span");
+    sub.textContent = " " + g.words.length + " 词";
+    title.appendChild(sub);
+    block.appendChild(title);
+    const grid = document.createElement("div");
+    grid.className = "word-grid";
+    g.words.forEach(id=>{
+      const w = wordById(id);
+      const item = document.createElement("button");
+      item.className = "word-item " + w.status;
+      const b = document.createElement("b");
+      b.textContent = w.word;
+      const sp = document.createElement("span");
+      sp.textContent = w.short;
+      item.appendChild(b); item.appendChild(sp);
+      item.addEventListener("click", ()=>{
+        state.detailWordId = w.id;
+        renderDetail(w.id);
+        showWordScreen("detail");
+      });
+      grid.appendChild(item);
+    });
+    block.appendChild(grid);
+    wrap.appendChild(block);
+  });
+}
+$("#bookBtn").addEventListener("click", ()=>{ renderBook(); showWordScreen("book"); });
+$("#bookBackBtn").addEventListener("click", closeWordScreen);
+$("#detailBackBtn").addEventListener("click", ()=>{ renderBook(); showWordScreen("book"); });
+
+/* SECTION: learning flow */
+function startLearn(groupId){
+  const g = groupById(groupId);
+  const list = newWordsOf(g);
+  if (!list.length){ toast("这组已经没有新词啦"); return; }
+  state.learn = { groupId, wordIds:list.map(w=>w.id), index:0, startTime:0, mastered:0 };
+  $("#introRoot").textContent = g.root;
+  $("#introMeaning").textContent = "= " + g.meaning;
+  $("#introOrigin").textContent = g.origin;
+  $("#introTip").textContent = g.tip;
+  const chips = $("#introWords");
+  chips.innerHTML = "";
+  list.forEach(w=>{
+    const c = document.createElement("span");
+    c.className = "affix-chip"; c.textContent = w.word;
+    chips.appendChild(c);
+  });
+  $("#introWordCount").textContent = list.length + " 词";
+  showWordScreen("learn-intro");
+}
+function beginGroup(){
+  if (!state.learn) return;
+  state.learn.startTime = Date.now();
+  state.learn.index = 0;
+  state.learn.mastered = 0;
+  renderLearnWord();
+  showWordScreen("learn-word");
+}
+function renderLearnWord(){
+  const st = state.learn;
+  const w = wordById(st.wordIds[st.index]);
+  const total = WORDS.length;
+  const learned = learnedCount();
+  const pct = Math.round(learned / total * 1000) / 10;
+  $("#learnCounter").textContent = "第 " + (st.index+1) + " / " + st.wordIds.length + " 个";
+  $("#learnProgressText").textContent = "已背 " + learned + " / " + total;
+  $("#learnBar").style.width = pct + "%";
+
+  const body = $("#learnWordBody");
+  body.innerHTML = "";
+  const card = document.createElement("div");
+  card.className = "card word-card soft-card";
+
+  const counter = document.createElement("div");
+  counter.className = "counter";
+  const g = groupById(w.group);
+  counter.textContent = "学习新词 · 词根 " + g.root + "（" + g.meaning + "）";
+  card.appendChild(counter);
+
+  const word = document.createElement("div");
+  word.className = "detail-word";
+  word.textContent = w.word;
+  card.appendChild(word);
+  card.appendChild(buildPronRow(w));
+
+  const meaning = document.createElement("div");
+  meaning.className = "meaning-big";
+  meaning.textContent = w.meaning;
+  card.appendChild(meaning);
+  body.appendChild(card);
+
+  const blocks = [
+    { label:"词根词缀", type:"affix", items:w.affix },
+    { label:"背法", type:"text", text:w.memory },
+    { label:"例句", type:"example", en:w.example, cn:w.exampleCn }
+  ];
+  blocks.forEach(b=>{
+    const block = document.createElement("div");
+    block.className = "detail-block";
+    const lab = document.createElement("div");
+    lab.className = "label"; lab.textContent = b.label;
+    block.appendChild(lab);
+    if (b.type === "affix"){
+      const chips = document.createElement("div");
+      chips.className = "affix-chips";
+      b.items.forEach(t=>{
+        const c = document.createElement("span");
+        c.className = "affix-chip"; c.textContent = t;
+        chips.appendChild(c);
+      });
+      block.appendChild(chips);
+    } else if (b.type === "text"){
+      const val = document.createElement("div");
+      val.className = "val"; val.textContent = b.text;
+      block.appendChild(val);
+    } else {
+      const en = document.createElement("div");
+      en.className = "example-en"; en.textContent = b.en;
+      const cn = document.createElement("div");
+      cn.className = "example-cn"; cn.textContent = b.cn;
+      block.appendChild(en); block.appendChild(cn);
+    }
+    body.appendChild(block);
+  });
+
+  const next = document.createElement("button");
+  next.className = "btn block";
+  next.id = "nextWordBtn";
+  next.textContent = (st.index === st.wordIds.length - 1) ? "学完这组" : "下一个单词";
+  next.addEventListener("click", ()=>markLearnedAndNext());
+  body.appendChild(next);
+}
+function markLearnedAndNext(){
+  const st = state.learn;
+  if (!st) return;
+  const w = wordById(st.wordIds[st.index]);
+  if (w.status === "new"){
+    w.status = "learned";
+    save();
+  }
+  if (st.index < st.wordIds.length - 1){
+    st.index++;
+    renderLearnWord();
+  } else {
+    showLearnSummary();
+  }
+}
+function markWordTaskDone(){
+  const t = getDayTasks(todayStr()).find(x=>x.type === "word");
+  if (t && !t.done){
+    t.done = true;
+    save();
+    renderAllTaskViews();
+  }
+}
+function showLearnSummary(){
+  const st = state.learn;
+  const g = groupById(st.groupId);
+  markWordTaskDone();
+  $("#summaryGroupName").textContent = "词根 " + g.root + "（" + g.meaning + "）· 共 " + st.wordIds.length + " 词";
+  $("#summaryTime").textContent = fmtTime(Date.now() - st.startTime);
+  $("#summaryCount").textContent = st.wordIds.length;
+  $("#summaryMastered").textContent = st.mastered;
+  const nextGroup = GROUPS.find(gr => gr.id !== st.groupId && newWordsOf(gr).length > 0)
+    || GROUPS.find(gr => newWordsOf(gr).length > 0);
+  const cont = $("#continueNextBtn");
+  if (nextGroup){
+    cont.disabled = false;
+    cont.textContent = "继续学习下一组（" + nextGroup.root + " · " + newWordsOf(nextGroup).length + " 词）";
+    cont.dataset.nextGroup = nextGroup.id;
+  } else {
+    cont.disabled = true;
+    cont.textContent = "全部新词都学完啦";
+    cont.dataset.nextGroup = "";
+  }
+  renderWordHome();
+  showWordScreen("learn-summary");
+}
+$("#masterBtn").addEventListener("click", ()=>{
+  const st = state.learn;
+  if (!st) return;
+  const w = wordById(st.wordIds[st.index]);
+  if (w.status !== "mastered"){
+    w.status = "mastered";
+    st.mastered++;
+    save();
+    toast("已记为熟词，之后不再需要复习");
+  }
+  if (st.index < st.wordIds.length - 1){
+    st.index++;
+    renderLearnWord();
+  } else {
+    showLearnSummary();
+  }
+});
+$("#continueNextBtn").addEventListener("click", e=>{
+  const id = e.currentTarget.dataset.nextGroup;
+  if (!id) return;
+  startLearn(id);
+});
+$("#learnSummaryExit").addEventListener("click", ()=>{ state.learn = null; closeWordScreen(); });
+$("#learnExitBtn").addEventListener("click", ()=>{ state.learn = null; closeWordScreen(); });
+$("#introBackBtn").addEventListener("click", ()=>{ state.learn = null; closeWordScreen(); });
+$("#wStartLearn").addEventListener("click", ()=>{
+  const g = GROUPS.find(x=>newWordsOf(x).length > 0);
+  if (!g) return;
+  startLearn(g.id);
+});
+$("#beginGroupBtn").addEventListener("click", beginGroup);
+
+/* SECTION: review flow */
+let timerId = null;
+function clearTimer(){ if (timerId){ clearInterval(timerId); timerId = null; } }
+function startReview(){
+  const pool = reviewPool();
+  if (!pool.length){ toast("今天没有需要复习的单词"); return; }
+  state.review = {
+    mode: state.reviewMode,
+    wordIds: shuffle(pool.map(w=>w.id)),
+    index: 0,
+    answered: false,
+    correct: 0,
+    wrong: 0,
+    hintCount: 0
+  };
+  showWordScreen("review-quiz");
+  renderReviewQuestion();
+}
+$("#wStartReview").addEventListener("click", startReview);
+$$("#wReviewModeSeg button").forEach(b=>{
+  b.addEventListener("click", ()=>{
+    $$("#wReviewModeSeg button").forEach(x=>x.classList.toggle("active", x === b));
+    state.reviewMode = b.dataset.mode;
+    save();
+  });
+});
+function startCountdown(){
+  clearTimer();
+  const deadline = Date.now() + 5000;
+  const bar = $("#timerBar");
+  const num = $("#timerNum");
+  if (!bar || !num) return;
+  timerId = setInterval(()=>{
+    const left = Math.max(0, deadline - Date.now());
+    bar.style.width = (left/5000*100) + "%";
+    num.textContent = (left/1000).toFixed(1);
+    if (left <= 0){
+      clearTimer();
+      if (state.review && !state.review.answered){
+        finishReviewAnswer(false, true);
+      }
+    }
+  }, 50);
+}
+function renderReviewQuestion(){
+  const rv = state.review;
+  const w = wordById(rv.wordIds[rv.index]);
+  const g = groupById(w.group);
+  rv.answered = false;
+  $("#reviewCounter").textContent = (rv.index+1) + " / " + rv.wordIds.length;
+  $("#reviewHeadTitle").textContent = "复习 · " + (rv.mode === "meaning" ? "词意模式" : "拼写模式");
+  const body = $("#reviewQuizBody");
+  body.innerHTML = "";
+
+  const card = document.createElement("div");
+  card.className = "card word-card";
+
+  if (rv.mode === "meaning"){
+    const timer = document.createElement("div");
+    timer.className = "quiz-timer";
+    const track = document.createElement("div");
+    track.className = "timer-track";
+    const fill = document.createElement("i");
+    fill.id = "timerBar";
+    track.appendChild(fill);
+    const num = document.createElement("span");
+    num.className = "timer-num"; num.id = "timerNum"; num.textContent = "5.0";
+    timer.appendChild(track); timer.appendChild(num);
+    card.appendChild(timer);
+
+    const word = document.createElement("div");
+    word.className = "detail-word";
+    word.textContent = w.word;
+    card.appendChild(word);
+    const ph = document.createElement("div");
+    ph.className = "phonetic-row";
+    const phText = document.createElement("span");
+    phText.className = "phonetic"; phText.textContent = w.phonetic;
+    ph.appendChild(phText);
+    card.appendChild(ph);
+
+    const hint = document.createElement("div");
+    hint.className = "counter"; hint.style.marginBottom = "10px";
+    hint.textContent = "选出最重要的一项中文意思";
+    card.appendChild(hint);
+    body.appendChild(card);
+
+    const optsWrap = document.createElement("div");
+    optsWrap.className = "quiz-options";
+    const others = shuffle(WORDS.filter(x=>x.id !== w.id)).slice(0,3);
+    const opts = shuffle([{ text:w.short, right:true }].concat(others.map(o=>({ text:o.short, right:false }))));
+    opts.forEach(opt=>{
+      const btn = document.createElement("button");
+      btn.className = "quiz-option";
+      btn.textContent = opt.text;
+      btn.addEventListener("click", ()=>{
+        if (rv.answered) return;
+        rv.answered = true;
+        clearTimer();
+        $$(".quiz-option").forEach(b=>b.disabled = true);
+        if (opt.right){
+          btn.classList.add("right");
+        } else {
+          btn.classList.add("wrong");
+          $$(".quiz-option").forEach(b=>{ if (b.textContent === w.short) b.classList.add("right"); });
+        }
+        finishReviewAnswer(opt.right, false);
+      });
+      optsWrap.appendChild(btn);
+    });
+    body.appendChild(optsWrap);
+    startCountdown();
+  } else {
+    const meaningBig = document.createElement("div");
+    meaningBig.className = "meaning-big";
+    meaningBig.style.marginTop = "10px";
+    meaningBig.textContent = w.meaning;
+    card.appendChild(meaningBig);
+    const sub = document.createElement("div");
+    sub.className = "counter";
+    sub.textContent = "根据中文意思拼写英文单词";
+    card.appendChild(sub);
+    body.appendChild(card);
+
+    const zone = document.createElement("div");
+    zone.className = "spell-zone";
+    const hintBox = document.createElement("div");
+    hintBox.className = "hint-box";
+    hintBox.id = "spellHint";
+    hintBox.textContent = "提示：词根 " + g.root + "（" + g.meaning + "）";
+    zone.appendChild(hintBox);
+    const input = document.createElement("input");
+    input.type = "text";
+    input.id = "spellInput";
+    input.placeholder = "输入英文单词";
+    input.autocomplete = "off";
+    input.autocapitalize = "off";
+    input.spellcheck = false;
+    zone.appendChild(input);
+    const actions = document.createElement("div");
+    actions.className = "spell-actions";
+    const hintBtn = document.createElement("button");
+    hintBtn.className = "btn ghost small";
+    hintBtn.id = "spellHintBtn";
+    hintBtn.textContent = "提示";
+    const submitBtn = document.createElement("button");
+    submitBtn.className = "btn small";
+    submitBtn.id = "spellSubmitBtn";
+    submitBtn.textContent = "提交";
+    actions.appendChild(hintBtn); actions.appendChild(submitBtn);
+    zone.appendChild(actions);
+    body.appendChild(zone);
+
+    let hinted = false;
+    hintBtn.addEventListener("click", ()=>{
+      if (rv.answered) return;
+      if (!hinted){
+        hinted = true;
+        rv.hintCount++;
+        hintBtn.disabled = true;
+        hintBtn.textContent = "已提示";
+      }
+      hintBox.classList.add("show");
+      input.focus();
+    });
+    const doSubmit = ()=>{
+      if (rv.answered) return;
+      const val = input.value.trim().toLowerCase();
+      if (!val){ toast("先输入拼写再提交"); return; }
+      rv.answered = true;
+      clearTimer();
+      input.disabled = true;
+      submitBtn.disabled = true;
+      finishReviewAnswer(val === w.word.toLowerCase(), false, hinted);
+    };
+    submitBtn.addEventListener("click", doSubmit);
+    input.addEventListener("keydown", e=>{ if (e.key === "Enter") doSubmit(); });
+    setTimeout(()=>input.focus(), 120);
+  }
+}
+function finishReviewAnswer(isRight, timedOut, hinted){
+  const rv = state.review;
+  if (!rv) return;
+  const w = wordById(rv.wordIds[rv.index]);
+  if (isRight) rv.correct++; else rv.wrong++;
+  rv.lastResult = { right:isRight, timedOut:!!timedOut, hinted:!!hinted };
+  let schedule = "";
+  if (isRight && hinted){
+    schedule = "用了提示，但答对了 → 10 天后（" + addDays(10) + "）进行第二次复习，并额外增加 1 遍复习。";
+  } else if (isRight){
+    schedule = "第一次复习正确 → 10 天后（" + addDays(10) + "）进行第二次复习。";
+  } else if (timedOut){
+    schedule = "5 秒内没选出来，计为错误 → 增加 2 遍复习，后续复习由 AI 模型安排（约 1 天后、3 天后）。";
+  } else {
+    schedule = "回答错误 → 增加 2 遍复习，后续复习由 AI 模型安排（约 1 天后、3 天后）。";
+  }
+  clearTimer();
+  renderReviewDetail(w, rv.lastResult, schedule);
+  showWordScreen("review-detail");
+}
+function renderReviewDetail(w, result, schedule){
+  const body = $("#reviewDetailBody");
+  body.innerHTML = "";
+  const banner = document.createElement("div");
+  banner.className = "result-banner " + (result.right ? "ok" : "bad");
+  if (result.right && result.hinted) banner.textContent = "答对啦（用了提示，增加 1 遍复习）";
+  else if (result.right) banner.textContent = "答对啦！";
+  else if (result.timedOut) banner.textContent = "超时了，这题计为错误";
+  else banner.textContent = "答错了，再看一遍这个词吧";
+  body.appendChild(banner);
+
+  body.appendChild(buildDetailCards(w));
+
+  const note = document.createElement("div");
+  note.className = "card";
+  const inner = document.createElement("div");
+  inner.className = "schedule-note";
+  inner.textContent = schedule;
+  note.appendChild(inner);
+  body.appendChild(note);
+
+  const isLast = state.review.index >= state.review.wordIds.length - 1;
+  const next = document.createElement("button");
+  next.className = "btn block";
+  next.textContent = isLast ? "完成复习" : "下一个单词";
+  next.addEventListener("click", ()=>{
+    if (isLast){
+      renderReviewSummary();
+      showWordScreen("review-summary");
+    } else {
+      state.review.index++;
+      renderReviewQuestion();
+      showWordScreen("review-quiz");
+    }
+  });
+  body.appendChild(next);
+}
+function renderReviewSummary(){
+  const rv = state.review;
+  $("#rsCount").textContent = rv.wordIds.length;
+  $("#rsRight").textContent = rv.correct;
+  $("#rsWrong").textContent = rv.wrong;
+  $("#rsNote").textContent = "本次复习用了 " + rv.hintCount + " 次提示，对应单词各增加 1 遍复习。";
+  save();
+}
+$("#reviewExitBtn").addEventListener("click", ()=>{ clearTimer(); state.review = null; closeWordScreen(); });
+$("#reviewSummaryExit").addEventListener("click", ()=>{ state.review = null; closeWordScreen(); });
+
+/* SECTION: reminder */
+$("#reminderClose").addEventListener("click", ()=>$("#reminder").classList.remove("show"));
+setTimeout(()=>$("#reminder").classList.add("show"), 900);
+
+/* SECTION: timetable */
+const TT_COLORS = ["#E39A7B","#E68FA5","#9B8FD8","#7FB8E6","#7CC8B5","#E0BC63","#C79BD6","#84B68E"];
+const TT_PERIOD_TIMES = ["08:30-09:10","09:15-09:55","10:15-10:55","11:00-11:40","14:00-14:40","14:45-15:25","15:40-16:20","16:25-17:05","19:00-19:40","19:45-20:25"];
+function ttColor(name){
+  let h=0;
+  for (let i=0;i<name.length;i++) h=(h*31+name.charCodeAt(i))>>>0;
+  return TT_COLORS[h % TT_COLORS.length];
+}
+function fmtCN(dateStr){
+  const d=new Date(dateStr+"T00:00:00");
+  return (d.getMonth()+1)+"月"+d.getDate()+"日";
+}
+function fmtMD(d){ return (d.getMonth()+1)+"/"+d.getDate(); }
+function renderTimetable(){
+  const sel=$("#ttSemesterSelect");
+  sel.innerHTML="";
+  (state.semesters||[]).forEach(sem=>{
+    const o=document.createElement("option");
+    o.value=sem.id; o.textContent=sem.name;
+    sel.appendChild(o);
+  });
+  if (!getSemester(state.ttSemesterId)) state.ttSemesterId=(state.semesters[0]||{}).id;
+  sel.value=state.ttSemesterId;
+  const d=new Date(todayStr()+"T00:00:00");
+  $("#ttTodayInfo").textContent = "今天 " + fmtCN(todayStr()) + " 周" + ["日","一","二","三","四","五","六"][d.getDay()];
+  const tab=state.ttTab || "week";
+  $$("#ttViewSeg button").forEach(b=>b.classList.toggle("active", b.dataset.view===tab));
+  $("#ttWeekView").style.display = tab==="week" ? "block" : "none";
+  $("#ttExamView").style.display = tab==="exams" ? "block" : "none";
+  if (tab==="week") renderWeekGrid(); else renderExamList();
+}
+function renderWeekGrid(){
+  const sem=currentSemester();
+  if (!sem) return;
+  const week=Math.max(1, state.ttWeek || 1);
+  const start=new Date(sem.startDate+"T00:00:00");
+  const monday=new Date(start.getTime() + (week-1)*7*86400000);
+  $("#ttWeekLabel").textContent = sem.name + " · 第 " + week + " 周";
+  $("#ttWeekRange").textContent = fmtMD(monday) + " ~ " + fmtMD(new Date(monday.getTime()+6*86400000));
+  const daysEl=$("#ttDays");
+  daysEl.innerHTML="";
+  const spacer=document.createElement("div");
+  daysEl.appendChild(spacer);
+  const wnames=["一","二","三","四","五","六","日"];
+  for (let i=0;i<7;i++){
+    const dateObj=new Date(monday.getTime()+i*86400000);
+    const ds=fmtDateStr(dateObj);
+    const d=document.createElement("div");
+    d.className="tt-day" + (ds===todayStr() ? " today" : "");
+    const w=document.createElement("span"); w.className="w"; w.textContent="周"+wnames[i];
+    const n=document.createElement("span"); n.className="n"; n.textContent=String(dateObj.getDate());
+    d.appendChild(w); d.appendChild(n);
+    daysEl.appendChild(d);
+  }
+  const grid=$("#ttGrid");
+  grid.innerHTML="";
+  for (let p=1;p<=10;p++){
+    const t=document.createElement("div");
+    t.className="tt-time"; t.style.gridColumn="1"; t.style.gridRow=String(p+1);
+    const b=document.createElement("b"); b.textContent=String(p);
+    const sp=document.createElement("span");
+    sp.textContent=TT_PERIOD_TIMES[p-1].replace("-","\n");
+    sp.style.whiteSpace="pre-line";
+    t.appendChild(b); t.appendChild(sp);
+    grid.appendChild(t);
+    for (let d=1; d<=7; d++){
+      const c=document.createElement("div");
+      c.className="tt-cell";
+      c.style.gridColumn=String(d+1); c.style.gridRow=String(p+1);
+      grid.appendChild(c);
+    }
+  }
+  const courses=(sem.courses||[]).filter(c=>weekMatch(c.weeks, week));
+  if (!courses.length){
+    const e=document.createElement("div");
+    e.className="tt-empty";
+    e.textContent="这一周没有课程";
+    grid.appendChild(e);
+  }
+  courses.forEach(c=>{
+    const b=document.createElement("div");
+    b.className="tt-course";
+    b.style.gridColumn=String(Number(c.day)+1);
+    b.style.gridRow=String(Number(c.start)+1) + " / span " + String(Math.max(1, Number(c.end)-Number(c.start)+1));
+    b.style.background=ttColor(c.name);
+    const nm=document.createElement("b"); nm.textContent=c.name;
+    const v=document.createElement("span"); v.textContent="@"+(c.venue||"待定");
+    const tc=document.createElement("span"); tc.textContent=c.teacher||"";
+    b.appendChild(nm); b.appendChild(v); b.appendChild(tc);
+    b.addEventListener("click", ()=>openCourseDetail(c, week));
+    grid.appendChild(b);
+  });
+}
+function openCourseDetail(c, week){
+  $("#courseMaskTitle").textContent = c.name;
+  $("#cmTime").textContent = "周" + ["一","二","三","四","五","六","日"][Number(c.day)-1] + " 第 " + c.start + "-" + c.end + " 节";
+  $("#cmPlace").textContent = (c.venue||"待定") + (c.campus ? " · " + c.campus : "");
+  $("#cmTeacher").textContent = c.teacher || "未填写";
+  $("#cmWeeks").textContent = c.weeks + " 周（当前第 " + week + " 周）";
+  $("#courseMask").classList.add("open");
+}
+function renderExamList(){
+  const sem=currentSemester();
+  const box=$("#ttExamList");
+  box.innerHTML="";
+  const exams=(sem.exams||[]).slice().sort((a,b)=>(a.date+a.start).localeCompare(b.date+b.start));
+  if (!exams.length){
+    const e=document.createElement("div");
+    e.className="empty";
+    e.textContent="这个学期还没有考试安排，点右上角「导入考试」添加";
+    box.appendChild(e);
+    return;
+  }
+  const today=new Date(todayStr()+"T00:00:00");
+  exams.forEach(ex=>{
+    const dt=new Date(ex.date+"T00:00:00");
+    const days=Math.round((dt-today)/86400000);
+    const item=document.createElement("div");
+    item.className="tt-exam-item tt-glass";
+    const db=document.createElement("div"); db.className="tt-exam-date";
+    const dd=document.createElement("b"); dd.textContent=String(dt.getDate());
+    const dm=document.createElement("span"); dm.textContent=(dt.getMonth()+1)+"月";
+    db.appendChild(dd); db.appendChild(dm);
+    const info=document.createElement("div"); info.className="tt-exam-info";
+    const nb=document.createElement("b"); nb.textContent=ex.name;
+    const s1=document.createElement("span"); s1.textContent=ex.date+" "+ex.start+"-"+ex.end;
+    const s2=document.createElement("span"); s2.textContent=(ex.venue||"")+(ex.campus ? " · "+ex.campus : "");
+    info.appendChild(nb); info.appendChild(s1); info.appendChild(s2);
+    const cnt=document.createElement("span"); cnt.className="tt-count";
+    cnt.textContent = days>0 ? "还有 "+days+" 天" : (days===0 ? "今天" : "已结束");
+    item.appendChild(db); item.appendChild(info); item.appendChild(cnt);
+    item.addEventListener("click", ()=>openExamDetail(ex.id));
+    box.appendChild(item);
+  });
+}
+$("#ttSemesterSelect").addEventListener("change", e=>{
+  state.ttSemesterId=e.target.value;
+  const sem=currentSemester();
+  const w=weekOfSemester(sem, todayStr());
+  state.ttWeek = w ? Math.min(Math.max(1,w),20) : 1;
+  save(); renderTimetable();
+});
+$$("#ttViewSeg button").forEach(b=>{
+  b.addEventListener("click", ()=>{
+    state.ttTab=b.dataset.view;
+    save(); renderTimetable();
+  });
+});
+$("#ttPrevWeek").addEventListener("click", ()=>{
+  state.ttWeek=Math.max(1,(state.ttWeek||1)-1);
+  save(); renderWeekGrid();
+});
+$("#ttNextWeek").addEventListener("click", ()=>{
+  state.ttWeek=(state.ttWeek||1)+1;
+  save(); renderWeekGrid();
+});
+$("#courseClose").addEventListener("click", ()=>$("#courseMask").classList.remove("open"));
+$("#courseMask").addEventListener("click", e=>{ if(e.target===$("#courseMask")) $("#courseMask").classList.remove("open"); });
+
+/* SECTION: semester sheet */
+$("#ttAddSemesterBtn").addEventListener("click", ()=>{
+  $("#semName").value="";
+  $("#semMask").classList.add("open");
+});
+$("#semCancel").addEventListener("click", ()=>$("#semMask").classList.remove("open"));
+$("#semMask").addEventListener("click", e=>{ if(e.target===$("#semMask")) $("#semMask").classList.remove("open"); });
+$("#semSave").addEventListener("click", ()=>{
+  const name=$("#semName").value.trim();
+  if (!name){ toast("先填写学期名称"); return; }
+  const start=$("#semStart").value;
+  if (!start){ toast("选一下第一周的周一日期"); return; }
+  const id="s"+Date.now();
+  state.semesters.push({ id, name, startDate:start, courses:[], exams:[] });
+  state.ttSemesterId=id; state.ttWeek=1; state.ttTab="week";
+  save(); $("#semMask").classList.remove("open");
+  renderTimetable(); toast("已创建学期：" + name);
+});
+
+/* SECTION: timetable import */
+function parseTimetableTokens(tokens){
+  const out=[]; const seen=new Set();
+  const dayMap={"一":1,"二":2,"三":3,"四":4,"五":5,"六":6,"日":7,"天":7};
+  const junk=/周数|校区|场地|教师|教学班|学分|考核|选课|备注|课程学时|周学时|总学时|注[:：]|学号|课表|学期|理论|实践|打印时间/;
+  let currentDay=null;
+  for (let i=0;i<tokens.length;i++){
+    const t=String(tokens[i]);
+    const dayToken=t.match(/^星期([一二三四五六日天])$/);
+    if (dayToken) currentDay=dayMap[dayToken[1]];
+    if (!/周数\s*[:：]/.test(t)) continue;
+    let detail=t; let j=i+1;
+    while (j<tokens.length && j<i+4 && !/学分\s*[:：]/.test(detail)){ detail+=tokens[j]; j++; }
+    const m=detail.match(/周数\s*[:：]\s*([^/]+?)\s*\/\s*校区\s*[:：]\s*([^/]+?)\s*\/\s*场地\s*[:：]\s*([^/]+?)\s*\/\s*教师\s*[:：]\s*([^/]+)/);
+    if (!m) continue;
+    let period=null, day=null, name=null;
+    for (let k=i-1;k>=Math.max(0,i-10);k--){
+      const tt=String(tokens[k]).trim();
+      if (!period){
+        const pm=tt.match(/^(\d{1,2})\s*[-~—]\s*(\d{1,2})$/);
+        if (pm){ period=[Number(pm[1]),Number(pm[2])]; continue; }
+      }
+      if (!day){
+        const dm=tt.match(/^星期([一二三四五六日天])$/);
+        if (dm){ day=dayMap[dm[1]]; continue; }
+      }
+      if (!name){
+        if (tt.length>0 && tt.length<=40 && !/^\d/.test(tt) && !/^星期/.test(tt) && !junk.test(tt) && !/^[★☆◆■]+$/.test(tt)){
+          name=tt.replace(/[★☆◆■]\s*$/g,"").trim();
+        }
+      }
+    }
+    if (!day) day=currentDay;
+    if (!period || !day || !name) continue;
+    name=name.replace(/[★☆◆■]\s*$/g,"").trim();
+    if (!name) continue;
+    const key=day+"|"+period.join("-")+"|"+name;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    out.push({ id:"c"+Date.now()+"_"+out.length, name, day, start:period[0], end:period[1], weeks:m[1].trim(), venue:m[3].trim(), teacher:m[4].trim(), campus:m[2].trim() });
+  }
+  return out;
+}
+async function importTimetablePdf(file){
+  const sem=currentSemester();
+  if (!sem){ toast("先新建一个学期"); return; }
+  if (typeof pdfjsLib === "undefined"){ toast("PDF 解析组件未加载，请联网后重试"); return; }
+  toast("正在读取 PDF…");
+  try {
+    const buf=await file.arrayBuffer();
+    const pdf=await pdfjsLib.getDocument({ data:buf }).promise;
+    const tokens=[];
+    for (let pn=1; pn<=pdf.numPages; pn++){
+      const page=await pdf.getPage(pn);
+      const tc=await page.getTextContent();
+      tc.items.forEach(it=>{ const str=String(it.str||"").trim(); if (str) tokens.push(str); });
+    }
+    const courses=parseTimetableTokens(tokens);
+    if (!courses.length){ toast("没有识别出课程，换一份 PDF 试试"); return; }
+    sem.courses=courses;
+    save(); renderTimetable(); renderAllTaskViews(); renderCalendar();
+    toast("已导入 " + courses.length + " 门课程到「" + sem.name + "」");
+  } catch(err){
+    toast("PDF 解析失败：" + (err && err.message ? err.message : "未知错误"));
+  }
+}
+function parseExamWorkbook(data){
+  const wb=XLSX.read(data, { type:"array" });
+  const ws=wb.Sheets[wb.SheetNames[0]];
+  const rows=XLSX.utils.sheet_to_json(ws, { header:1, defval:"" });
+  let hi=-1;
+  for (let i=0;i<rows.length;i++){
+    const joined=rows[i].map(c=>String(c)).join("|");
+    if (joined.includes("课程名称") && joined.includes("考试时间")){ hi=i; break; }
+  }
+  if (hi<0) return [];
+  const head=rows[hi].map(c=>String(c).trim());
+  const findCol=(...names)=>{
+    for (let i=0;i<head.length;i++){ if (names.some(n=>head[i].includes(n))) return i; }
+    return -1;
+  };
+  const iName=findCol("课程名称"), iTime=findCol("考试时间"), iPlace=findCol("考试地点","考试场地"),
+        iCampus=findCol("考试校区","校区"), iExam=findCol("考试名称"), iCollege=findCol("开课学院"), iClass=findCol("教学班名称");
+  const out=[];
+  for (let r=hi+1; r<rows.length; r++){
+    const row=rows[r];
+    if (!row || !row[iName]) continue;
+    const name=String(row[iName]).trim();
+    const timeStr=String(row[iTime]||"").trim();
+    const m=timeStr.match(/(\d{4}-\d{1,2}-\d{1,2})\s*[（(]?\s*(\d{1,2}:\d{2})\s*[-~—]\s*(\d{1,2}:\d{2})/);
+    if (!m) continue;
+    out.push({ id:"e"+Date.now()+"_"+out.length, name, date:m[1], start:m[2], end:m[3],
+      venue: iPlace>=0 ? String(row[iPlace]||"").trim() : "",
+      campus: iCampus>=0 ? String(row[iCampus]||"").trim() : "",
+      examName: iExam>=0 ? String(row[iExam]||"").trim() : "",
+      college: iCollege>=0 ? String(row[iCollege]||"").trim() : "",
+      className: iClass>=0 ? String(row[iClass]||"").trim() : "" });
+  }
+  return out;
+}
+async function importExamXlsx(file){
+  const sem=currentSemester();
+  if (!sem){ toast("先新建一个学期"); return; }
+  if (typeof XLSX === "undefined"){ toast("表格解析组件未加载，请联网后重试"); return; }
+  toast("正在读取表格…");
+  try {
+    const buf=await file.arrayBuffer();
+    const exams=parseExamWorkbook(buf);
+    if (!exams.length){ toast("没有识别出考试，确认一下表头是否包含「课程名称」「考试时间」"); return; }
+    const oldById={};
+    (sem.exams||[]).forEach(e=>{ oldById[e.name]=e.id; });
+    exams.forEach(e=>{ if (oldById[e.name]) e.id=oldById[e.name]; });
+    sem.exams=exams;
+    save(); renderTimetable(); renderAllTaskViews(); renderCalendar();
+    toast("已导入 " + exams.length + " 场考试到「" + sem.name + "」");
+  } catch(err){
+    toast("表格解析失败：" + (err && err.message ? err.message : "未知错误"));
+  }
+}
+$("#ttImportBtn").addEventListener("click", ()=>$("#ttPdfFile").click());
+$("#ttExamImportBtn").addEventListener("click", ()=>$("#ttExamFile").click());
+$("#ttPdfFile").addEventListener("change", e=>{
+  const f=e.target.files && e.target.files[0];
+  if (f) importTimetablePdf(f);
+  e.target.value="";
+});
+$("#ttExamFile").addEventListener("change", e=>{
+  const f=e.target.files && e.target.files[0];
+  if (f) importExamXlsx(f);
+  e.target.value="";
+});
+
+/* SECTION: timetable background */
+function openTtIdb(){
+  return new Promise((resolve, reject)=>{
+    const req=indexedDB.open("studySitePreviewDB", 1);
+    req.onupgradeneeded=()=>{ req.result.createObjectStore("kv"); };
+    req.onsuccess=()=>resolve(req.result);
+    req.onerror=()=>reject(req.error);
+  });
+}
+async function idbSet(key, val){
+  const db=await openTtIdb();
+  return new Promise((resolve, reject)=>{
+    const tx=db.transaction("kv","readwrite");
+    tx.objectStore("kv").put(val, key);
+    tx.oncomplete=()=>resolve();
+    tx.onerror=()=>reject(tx.error);
+  });
+}
+async function idbGet(key){
+  const db=await openTtIdb();
+  return new Promise((resolve, reject)=>{
+    const tx=db.transaction("kv","readonly");
+    const r=tx.objectStore("kv").get(key);
+    r.onsuccess=()=>resolve(r.result);
+    r.onerror=()=>reject(r.error);
+  });
+}
+function applyTimetableBg(url){
+  const page=$("#page-timetable");
+  if (url){
+    page.classList.add("has-bg");
+    page.style.backgroundImage = 'linear-gradient(rgba(255,255,255,.10),rgba(255,255,255,.10)), url("' + url + '")';
+    $("#bgPreview").style.backgroundImage = 'url("' + url + '")';
+  } else {
+    page.classList.remove("has-bg");
+    page.style.backgroundImage = "";
+    $("#bgPreview").style.backgroundImage = "";
+  }
+}
+function applyGlassBlur(){
+  const page=$("#page-timetable");
+  const v=Number(state.bgBlur);
+  const val=isNaN(v)?14:v;
+  page.style.setProperty("--glass-blur", val+"px");
+  $("#bgBlurRange").value=String(val);
+  $("#bgBlurVal").textContent=String(val);
+}
+function compressToDataUrl(file){
+  return new Promise((resolve, reject)=>{
+    const img=new Image();
+    const objUrl=URL.createObjectURL(file);
+    img.onload=()=>{
+      try{
+        const maxW=1200;
+        const scale=Math.min(1, maxW/img.width);
+        const canvas=document.createElement("canvas");
+        canvas.width=Math.max(1, Math.round(img.width*scale));
+        canvas.height=Math.max(1, Math.round(img.height*scale));
+        canvas.getContext("2d").drawImage(img, 0, 0, canvas.width, canvas.height);
+        const data=canvas.toDataURL("image/jpeg", 0.82);
+        URL.revokeObjectURL(objUrl);
+        resolve(data);
+      }catch(err){ URL.revokeObjectURL(objUrl); reject(err); }
+    };
+    img.onerror=()=>{ URL.revokeObjectURL(objUrl); reject(new Error("图片读取失败")); };
+    img.src=objUrl;
+  });
+}
+$("#ttBgBtn").addEventListener("click", ()=>{
+  applyGlassBlur();
+  $("#bgMask").classList.add("open");
+});
+$("#bgCloseBtn").addEventListener("click", ()=>$("#bgMask").classList.remove("open"));
+$("#bgMask").addEventListener("click", e=>{ if(e.target===$("#bgMask")) $("#bgMask").classList.remove("open"); });
+$("#bgPickBtn").addEventListener("click", ()=>$("#bgFile").click());
+$("#bgFile").addEventListener("change", async e=>{
+  const f=e.target.files && e.target.files[0];
+  e.target.value="";
+  if (!f) return;
+  try{
+    toast("正在处理图片…");
+    const data=await compressToDataUrl(f);
+    applyTimetableBg(data);
+    try{ await idbSet("timetableBg", data); }catch(err){}
+    toast("背景已换好");
+  }catch(err){
+    toast("图片处理失败：" + (err && err.message ? err.message : "未知错误"));
+  }
+});
+$("#bgRemoveBtn").addEventListener("click", ()=>{
+  applyTimetableBg("");
+  idbSet("timetableBg", "").catch(()=>{});
+  toast("已移除背景");
+});
+$("#bgBlurRange").addEventListener("input", e=>{
+  state.bgBlur=Number(e.target.value);
+  applyGlassBlur(); save();
+});
+async function loadTimetableBg(){
+  applyGlassBlur();
+  try{
+    const saved=await idbGet("timetableBg");
+    if (saved) applyTimetableBg(saved);
+  }catch(err){}
+}
+document.querySelector('.tab[data-page="timetable"]').addEventListener("click", ()=>renderTimetable());
+
+/* SECTION: final week */
+function getAllExams(){
+  const arr=[];
+  (state.semesters||[]).forEach(sem=>{
+    (sem.exams||[]).forEach(ex=>{
+      arr.push(Object.assign({ semId:sem.id }, ex));
+    });
+  });
+  return arr.sort((a,b)=>(a.date+a.start).localeCompare(b.date+b.start));
+}
+function getExamById(id){
+  for (const sem of (state.semesters||[])){
+    const ex=(sem.exams||[]).find(e=>e.id===id);
+    if (ex) return ex;
+  }
+  return null;
+}
+function ensureFinalProject(examId){
+  if (!state.finalProjects) state.finalProjects={};
+  if (!state.finalProjects[examId]) state.finalProjects[examId]={ items:[] };
+  return state.finalProjects[examId];
+}
+function examDaysLeft(exam){
+  const t=new Date(todayStr()+"T00:00:00");
+  const d=new Date(exam.date+"T00:00:00");
+  return Math.round((d-t)/86400000);
+}
+function hideAllWscreens(){
+  $$(".wscreen").forEach(x=>x.classList.remove("active"));
+}
+function renderFinalWeek(){
+  const wrap=$("#finalProjects");
+  wrap.innerHTML="";
+  const exams=getAllExams();
+  if (!exams.length){
+    const empty=document.createElement("div");
+    empty.className="empty";
+    empty.textContent="还没有导入考试安排，先去「课表 → 考试」导入";
+    wrap.appendChild(empty);
+    return;
+  }
+  exams.forEach(ex=>{
+    const proj=ensureFinalProject(ex.id);
+    const items=proj.items;
+    const total=items.length;
+    const done=items.filter(it=>it.done).length;
+    const mins=items.reduce((a,b)=>a+(Number(b.minutes)||0),0);
+    const card=document.createElement("div");
+    card.className="final-project";
+    const main=document.createElement("div");
+    main.className="fp-main";
+    const b=document.createElement("b"); b.textContent=ex.name;
+    const s1=document.createElement("span"); s1.textContent=ex.date+" "+ex.start+"-"+ex.end+" · "+(ex.venue||"");
+    const s2=document.createElement("span");
+    const days=examDaysLeft(ex);
+    s2.textContent=(days>0 ? "还有 "+days+" 天 · " : (days===0 ? "今天考试 · " : "已结束 · ")) + "已录 "+total+" 项" + (total ? "（"+done+"/"+total+" 完成，约 "+mins+" 分钟）" : "");
+    main.appendChild(b); main.appendChild(s1); main.appendChild(s2);
+    const go=document.createElement("span");
+    go.className="fp-go";
+    go.textContent="进入 ›";
+    card.appendChild(main); card.appendChild(go);
+    card.addEventListener("click", ()=>openFinalProject(ex.id));
+    wrap.appendChild(card);
+  });
+}
+function openFinalProject(examId){
+  state.currentExamId=examId;
+  renderFinalProject();
+  showWordScreen("final");
+}
+function renderFinalProject(){
+  const exam=getExamById(state.currentExamId);
+  if (!exam) return;
+  const proj=ensureFinalProject(exam.id);
+  const items=proj.items;
+  $("#finalTitle").textContent=exam.name+" · 复习内容";
+  const card=$("#finalExamCard");
+  card.innerHTML="";
+  const line1=document.createElement("div");
+  line1.style.fontSize="14px"; line1.style.fontWeight="800";
+  line1.textContent=exam.date+" "+exam.start+"-"+exam.end+" · "+(exam.venue||"")+" · "+(exam.campus||"");
+  const line2=document.createElement("div");
+  line2.className="muted"; line2.style.fontSize="12px"; line2.style.marginTop="6px";
+  line2.textContent="距离考试 "+Math.max(0,examDaysLeft(exam))+" 天 · 已录入 "+items.length+" 项";
+  card.appendChild(line1); card.appendChild(line2);
+
+  const list=$("#finalItems");
+  list.innerHTML="";
+  if (!items.length){
+    const e=document.createElement("div");
+    e.className="empty";
+    e.style.padding="18px 8px";
+    e.textContent="还没添加复习内容，上面输入名称和预计分钟数即可";
+    list.appendChild(e);
+  } else {
+    items.forEach(it=>{
+      const row=document.createElement("div");
+      row.className="final-item-row";
+      const cb=document.createElement("span");
+      cb.className="check-box";
+      cb.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg>';
+      if (it.done){ cb.style.background="var(--accent)"; cb.style.color="var(--accent-ink)"; }
+      cb.addEventListener("click", ()=>{
+        it.done=!it.done; save(); renderFinalProject(); renderFinalWeek();
+      });
+      const main=document.createElement("div");
+      main.className="fi-main";
+      const nm=document.createElement("span");
+      nm.textContent=it.name;
+      if (it.done) nm.style.textDecoration="line-through";
+      const small=document.createElement("small");
+      small.textContent="约 "+(Number(it.minutes)||30)+" 分钟";
+      main.appendChild(nm); main.appendChild(small);
+      if (it.done) main.style.opacity=".55";
+      const del=document.createElement("button");
+      del.className="del";
+      del.textContent="×";
+      del.addEventListener("click", ()=>{
+        proj.items=proj.items.filter(x=>x.id!==it.id);
+        save(); renderFinalProject(); renderFinalWeek();
+      });
+      row.appendChild(cb); row.appendChild(main); row.appendChild(del);
+      list.appendChild(row);
+    });
+  }
+  const done=items.filter(it=>it.done).length;
+  const totalMin=items.reduce((a,b)=>a+(Number(b.minutes)||0),0);
+  $("#finalSummary").textContent=items.length+" 项";
+  $("#finalBar").style.width=(items.length ? Math.round(done/items.length*100) : 0)+"%";
+  $("#finalProgressText").textContent = items.length ? ("已完成 "+done+" / "+items.length+" 项，总预计 "+totalMin+" 分钟") : "";
+}
+$("#finalItemAdd").addEventListener("click", ()=>{
+  const exam=getExamById(state.currentExamId);
+  if (!exam) return;
+  const name=$("#finalItemName").value.trim();
+  if (!name){ toast("先写复习内容名称"); return; }
+  let minutes=parseInt($("#finalItemMin").value,10);
+  if (!minutes || minutes<5) minutes=30;
+  const proj=ensureFinalProject(exam.id);
+  proj.items.push({ id:"fi"+Date.now(), name, minutes, done:false });
+  save();
+  $("#finalItemName").value="";
+  $("#finalItemMin").value="";
+  renderFinalProject(); renderFinalWeek();
+  toast("已添加复习内容");
+});
+$("#finalBackBtn").addEventListener("click", ()=>{
+  hideAllWscreens();
+  switchPage("study");
+  setStudyMode("final");
+});
+$("#finalGenPlan").addEventListener("click", ()=>generateExamPlan(state.currentExamId));
+
+function openExamDetail(examId){
+  state.currentExamId=examId;
+  const exam=getExamById(examId);
+  if (!exam) return;
+  $("#examDetailName").textContent=exam.name;
+  const days=examDaysLeft(exam);
+  $("#examDetailCount").textContent = days>0 ? ("还有 "+days+" 天") : (days===0 ? "今天" : "已结束");
+  $("#examDetailTime").textContent=exam.date+" "+exam.start+"-"+exam.end;
+  $("#examDetailPlace").textContent=exam.venue||"";
+  $("#examDetailCampus").textContent=exam.campus||"";
+  $("#examDetailExamName").textContent=exam.examName||"";
+  $("#examKeyPoints").value=exam.keyPoints||"";
+  const proj=ensureFinalProject(exam.id);
+  const total=proj.items.length;
+  const done=proj.items.filter(it=>it.done).length;
+  $("#examProjSummary").textContent = total
+    ? ("已录入 "+total+" 项复习内容，完成 "+done+" 项。")
+    : "还没有复习内容，点「去录入 / 查看」到 学习 → 期末周 添加。";
+  showWordScreen("exam");
+}
+$("#saveKeyPoints").addEventListener("click", ()=>{
+  const exam=getExamById(state.currentExamId);
+  if (!exam) return;
+  exam.keyPoints=$("#examKeyPoints").value.trim();
+  save();
+  toast("重点已保存（只做记录，不影响计划）");
+});
+$("#examGoProject").addEventListener("click", ()=>{
+  if (state.currentExamId) openFinalProject(state.currentExamId);
+});
+$("#examGenPlan").addEventListener("click", ()=>{
+  if (state.currentExamId) generateExamPlan(state.currentExamId);
+});
+$("#examBackBtn").addEventListener("click", ()=>{
+  hideAllWscreens();
+  state.ttTab="exams";
+  save();
+  switchPage("timetable");
+  renderTimetable();
+});
+$("#examCloseBtn").addEventListener("click", ()=>{
+  hideAllWscreens();
+  state.ttTab="exams";
+  save();
+  switchPage("timetable");
+  renderTimetable();
+});
+
+function generateExamPlan(examId){
+  const exam=getExamById(examId);
+  if (!exam) return;
+  const proj=ensureFinalProject(examId);
+  const pending=proj.items.filter(it=>!it.done);
+  if (!pending.length){ toast("先在「学习 → 期末周」录入要复习的内容"); return; }
+  const capW=Math.max(0, Number(state.reviewCapacity.weekday)||120);
+  const capE=Math.max(0, Number(state.reviewCapacity.weekend)||240);
+  const start=new Date(todayStr()+"T00:00:00");
+  const end=new Date(exam.date+"T00:00:00");
+  end.setDate(end.getDate()-1);
+  const remaining=pending.map(it=>({ id:it.id, name:it.name, minutes:Math.max(5, Number(it.minutes)||30) }));
+  const plan=[];
+  for (let d=new Date(start.getTime()); d<=end; d.setDate(d.getDate()+1)){
+    const ds=fmtDateStr(d);
+    const wd=d.getDay();
+    const cap=Math.floor((wd===0||wd===6 ? capE : capW)*0.8);
+    let used=0;
+    while (remaining.length){
+      const it=remaining[0];
+      if (used + it.minutes <= cap || used===0){
+        plan.push({ date:ds, item:it });
+        used += it.minutes;
+        remaining.shift();
+      } else break;
+    }
+  }
+  if (remaining.length){
+    const need=remaining.reduce((a,b)=>a+b.minutes,0);
+    toast("到考试前还差约 "+need+" 分钟，减少内容或调高每天可用时间");
+    return;
+  }
+  if (!plan.length){ toast("没有可排的时间，检查一下每天可用时间"); return; }
+  Object.keys(state.tasks).forEach(d=>{
+    state.tasks[d]=(state.tasks[d]||[]).filter(t=>!(t.type==="examreview" && t.examId===examId));
+  });
+  plan.forEach(p=>{
+    if (!state.tasks[p.date]) state.tasks[p.date]=[];
+    state.tasks[p.date].push({
+      id:"examrev-"+examId+"-"+p.item.id+"-"+p.date,
+      type:"examreview", examId, subject:exam.name,
+      title:"复习 · "+p.item.name,
+      sub:"期末周 · 约 "+p.item.minutes+" 分钟",
+      done:false
+    });
+  });
+  save();
+  renderAllTaskViews(); renderCalendar(); renderFinalWeek(); renderTimetable();
+  if ($("#ws-final").classList.contains("active")) renderFinalProject();
+  const lastDate=plan[plan.length-1].date;
+  toast("已生成 "+plan.length+" 条复习任务，排到 "+lastDate);
+}
+
+/* study mode switch */
+function setStudyMode(mode){
+  $$("#studyModeSeg button").forEach(b=>b.classList.toggle("active", b.dataset.mode===mode));
+  $("#studyMainView").style.display = mode==="kaoyan" ? "block" : "none";
+  $("#finalWeekView").style.display = mode==="final" ? "block" : "none";
+  if (mode==="final") renderFinalWeek();
+}
+$$("#studyModeSeg button").forEach(b=>{
+  b.addEventListener("click", ()=>setStudyMode(b.dataset.mode));
+});
+["capWeekday","capWeekend"].forEach(id=>{
+  const inp=$("#"+id);
+  const key=id==="capWeekday" ? "weekday" : "weekend";
+  inp.value=String(state.reviewCapacity[key]||0);
+  inp.addEventListener("change", ()=>{
+    let v=parseInt(inp.value,10);
+    if (isNaN(v) || v<0) v=0;
+    state.reviewCapacity[key]=v;
+    inp.value=String(v);
+    save();
+  });
+});
+
+/* SECTION: init */
+applyTheme(state.theme);
+$$("#wReviewModeSeg button").forEach(b=>b.classList.toggle("active", b.dataset.mode === state.reviewMode));
+renderNoteChips();
+renderNotes();
+renderAllTaskViews();
+renderCalendar();
+renderDayTasks();
+renderWordHome();
+renderSubject("民法");
+renderTimetable();
+loadTimetableBg();
+renderFinalWeek();
+if (typeof pdfjsLib !== "undefined"){
+  pdfjsLib.GlobalWorkerOptions.workerSrc = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+}
+</script>
+</body>
+</html>
