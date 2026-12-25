@@ -662,6 +662,14 @@ main{flex:1;padding:4px 16px 12px;overflow-x:clip}
     <!-- SECTION: page-schedule -->
     <section class="page" id="page-schedule">
       <div class="card">
+        <div class="card-title"><h2>每天可用学习时间</h2><span class="soft-tag">分钟</span></div>
+        <div class="final-cap-row">
+          <label>工作日 <input id="capWeekday" type="number" min="0" step="10"> 分钟</label>
+          <label>周末 <input id="capWeekend" type="number" min="0" step="10"> 分钟</label>
+        </div>
+        <p class="rule-text">双击日历上的某个日期，可以单独设置那天的可用时长（设 0 表示当天不排）；学习计划按每天 80% 的容量排。</p>
+      </div>
+      <div class="card">
         <div class="cal-head">
           <button class="more" id="calPrev" aria-label="上个月">‹</button>
           <h2 id="calTitle">2026 年 12 月</h2>
@@ -671,7 +679,7 @@ main{flex:1;padding:4px 16px 12px;overflow-x:clip}
           </div>
         </div>
         <div class="cal-grid" id="calGrid"></div>
-        <div class="muted" style="font-size:12px;text-align:center;margin-top:6px">小圆点表示当天有任务、课程或考试，点选日期查看安排</div>
+        <div class="muted" style="font-size:12px;text-align:center;margin-top:6px">小圆点表示当天有任务、课程或考试，点选日期查看安排；双击日期可单独设置当天可用时间</div>
       </div>
       <div class="card">
         <div class="card-title">
@@ -712,6 +720,21 @@ main{flex:1;padding:4px 16px 12px;overflow-x:clip}
           <div class="stat"><b id="wStatReview">0</b><span>今日复习</span></div>
           <div class="stat"><b id="wStatMastered">0</b><span>熟词</span></div>
         </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title"><h2>每日新学词数</h2><span class="soft-tag" id="wDailyTag">20 词 / 天</span></div>
+        <div class="field" style="margin-bottom:8px">
+          <label for="wDailySelect">每天学多少个新词</label>
+          <select id="wDailySelect">
+            <option value="10">10 词 / 天</option>
+            <option value="15">15 词 / 天</option>
+            <option value="20">20 词 / 天</option>
+            <option value="30">30 词 / 天</option>
+            <option value="50">50 词 / 天</option>
+          </select>
+        </div>
+        <p class="rule-text" style="margin:0">词库按词频顺序每 N 个词分成一组，每天学一组。修改后已学进度保留，分组和讲义缓存会按新词数重排。</p>
       </div>
 
       <div class="card">
@@ -845,11 +868,8 @@ main{flex:1;padding:4px 16px 12px;overflow-x:clip}
         <div class="card">
           <div class="card-title"><h2>期末周</h2><span class="soft-tag">按考试科目</span></div>
           <p class="rule-text" style="margin:0 0 10px">项目来自已导入的考试安排，每个科目手动录入需要复习的内容。系统按距离考试剩余的天数和每天可用时间排进日程。</p>
-          <div class="final-cap-row">
-            <label>工作日 <input id="capWeekday" type="number" min="0" step="10"> 分钟</label>
-            <label>周末 <input id="capWeekend" type="number" min="0" step="10"> 分钟</label>
-          </div>
-          <p class="rule-text">每天只排约 80% 的时间，剩下留作巩固和缓冲。</p>
+          <p class="rule-text" style="margin:0 0 10px">每天可用时间已移到「日程」里设置（支持双击某个日期单独设）。每天只排约 80% 的时间，剩下留作巩固和缓冲。</p>
+          <button class="btn ghost block" id="goScheduleCap">去日程设置每天可用时间</button>
         </div>
         <div id="finalProjects"></div>
       </div>
@@ -968,6 +988,19 @@ main{flex:1;padding:4px 16px 12px;overflow-x:clip}
       <div class="detail-block"><div class="label">教师</div><div class="val" id="cmTeacher"></div></div>
       <div class="detail-block"><div class="label">周数</div><div class="val" id="cmWeeks"></div></div>
       <button class="btn block" id="courseClose">关闭</button>
+    </div>
+  </div>
+
+  <!-- SECTION: day capacity sheet -->
+  <div class="sheet-mask" id="dayCapMask">
+    <div class="sheet">
+      <h2 id="dayCapTitle">设置当天可用时间</h2>
+      <div class="field"><label>可用分钟数（填 0 表示当天不排）</label><input id="dayCapInput" type="number" min="0" step="10"></div>
+      <div class="sheet-actions">
+        <button class="btn ghost" id="dayCapReset">恢复默认</button>
+        <button class="btn" id="dayCapSave">保存</button>
+      </div>
+      <button class="btn ghost block" id="dayCapCancel" style="margin-top:10px">取消</button>
     </div>
   </div>
 
@@ -1296,10 +1329,16 @@ const WORDS = WORD_ROWS.map((r, i) => {
     status:"new"
   };
 });
-const GROUPS = [];
-for (let i = 0; i < WORDS.length; i += 20){
-  const no = GROUPS.length + 1;
-  GROUPS.push({ id:"g" + no, index:no, root:"第 " + no + " 组", meaning:"20 词", words: WORDS.slice(i, i+20).map(w=>w.id) });
+let GROUPS = [];
+function buildWordGroups(){
+  const size = Math.max(5, Math.min(100, Number(state.wordDaily) || 20));
+  GROUPS = [];
+  for (let i = 0; i < WORDS.length; i += size){
+    const no = GROUPS.length + 1;
+    const ids = WORDS.slice(i, i + size).map(w => w.id);
+    GROUPS.push({ id:"g" + no, index:no, root:"第 " + no + " 组", meaning:size + " 词", words: ids });
+    ids.forEach(id => { wordById(id).group = "g" + no; });
+  }
 }
 
 const STATUS_LABEL = { new:"未学", learned:"学过 · 待复习", mastered:"熟词" };
@@ -1338,7 +1377,8 @@ let state = {
   ai:{ key:"", baseUrl:"https://api.deepseek.com", model:"deepseek-flash" },
   semesters:null, ttSemesterId:"", ttWeek:1, ttTab:"week", lectures:{},
   calY:2026, calM:11, autoDone:{}, bgBlur:14,
-  finalProjects:null, reviewCapacity:{ weekday:120, weekend:240 }, currentExamId:null,
+  finalProjects:null, reviewCapacity:{ weekday:120, weekend:240, overrides:{} }, currentExamId:null,
+  wordDaily:20, dayCapDate:null,
   learn:null, review:null, detailWordId:null
 };
 (function load(){
@@ -1362,7 +1402,8 @@ let state = {
       if (typeof saved.bgBlur === "number") state.bgBlur = saved.bgBlur;
       if (saved.lectures) state.lectures = saved.lectures;
       if (saved.finalProjects) state.finalProjects = saved.finalProjects;
-      if (saved.reviewCapacity) state.reviewCapacity = Object.assign({ weekday:120, weekend:240 }, saved.reviewCapacity);
+      if (saved.reviewCapacity) state.reviewCapacity = Object.assign({ weekday:120, weekend:240, overrides:{} }, saved.reviewCapacity);
+      if (typeof saved.wordDaily === "number") state.wordDaily = saved.wordDaily;
       if (saved.statuses){
         WORDS.forEach(w=>{ if (saved.statuses[w.id]) w.status = saved.statuses[w.id]; });
       }
@@ -1387,7 +1428,7 @@ function save(){
       tasks:state.tasks, reviewMode:state.reviewMode, entries:state.entries, ai:state.ai,
       semesters:state.semesters, ttSemesterId:state.ttSemesterId, ttWeek:state.ttWeek, ttTab:state.ttTab,
       calY:state.calY, calM:state.calM, autoDone:state.autoDone, bgBlur:state.bgBlur,
-      finalProjects:state.finalProjects, reviewCapacity:state.reviewCapacity, lectures:state.lectures, statuses
+      finalProjects:state.finalProjects, reviewCapacity:state.reviewCapacity, wordDaily:state.wordDaily, lectures:state.lectures, statuses
     }));
   } catch(e) {}
 }
@@ -1934,9 +1975,26 @@ function renderCalendar(){
       dot.className = "dot";
       btn.appendChild(dot);
     }
+    if (state.reviewCapacity && state.reviewCapacity.overrides && Object.prototype.hasOwnProperty.call(state.reviewCapacity.overrides, dateStr)){
+      const mark = document.createElement("span");
+      mark.className = "cap-mark";
+      mark.style.cssText = "position:absolute;top:18%;right:16%;width:5px;height:5px;border-radius:50%;background:var(--ink);opacity:.45";
+      btn.appendChild(mark);
+    }
     btn.addEventListener("click", ()=>{
+      const now = Date.now();
+      if (calLastTap.date === dateStr && now - calLastTap.time < 350){
+        calLastTap = { date:"", time:0 };
+        openDayCap(dateStr);
+        return;
+      }
+      calLastTap = { date:dateStr, time:now };
       state.selectedDate = dateStr;
       renderCalendar(); renderDayTasks();
+    });
+    btn.addEventListener("dblclick", (e)=>{
+      e.preventDefault();
+      openDayCap(dateStr);
     });
     grid.appendChild(btn);
   }
@@ -2021,7 +2079,7 @@ async function generatePlanWithAI(){
   toast("AI 正在生成计划…");
   const messages = [
     { role:"system", content:"你是考研学习规划助手。根据用户录入的网课、教材、题目和截止日期，生成今天的学习任务。只输出 JSON 数组，每项包含 subject（科目）、title（任务名）、minutes（预计分钟）。不要输出解释。" },
-    { role:"user", content:"今天是 2026-12-25，距本轮截止还有 12 天。录入内容：\n" + lines.join("\n") }
+    { role:"user", content:"今天是 2026-12-25，距本轮截止还有 12 天。每天可用学习时间：工作日约 " + (state.reviewCapacity.weekday||120) + " 分钟，周末约 " + (state.reviewCapacity.weekend||240) + " 分钟。录入内容：\n" + lines.join("\n") }
   ];
   try {
     const reply = await callAI(messages);
@@ -2493,7 +2551,7 @@ function renderLearnWord(){
 
   const counter = document.createElement("div");
   counter.className = "counter";
-  const g = groupById(w.group);
+  const g = groupById(state.learn.groupId);
   counter.textContent = "学习新词 · 第 " + g.index + " 组";
   card.appendChild(counter);
 
@@ -2879,6 +2937,54 @@ $("#reviewSummaryExit").addEventListener("click", ()=>{ state.review = null; clo
 /* SECTION: reminder */
 $("#reminderClose").addEventListener("click", ()=>$("#reminder").classList.remove("show"));
 setTimeout(()=>$("#reminder").classList.add("show"), 900);
+
+/* SECTION: daily capacity */
+let calLastTap = { date:"", time:0 };
+function getDayCapacity(dateStr){
+  const rc = state.reviewCapacity || {};
+  const ov = rc.overrides || {};
+  if (Object.prototype.hasOwnProperty.call(ov, dateStr)){
+    const v = Number(ov[dateStr]);
+    return isNaN(v) ? 0 : Math.max(0, v);
+  }
+  const d = new Date(dateStr + "T00:00:00");
+  const wd = d.getDay();
+  const base = (wd === 0 || wd === 6) ? rc.weekend : rc.weekday;
+  const v = Number(base);
+  return isNaN(v) ? 0 : Math.max(0, v);
+}
+function openDayCap(dateStr){
+  if ($("#dayCapMask").classList.contains("open")) return;
+  state.dayCapDate = dateStr;
+  const d = new Date(dateStr + "T00:00:00");
+  $("#dayCapTitle").textContent = "设置 " + (d.getMonth()+1) + "月" + d.getDate() + "日 的可用时间";
+  $("#dayCapInput").value = String(getDayCapacity(dateStr));
+  $("#dayCapMask").classList.add("open");
+}
+$("#dayCapCancel").addEventListener("click", ()=>$("#dayCapMask").classList.remove("open"));
+$("#dayCapMask").addEventListener("click", e=>{ if (e.target === $("#dayCapMask")) $("#dayCapMask").classList.remove("open"); });
+$("#dayCapSave").addEventListener("click", ()=>{
+  const dateStr = state.dayCapDate;
+  if (!dateStr) return;
+  let v = parseInt($("#dayCapInput").value, 10);
+  if (isNaN(v) || v < 0) v = 0;
+  if (!state.reviewCapacity.overrides) state.reviewCapacity.overrides = {};
+  state.reviewCapacity.overrides[dateStr] = v;
+  save();
+  $("#dayCapMask").classList.remove("open");
+  renderCalendar(); renderDayTasks();
+  toast("已把 " + dateStr + " 设为 " + v + " 分钟");
+});
+$("#dayCapReset").addEventListener("click", ()=>{
+  const dateStr = state.dayCapDate;
+  if (!dateStr) return;
+  if (state.reviewCapacity.overrides) delete state.reviewCapacity.overrides[dateStr];
+  save();
+  $("#dayCapMask").classList.remove("open");
+  renderCalendar(); renderDayTasks();
+  toast("已恢复默认时长");
+});
+$("#goScheduleCap").addEventListener("click", ()=>switchPage("schedule"));
 
 /* SECTION: timetable */
 const TT_COLORS = ["#E39A7B","#E68FA5","#9B8FD8","#7FB8E6","#7CC8B5","#E0BC63","#C79BD6","#84B68E"];
@@ -3512,8 +3618,6 @@ function generateExamPlan(examId){
   const proj=ensureFinalProject(examId);
   const pending=proj.items.filter(it=>!it.done);
   if (!pending.length){ toast("先在「学习 → 期末周」录入要复习的内容"); return; }
-  const capW=Math.max(0, Number(state.reviewCapacity.weekday)||120);
-  const capE=Math.max(0, Number(state.reviewCapacity.weekend)||240);
   const start=new Date(todayStr()+"T00:00:00");
   const end=new Date(exam.date+"T00:00:00");
   end.setDate(end.getDate()-1);
@@ -3521,8 +3625,7 @@ function generateExamPlan(examId){
   const plan=[];
   for (let d=new Date(start.getTime()); d<=end; d.setDate(d.getDate()+1)){
     const ds=fmtDateStr(d);
-    const wd=d.getDay();
-    const cap=Math.floor((wd===0||wd===6 ? capE : capW)*0.8);
+    const cap=Math.floor(getDayCapacity(ds)*0.8);
     let used=0;
     while (remaining.length){
       const it=remaining[0];
@@ -3582,6 +3685,27 @@ $$("#studyModeSeg button").forEach(b=>{
   });
 });
 
+/* SECTION: word daily setting */
+function syncWordDailyUI(){
+  const sel = $("#wDailySelect");
+  if (sel) sel.value = String(state.wordDaily || 20);
+  const tag = $("#wDailyTag");
+  if (tag) tag.textContent = (state.wordDaily || 20) + " 词 / 天";
+}
+$("#wDailySelect").addEventListener("change", e=>{
+  let v = parseInt(e.target.value, 10);
+  if (!v || v < 5) v = 20;
+  state.wordDaily = v;
+  buildWordGroups();
+  state.lectures = {};
+  state.learn = null;
+  save();
+  wbPage = 1;
+  syncWordDailyUI();
+  renderWordHome();
+  toast("已改为每天 " + v + " 个新词，分组已重排");
+});
+
 /* SECTION: init */
 applyTheme(state.theme);
 $$("#wReviewModeSeg button").forEach(b=>b.classList.toggle("active", b.dataset.mode === state.reviewMode));
@@ -3590,6 +3714,8 @@ renderNotes();
 renderAllTaskViews();
 renderCalendar();
 renderDayTasks();
+buildWordGroups();
+syncWordDailyUI();
 renderWordHome();
 renderSubject("民法");
 renderTimetable();

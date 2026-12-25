@@ -1,4 +1,4 @@
-const CACHE = "yantu-shell-v6";
+const CACHE = "yantu-shell-v7";
 const ASSETS = [
   "./", "./index.html", "./manifest.json", "./manifest.webmanifest",
   "./icon-192.png", "./icon-512.png",
