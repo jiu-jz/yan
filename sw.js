@@ -1,12 +1,15 @@
-const CACHE = "yantu-shell-v3";
+const CACHE = "yantu-shell-v5";
 const ASSETS = [
-  "./", "./index.html", "./manifest.webmanifest",
-  "./icons/icon-192.png", "./icons/icon-512.png", "./icons/apple-touch-icon.png"
+  "./", "./index.html", "./manifest.json", "./manifest.webmanifest",
+  "./icons/icon-192.png", "./icons/icon-512.png",
+  "./icons/icon-maskable-192.png", "./icons/icon-maskable-512.png", "./icons/apple-touch-icon.png"
 ];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(
-    caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting())
+    caches.open(CACHE)
+      .then((c) => Promise.allSettled(ASSETS.map((u) => c.add(u))))
+      .then(() => self.skipWaiting())
   );
 });
 
