@@ -14,8 +14,16 @@
 <link rel="icon" type="image/png" href="./icon-192.png">
 <title>研途小站</title>
 <style>
+/* SECTION: fonts */
+@font-face{font-family:"YantuTitle";src:url("./fonts/jiaotang.woff2") format("woff2");font-display:swap;}
+@font-face{font-family:"YantuBody";src:url("./fonts/hannotate.woff2") format("woff2");font-display:swap;}
+@font-face{font-family:"YantuUI";src:url("./fonts/galaxy.woff2") format("woff2");font-display:swap;}
+
 /* SECTION: theme */
 :root{
+  --font-title:"YantuTitle","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  --font-body:"YantuBody","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  --font-ui:"YantuUI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
   --bg:#F2F0E1; --card:#ffffff;
   --soft:color-mix(in srgb,#DDDCCA 52%,#ffffff);
   --tag:color-mix(in srgb,#C8CFD7 40%,#ffffff);
@@ -238,7 +246,7 @@ body[data-theme="t16"]{
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;padding:0}
 body{
-  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  font-family:var(--font-body);
   background:linear-gradient(160deg,color-mix(in srgb,var(--bg) 55%,#ffffff),color-mix(in srgb,var(--bg) 85%,#eef2ee));
   color:var(--ink); min-height:100vh; display:flex; justify-content:center;
 }
@@ -603,6 +611,12 @@ main{flex:1;padding:4px 16px 12px;overflow-x:clip}
 .reminder h4{margin:0 0 2px;font-size:14px}
 .reminder p{margin:0;font-size:12.5px;color:var(--muted);line-height:1.45}
 .reminder button{border:none;background:var(--soft);border-radius:999px;padding:6px 12px;font-size:12px;font-weight:700;color:var(--ink);cursor:pointer;margin-top:8px;min-height:32px}
+
+/* SECTION: font roles */
+h1,h2,h3,.date-big,.detail-word,.brand,.group-intro-root,.book-info b,.book-cover .book-title,.final-project b,.final-sec-head .sec-title,.final-project .fp-main b,.group-intro-sub{font-family:var(--font-title);}
+button,input,select,textarea,option,.tab,.soft-tag,.chip,.btn,.big-num,.stat b,.stat span,.summary-line b,.summary-line span,.timer-num,.tt-time,.tt-day,.cal-day,.tt-count,.tt-pill,.tt-seg button,.final-point-form select,.final-point-form input,.final-add-form input,.final-point-form .btn,.final-add-form .btn,.seg button,.subject-tab,.subject-tabs button,.topbar .icon-btn,.reminder h4,.reminder button,.tt-weekbar button,.master-btn,.book-cover .book-title{font-family:var(--font-ui);}
+/* 大标题样式覆盖（放在 UI 规则之后，确保标题用标题字体） */
+h1,h2,h3,.date-big,.detail-word,.brand,.group-intro-root,.book-info b,.final-project b,.final-sec-head .sec-title{font-family:var(--font-title);}
 </style>
 </head>
 <body data-theme="t1">
